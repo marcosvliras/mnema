@@ -108,6 +108,16 @@ class FileSyncTests(unittest.TestCase):
         cards = self.request("GET", "/api/cards")["cards"]
         self.assertEqual(next(c for c in cards if c["id"] == card_id)["terms"]["Portuguese"], "primeiro")
 
+    def test_card_removed_from_file_disappears_from_app(self):
+        self.card_id("first")
+        payload = self.read_deck()
+        payload["cards"] = [c for c in payload["cards"] if c["terms"]["English"] != "first"]
+        self.write_deck(payload)
+        terms = {c["terms"]["English"] for c in self.request("GET", "/api/cards")["cards"]}
+        self.assertEqual(terms, {"second"})
+        self.request("POST", f"/api/cards/{self.card_id('second')}/review", {"remembered": True})
+        self.assertIsNone(self.file_card("first"))
+
     def test_review_keeps_existing_progress_when_file_content_is_enriched(self):
         card_id = self.card_id("first")
         self.request("POST", f"/api/cards/{card_id}/review", {"remembered": True})

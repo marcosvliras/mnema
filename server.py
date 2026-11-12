@@ -129,6 +129,7 @@ def load_file_collections():
     if not files:
         return
     with connect() as db:
+        file_decks, file_keys = set(), set()
         for path in files:
             payload = json.loads(path.read_text(encoding="utf-8"))
             if payload.get("schema_version") != 1:
@@ -144,8 +145,10 @@ def load_file_collections():
             db.execute("INSERT OR IGNORE INTO decks(context_name,name) VALUES(?,?)", (context_name, deck_name))
             defaults = {"context_name": context_name, "learning_language": learning_language,
                         "deck_name": deck_name, "source": source}
+            file_decks.add((context_name.casefold(), deck_name.casefold()))
             for raw in payload.get("cards", []):
                 cn, dn, language, terms, examples, notes, pos, card_source, key = normalize_card(raw, defaults)
+                file_keys.add(key)
                 now = datetime.now(timezone.utc).isoformat()
                 db.execute("""INSERT INTO cards
                     (context_name,deck_name,learning_language,terms,examples,notes,part_of_speech,source,source_key,created_at,updated_at,review_streak,review_correct,review_total,due_at,last_reviewed_at)
@@ -165,6 +168,11 @@ def load_file_collections():
                 # Pronunciation (IPA of the learned term) and image path live only in collection files.
                 db.execute("UPDATE cards SET pronunciation=?, image=? WHERE source_key=?",
                            (str(raw.get("pronunciation", "")).strip(), str(raw.get("image", "")).strip(), key))
+        # Files are the source of truth: drop cards removed from a deck's file.
+        for row in db.execute("SELECT id,context_name,deck_name,source_key FROM cards").fetchall():
+            if ((row["context_name"].casefold(), row["deck_name"].casefold()) in file_decks
+                    and row["source_key"] not in file_keys):
+                db.execute("DELETE FROM cards WHERE id=?", (row["id"],))
 
 
 def sync_file_collections():
