@@ -320,29 +320,37 @@ html[data-theme] .deck-line-today b{color:var(--t-ink)}
 html[data-theme] .deck-line-study{border:1px solid var(--t-btn2-border);background:#fff;color:var(--t-ink);border-radius:999px;padding:10px 0;font:700 14px var(--sans);cursor:pointer}
 html[data-theme] .deck-line-study:hover{background:var(--t-active)}
 
-/* Cards with an image (option 4): the picture fills the front, the word sits on a dark fade;
-   on the back it stays as a faint background behind the translation and examples. */
+/* Cards with an image (option 10): the whole picture sits on top, uncropped, and the word,
+   pronunciation and examples sit on a solid band below it; no gradient over the picture. */
 html[data-theme] .card-image{display:none}
-html[data-theme] .flashcard.has-image .card-image{display:block;position:absolute;inset:0;z-index:0;overflow:hidden;border-radius:inherit}
-html[data-theme] .flashcard.has-image .card-image img{width:100%;height:100%;object-fit:cover;display:block}
-html[data-theme] .flashcard.has-image .card-image::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,31,68,0) 38%,rgba(10,31,68,.85) 100%)}
-html[data-theme] .flashcard.has-image>.card-top,html[data-theme] .flashcard.has-image>.card-content{position:relative;z-index:1}
-html[data-theme] .flashcard.has-image .card-position,html[data-theme] .flashcard.has-image .card-position span{color:#fff}
-html[data-theme] .flashcard.has-image .word-row{margin-top:auto;justify-content:flex-start}
-html[data-theme] .flashcard.has-image .word,html[data-theme] .flashcard.has-image #studyView .word{color:#fff;text-align:left}
-html[data-theme] #studyView .flashcard.has-image .word{color:#fff}
+html[data-theme] .flashcard.has-image,html[data-theme] #studyView .flashcard.has-image{padding:0;overflow:hidden;display:flex;flex-direction:column}
+html[data-theme] .flashcard.has-image .card-image{display:block;position:relative;flex:1 1 0;min-height:110px;background:var(--t-card)}
+html[data-theme] .flashcard.has-image .card-image img{width:100%;height:100%;object-fit:contain;display:block}
+html[data-theme] .flashcard.has-image>.card-top{position:absolute;top:14px;left:18px;right:18px;z-index:1}
+html[data-theme] .flashcard.has-image .card-position{background:rgba(255,255,255,.92);border-radius:999px;padding:4px 10px}
+html[data-theme] .flashcard.has-image>.card-content,html[data-theme] #studyView .flashcard.has-image>.card-content{position:relative;z-index:1;flex:0 0 auto;max-height:58%;overflow:auto;height:auto;background:var(--t-ink);padding:14px 28px 12px}
+html[data-theme] .flashcard.has-image .word,html[data-theme] #studyView .flashcard.has-image .word{font-size:clamp(28px,3.4vw,42px);line-height:1.1}
+html[data-theme] .flashcard.has-image .card-content .example-list,html[data-theme] #studyView .flashcard.has-image .card-content .example-list{gap:6px;margin-top:10px}
+html[data-theme] .flashcard.has-image .card-content .example-card,html[data-theme] #studyView .flashcard.has-image .card-content .example-card{min-height:0;padding:7px 8px 7px 16px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);border-radius:14px;box-shadow:none}
+html[data-theme] .flashcard.has-image .card-content .example-main{font-size:14px}
+html[data-theme] .flashcard.has-image .card-content .speak-btn.small{width:26px;height:26px}
+html[data-theme] .flashcard.has-image .word-row{margin-top:0;justify-content:flex-start}
+html[data-theme] .flashcard.has-image .word,html[data-theme] #studyView .flashcard.has-image .word{color:#fff;text-align:left}
 html[data-theme] .flashcard.has-image .word-meta{justify-content:flex-start}
 html[data-theme] .flashcard.has-image .card-ipa{color:rgba(255,255,255,.8)}
 html[data-theme] .flashcard.has-image .card-content .card-pos{background:rgba(255,255,255,.18);color:#fff}
 html[data-theme] .flashcard.has-image #speakWord{background:#fff;color:var(--t-ink)}
-html[data-theme] .flashcard.has-image .card-content .example-list{margin-top:10px}
-html[data-theme] .flashcard.has-image .card-content .example-card{background:transparent;box-shadow:none;padding:0}
 html[data-theme] .flashcard.has-image .card-content .example-main{color:#fff}
 html[data-theme] .flashcard.has-image .card-content .speak-btn.small{background:rgba(255,255,255,.2);color:#fff}
 html[data-theme] .flashcard.has-image .card-hint{color:rgba(255,255,255,.7);text-align:left;align-self:flex-start}
-html[data-theme] .flashcard.has-image .card-back-content{background:color-mix(in srgb,var(--t-card) 84%,transparent);z-index:2}
-html[data-theme] .flashcard.has-image.revealed .card-image::after{opacity:0}
+html[data-theme] .flashcard.has-image .card-back-content{background:color-mix(in srgb,var(--t-card) 92%,transparent);z-index:2}
 html[data-theme] .flashcard.has-image.revealed .card-image img{opacity:.35}
+/* Phones: the card grows to fit the picture and the whole band instead of scrolling inside a fixed height. */
+@media(max-width:760px){
+  html[data-theme] .flashcard.has-image,html[data-theme] #studyView .flashcard.has-image{height:auto;min-height:0}
+  html[data-theme] .flashcard.has-image .card-image{flex:none;aspect-ratio:400/260;min-height:0}
+  html[data-theme] .flashcard.has-image>.card-content,html[data-theme] #studyView .flashcard.has-image>.card-content{max-height:none;overflow:visible}
+}
 
 /* Back of the card: example translations stay hidden until the sentence (or its eye button) is tapped. */
 html[data-theme] .example-card.can-reveal{cursor:pointer}

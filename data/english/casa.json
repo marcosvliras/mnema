@@ -5,7 +5,7 @@
     "learning_language": "English"
   },
   "deck": "Casa",
-  "source": "Lista fornecida pelo usuário",
+  "source": "local",
   "cards": [
     {
       "terms": {
@@ -29,9 +29,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T00:42:39.794765+00:00",
+      "last_reviewed_at": "2026-11-12T00:32:39.794765+00:00",
       "pronunciation": "/ˈkʊʃən/",
       "image": "data/english/images/general/cushion.svg"
     },
@@ -57,9 +57,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 3,
+      "due_at": "2026-11-12T00:39:09.143705+00:00",
+      "last_reviewed_at": "2026-11-12T00:29:09.143705+00:00",
       "pronunciation": "/ˈspeɪʃəs/"
     },
     {
@@ -84,37 +84,11 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.054434+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈfɝnɪʃɪŋz/"
-    },
-    {
-      "terms": {
-        "English": "skylight",
-        "Portuguese": "claraboia"
-      },
-      "examples": {
-        "English": [
-          "The skylight fills the kitchen with natural light.",
-          "We could see the stars through the skylight at night.",
-          "Rain was leaking through the old skylight."
-        ],
-        "Portuguese": [
-          "A claraboia enche a cozinha de luz natural.",
-          "Dava para ver as estrelas pela claraboia à noite.",
-          "A chuva estava entrando pela claraboia velha."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A window built into a roof or ceiling to let in light.",
-      "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
       "review_total": 1,
-      "due_at": "2026-11-11T11:47:13.289226+00:00",
-      "last_reviewed_at": "2026-11-11T11:37:13.289226+00:00",
-      "pronunciation": "/ˈskaɪˌlaɪt/"
+      "due_at": "2026-11-12T00:47:01.240435+00:00",
+      "last_reviewed_at": "2026-11-12T00:37:01.240435+00:00",
+      "pronunciation": "/ˈfɝnɪʃɪŋz/",
+      "image": "data/english/images/casa/furnishings.svg"
     },
     {
       "terms": {
@@ -138,10 +112,11 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.054920+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈstɛrˌkeɪs/"
+      "review_total": 2,
+      "due_at": "2026-11-12T00:42:54.095900+00:00",
+      "last_reviewed_at": "2026-11-12T00:32:54.095900+00:00",
+      "pronunciation": "/ˈstɛrˌkeɪs/",
+      "image": "data/english/images/casa/staircase.svg"
     },
     {
       "terms": {
@@ -165,9 +140,9 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055055+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T00:41:34.450827+00:00",
+      "last_reviewed_at": "2026-11-12T00:31:34.450827+00:00",
       "pronunciation": "/ˈkoʊzi/"
     },
     {
@@ -192,9 +167,9 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055391+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T00:46:39.230690+00:00",
+      "last_reviewed_at": "2026-11-12T00:36:39.230690+00:00",
       "pronunciation": "/kræmd/"
     },
     {
@@ -219,10 +194,11 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055411+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈpɑtəri/"
+      "review_total": 2,
+      "due_at": "2026-11-12T00:45:45.068764+00:00",
+      "last_reviewed_at": "2026-11-12T00:35:45.068764+00:00",
+      "pronunciation": "/ˈpɑtəri/",
+      "image": "data/english/images/casa/pottery.svg"
     },
     {
       "terms": {
@@ -246,37 +222,10 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055518+00:00",
-      "last_reviewed_at": "",
+      "review_total": 2,
+      "due_at": "2026-11-12T01:21:21.960662+00:00",
+      "last_reviewed_at": "2026-11-12T01:11:21.960662+00:00",
       "pronunciation": "/ˈrumi/"
-    },
-    {
-      "terms": {
-        "English": "plain interior",
-        "Portuguese": "interior simples; decoração sem enfeites"
-      },
-      "examples": {
-        "English": [
-          "The house has a plain interior with white walls.",
-          "I prefer a plain interior to a lot of decoration.",
-          "Behind the colorful front door was a surprisingly plain interior."
-        ],
-        "Portuguese": [
-          "A casa tem um interior simples com paredes brancas.",
-          "Prefiro um interior simples a muita decoração.",
-          "Atrás da porta colorida havia um interior surpreendentemente simples."
-        ]
-      },
-      "part_of_speech": "noun phrase",
-      "meaning": "The inside of a building or room decorated simply, without much ornament.",
-      "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055566+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/pleɪn ɪnˈtɪriər/"
     },
     {
       "terms": {
@@ -300,37 +249,10 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055638+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T00:39:47.637257+00:00",
+      "last_reviewed_at": "2026-11-12T00:29:47.637257+00:00",
       "pronunciation": "/ɡʌt/"
-    },
-    {
-      "terms": {
-        "English": "attic",
-        "Portuguese": "sótão"
-      },
-      "examples": {
-        "English": [
-          "We keep the Christmas decorations in the attic.",
-          "They turned the attic into an extra bedroom.",
-          "I found some old photos in a box in the attic."
-        ],
-        "Portuguese": [
-          "Guardamos os enfeites de Natal no sótão.",
-          "Eles transformaram o sótão em um quarto extra.",
-          "Encontrei umas fotos antigas numa caixa no sótão."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "The space or room just below the roof of a house.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055668+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈætɪk/"
     },
     {
       "terms": {
@@ -354,10 +276,11 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055686+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈbeɪsmənt/"
+      "review_total": 3,
+      "due_at": "2026-11-12T00:41:01.140621+00:00",
+      "last_reviewed_at": "2026-11-12T00:31:01.140621+00:00",
+      "pronunciation": "/ˈbeɪsmənt/",
+      "image": "data/english/images/casa/basement.svg"
     },
     {
       "terms": {
@@ -381,10 +304,11 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055727+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/pɔrtʃ/"
+      "review_total": 1,
+      "due_at": "2026-11-12T00:42:50.460373+00:00",
+      "last_reviewed_at": "2026-11-12T00:32:50.460373+00:00",
+      "pronunciation": "/pɔrtʃ/",
+      "image": "data/english/images/casa/porch.svg"
     },
     {
       "terms": {
@@ -408,10 +332,11 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-11T11:49:32.675846+00:00",
-      "last_reviewed_at": "2026-11-11T11:39:32.675846+00:00",
-      "pronunciation": "/ˈhɔlˌweɪ/"
+      "review_total": 3,
+      "due_at": "2026-11-12T00:43:04.966815+00:00",
+      "last_reviewed_at": "2026-11-12T00:33:04.966815+00:00",
+      "pronunciation": "/ˈhɔlˌweɪ/",
+      "image": "data/english/images/casa/hallway.svg"
     },
     {
       "terms": {
@@ -435,10 +360,11 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-11T11:49:46.138545+00:00",
-      "last_reviewed_at": "2026-11-11T11:39:46.138545+00:00",
-      "pronunciation": "/rʌɡ/"
+      "review_total": 4,
+      "due_at": "2026-11-12T00:41:47.390895+00:00",
+      "last_reviewed_at": "2026-11-12T00:31:47.390895+00:00",
+      "pronunciation": "/rʌɡ/",
+      "image": "data/english/images/casa/rug.svg"
     },
     {
       "terms": {
@@ -462,10 +388,11 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-11T11:49:57.885050+00:00",
-      "last_reviewed_at": "2026-11-11T11:39:57.885050+00:00",
-      "pronunciation": "/duˈveɪ/"
+      "review_total": 3,
+      "due_at": "2026-11-12T00:39:02.094680+00:00",
+      "last_reviewed_at": "2026-11-12T00:29:02.094680+00:00",
+      "pronunciation": "/duˈveɪ/",
+      "image": "data/english/images/casa/duvet.svg"
     },
     {
       "terms": {
@@ -487,12 +414,13 @@
       "part_of_speech": "noun",
       "meaning": "A tall piece of furniture where you hang clothes.",
       "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 1,
+      "review_streak": 0,
       "review_correct": 1,
-      "review_total": 1,
-      "due_at": "2026-11-12T11:39:03.572011+00:00",
-      "last_reviewed_at": "2026-11-11T11:39:03.572011+00:00",
-      "pronunciation": "/ˈwɔrˌdroʊb/"
+      "review_total": 2,
+      "due_at": "2026-11-12T00:47:15.268920+00:00",
+      "last_reviewed_at": "2026-11-12T00:37:15.268920+00:00",
+      "pronunciation": "/ˈwɔrˌdroʊb/",
+      "image": "data/english/images/casa/wardrobe.svg"
     },
     {
       "terms": {
@@ -516,10 +444,11 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055922+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈfɔsɪt/"
+      "review_total": 2,
+      "due_at": "2026-11-12T00:46:18.817901+00:00",
+      "last_reviewed_at": "2026-11-12T00:36:18.817901+00:00",
+      "pronunciation": "/ˈfɔsɪt/",
+      "image": "data/english/images/casa/faucet.svg"
     },
     {
       "terms": {
@@ -543,10 +472,11 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055956+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈkʌbərd/"
+      "review_total": 2,
+      "due_at": "2026-11-12T00:41:05.324680+00:00",
+      "last_reviewed_at": "2026-11-12T00:31:05.324680+00:00",
+      "pronunciation": "/ˈkʌbərd/",
+      "image": "data/english/images/casa/cupboard.svg"
     },
     {
       "terms": {
@@ -570,10 +500,11 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-11T11:49:14.350921+00:00",
-      "last_reviewed_at": "2026-11-11T11:39:14.350921+00:00",
-      "pronunciation": "/ˈaʊtˌlɛt/"
+      "review_total": 2,
+      "due_at": "2026-11-12T00:38:47.801907+00:00",
+      "last_reviewed_at": "2026-11-12T00:28:47.801907+00:00",
+      "pronunciation": "/ˈaʊtˌlɛt/",
+      "image": "data/english/images/casa/outlet.svg"
     },
     {
       "terms": {
@@ -597,37 +528,11 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056006+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈlaɪt ˌswɪtʃ/"
-    },
-    {
-      "terms": {
-        "English": "fireplace",
-        "Portuguese": "lareira"
-      },
-      "examples": {
-        "English": [
-          "We sat by the fireplace and drank hot chocolate.",
-          "The living room has a stone fireplace.",
-          "They hung stockings above the fireplace."
-        ],
-        "Portuguese": [
-          "Sentamos perto da lareira e tomamos chocolate quente.",
-          "A sala tem uma lareira de pedra.",
-          "Eles penduraram meias em cima da lareira."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "An open place in a wall of a room where a fire is lit.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056043+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈfaɪərˌpleɪs/"
+      "review_total": 1,
+      "due_at": "2026-11-12T00:45:50.909123+00:00",
+      "last_reviewed_at": "2026-11-12T00:35:50.909123+00:00",
+      "pronunciation": "/ˈlaɪt ˌswɪtʃ/",
+      "image": "data/english/images/casa/light-switch.svg"
     },
     {
       "terms": {
@@ -651,37 +556,10 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056283+00:00",
-      "last_reviewed_at": "",
+      "review_total": 2,
+      "due_at": "2026-11-12T00:41:38.722313+00:00",
+      "last_reviewed_at": "2026-11-12T00:31:38.722313+00:00",
       "pronunciation": "/ˈmɔrɡɪdʒ/"
-    },
-    {
-      "terms": {
-        "English": "landlord",
-        "Portuguese": "senhorio; proprietário (do imóvel alugado)"
-      },
-      "examples": {
-        "English": [
-          "Our landlord raised the rent again.",
-          "I called the landlord about the broken heater.",
-          "The landlord doesn't allow pets."
-        ],
-        "Portuguese": [
-          "Nosso senhorio aumentou o aluguel de novo.",
-          "Liguei para o proprietário por causa do aquecedor quebrado.",
-          "O proprietário não permite animais de estimação."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A person who owns a house or apartment and rents it to others.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056318+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈlændˌlɔrd/"
     },
     {
       "terms": {
@@ -705,9 +583,9 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-11T11:50:06.812999+00:00",
-      "last_reviewed_at": "2026-11-11T11:40:06.812999+00:00",
+      "review_total": 3,
+      "due_at": "2026-11-12T00:46:23.481809+00:00",
+      "last_reviewed_at": "2026-11-12T00:36:23.481809+00:00",
       "pronunciation": "/ˈtɛnənt/"
     },
     {
@@ -732,9 +610,9 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056364+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T00:40:57.998368+00:00",
+      "last_reviewed_at": "2026-11-12T00:30:57.998368+00:00",
       "pronunciation": "/lis/"
     },
     {
@@ -759,9 +637,9 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056383+00:00",
-      "last_reviewed_at": "",
+      "review_total": 2,
+      "due_at": "2026-11-12T00:38:41.453795+00:00",
+      "last_reviewed_at": "2026-11-12T00:28:41.453795+00:00",
       "pronunciation": "/juˈtɪləti ˌbɪlz/"
     },
     {
@@ -786,10 +664,11 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056401+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈklʌtərd/"
+      "review_total": 4,
+      "due_at": "2026-11-12T00:45:54.832827+00:00",
+      "last_reviewed_at": "2026-11-12T00:35:54.832827+00:00",
+      "pronunciation": "/ˈklʌtərd/",
+      "image": "data/english/images/casa/cluttered.svg"
     },
     {
       "terms": {
@@ -813,37 +692,10 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056424+00:00",
-      "last_reviewed_at": "",
+      "review_total": 2,
+      "due_at": "2026-11-12T00:46:13.025651+00:00",
+      "last_reviewed_at": "2026-11-12T00:36:13.025651+00:00",
       "pronunciation": "/kræmpt/"
-    },
-    {
-      "terms": {
-        "English": "drafty",
-        "Portuguese": "com corrente de ar; cheio de frestas"
-      },
-      "examples": {
-        "English": [
-          "The old house is drafty in winter.",
-          "We need to fix those drafty windows.",
-          "It's a lovely room, but a bit drafty."
-        ],
-        "Portuguese": [
-          "A casa velha tem muita corrente de ar no inverno.",
-          "Precisamos consertar aquelas janelas cheias de frestas.",
-          "É um quarto lindo, mas entra um pouco de vento frio."
-        ]
-      },
-      "part_of_speech": "adjective",
-      "meaning": "Letting cold air come in, usually through gaps in windows or doors.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056449+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈdræfti/"
     },
     {
       "terms": {
@@ -867,10 +719,11 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056467+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈliki/"
+      "review_total": 1,
+      "due_at": "2026-11-12T00:45:35.441828+00:00",
+      "last_reviewed_at": "2026-11-12T00:35:35.441828+00:00",
+      "pronunciation": "/ˈliki/",
+      "image": "data/english/images/casa/leaky.svg"
     },
     {
       "terms": {
@@ -894,37 +747,10 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056484+00:00",
-      "last_reviewed_at": "",
+      "review_total": 2,
+      "due_at": "2026-11-12T00:46:29.088048+00:00",
+      "last_reviewed_at": "2026-11-12T00:36:29.088048+00:00",
       "pronunciation": "/ˈrɛnəˌveɪt/"
-    },
-    {
-      "terms": {
-        "English": "declutter",
-        "Portuguese": "destralhar; desentulhar; organizar tirando excessos"
-      },
-      "examples": {
-        "English": [
-          "I spent the weekend decluttering my closet.",
-          "Decluttering the house made it feel so much bigger.",
-          "We need to declutter before we move."
-        ],
-        "Portuguese": [
-          "Passei o fim de semana destralhando meu armário.",
-          "Tirar o excesso de coisas da casa fez ela parecer muito maior.",
-          "Precisamos desentulhar antes de nos mudarmos."
-        ]
-      },
-      "part_of_speech": "verb",
-      "meaning": "To remove things you do not need from a place to make it tidier.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056501+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/diˈklʌtər/"
     },
     {
       "terms": {
@@ -948,10 +774,11 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056520+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈplʌmɪŋ/"
+      "review_total": 1,
+      "due_at": "2026-11-12T00:39:24.068809+00:00",
+      "last_reviewed_at": "2026-11-12T00:29:24.068809+00:00",
+      "pronunciation": "/ˈplʌmɪŋ/",
+      "image": "data/english/images/casa/plumbing.svg"
     },
     {
       "terms": {
@@ -975,10 +802,11 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056538+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈwaɪərɪŋ/"
+      "review_total": 2,
+      "due_at": "2026-11-12T00:45:39.047642+00:00",
+      "last_reviewed_at": "2026-11-12T00:35:39.047642+00:00",
+      "pronunciation": "/ˈwaɪərɪŋ/",
+      "image": "data/english/images/casa/wiring.svg"
     },
     {
       "terms": {
@@ -1002,9 +830,9 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056599+00:00",
-      "last_reviewed_at": "",
+      "review_total": 3,
+      "due_at": "2026-11-12T00:40:13.953770+00:00",
+      "last_reviewed_at": "2026-11-12T00:30:13.953770+00:00",
       "pronunciation": "/ˈleɪˌaʊt/"
     },
     {
@@ -1029,64 +857,10 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056617+00:00",
-      "last_reviewed_at": "",
+      "review_total": 2,
+      "due_at": "2026-11-12T00:41:44.666779+00:00",
+      "last_reviewed_at": "2026-11-12T00:31:44.666779+00:00",
       "pronunciation": "/ˌoʊpən ˈplæn/"
-    },
-    {
-      "terms": {
-        "English": "en suite",
-        "Portuguese": "suíte; banheiro privativo (no quarto)"
-      },
-      "examples": {
-        "English": [
-          "The master bedroom has an en suite.",
-          "Each room in the hotel has an en suite bathroom.",
-          "We're adding an en suite to the guest room."
-        ],
-        "Portuguese": [
-          "O quarto principal tem banheiro privativo.",
-          "Cada quarto do hotel tem um banheiro privativo.",
-          "Vamos fazer uma suíte no quarto de hóspedes."
-        ]
-      },
-      "part_of_speech": "noun; adjective",
-      "meaning": "A bathroom connected directly to a bedroom.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056635+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˌɑn ˈswit/"
-    },
-    {
-      "terms": {
-        "English": "housewarming",
-        "Portuguese": "festa de casa nova; chá de casa nova"
-      },
-      "examples": {
-        "English": [
-          "We're having a housewarming on Saturday.",
-          "She brought a plant as a housewarming gift.",
-          "Everyone from work came to our housewarming party."
-        ],
-        "Portuguese": [
-          "Vamos dar uma festa de casa nova no sábado.",
-          "Ela trouxe uma planta de presente de casa nova.",
-          "Todo mundo do trabalho veio à nossa festa de casa nova."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A party held to celebrate moving into a new home.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056683+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈhaʊsˌwɔrmɪŋ/"
     },
     {
       "terms": {
@@ -1110,9 +884,9 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056700+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T00:42:22.582063+00:00",
+      "last_reviewed_at": "2026-11-12T00:32:22.582063+00:00",
       "pronunciation": "/ˈhaʊsˌhoʊld ˈtʃɔrz/"
     },
     {
@@ -1137,10 +911,11 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056717+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/əˈplaɪəns/"
+      "review_total": 1,
+      "due_at": "2026-11-12T00:41:18.288393+00:00",
+      "last_reviewed_at": "2026-11-12T00:31:18.288393+00:00",
+      "pronunciation": "/əˈplaɪəns/",
+      "image": "data/english/images/casa/appliance.svg"
     },
     {
       "terms": {
@@ -1164,10 +939,11 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056749+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈdɔrˌbɛl/"
+      "review_total": 2,
+      "due_at": "2026-11-12T00:46:03.346450+00:00",
+      "last_reviewed_at": "2026-11-12T00:36:03.346450+00:00",
+      "pronunciation": "/ˈdɔrˌbɛl/",
+      "image": "data/english/images/casa/doorbell.svg"
     },
     {
       "terms": {
@@ -1191,10 +967,11 @@
       "source": "Sugestões do assistente (vocabulário de casa)",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056769+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˌbækˈjɑrd/"
+      "review_total": 2,
+      "due_at": "2026-11-12T00:41:28.718150+00:00",
+      "last_reviewed_at": "2026-11-12T00:31:28.718150+00:00",
+      "pronunciation": "/ˌbækˈjɑrd/",
+      "image": "data/english/images/casa/backyard.svg"
     }
   ]
 }
