@@ -705,6 +705,94 @@
       "part_of_speech": "expression",
       "meaning": "To calm down or make a tense situation less intense.",
       "source": "Lista fornecida pelo usuário"
+    },
+    {
+      "terms": {
+        "English": "I think otherwise",
+        "Portuguese": "eu penso diferente; eu discordo; acho que não"
+      },
+      "examples": {
+        "English": [
+          "Everyone says the plan will work, but I think otherwise.",
+          "You might believe it's too expensive, but I think otherwise.",
+          "My boss wants to launch next week; I think otherwise, because we're not ready."
+        ],
+        "Portuguese": [
+          "Todo mundo diz que o plano vai dar certo, mas eu penso diferente.",
+          "Você pode achar que é caro demais, mas eu discordo.",
+          "Meu chefe quer lançar semana que vem; eu penso diferente, porque não estamos prontos."
+        ]
+      },
+      "pronunciation": "/aɪ ˈθɪŋk ˈʌðɚˌwaɪz/",
+      "part_of_speech": "expression",
+      "meaning": "A polite way to say you have a different opinion from someone else.",
+      "source": "Lista fornecida pelo usuário"
+    },
+    {
+      "terms": {
+        "English": "I'm on the fence",
+        "Portuguese": "estou em dúvida; estou indeciso; estou em cima do muro"
+      },
+      "examples": {
+        "English": [
+          "I'm on the fence about buying a new car this year.",
+          "Are you coming to the party? I'm on the fence.",
+          "I'm still on the fence about accepting the job offer."
+        ],
+        "Portuguese": [
+          "Estou em dúvida sobre comprar um carro novo este ano.",
+          "Você vai à festa? Estou indeciso.",
+          "Ainda estou em dúvida se aceito a oferta de emprego."
+        ]
+      },
+      "pronunciation": "/aɪm ɑn ðə ˈfɛns/",
+      "part_of_speech": "expression",
+      "meaning": "To be undecided between two options or opinions.",
+      "source": "Lista fornecida pelo usuário"
+    },
+    {
+      "terms": {
+        "English": "from what I gather",
+        "Portuguese": "pelo que entendi; pelo que pude perceber"
+      },
+      "examples": {
+        "English": [
+          "From what I gather, the meeting has been moved to Thursday.",
+          "From what I gather, she wants to keep the current schedule.",
+          "The new policy only applies to new customers, from what I gather."
+        ],
+        "Portuguese": [
+          "Pelo que entendi, a reunião foi transferida para quinta-feira.",
+          "Pelo que pude perceber, ela quer manter o cronograma atual.",
+          "Pelo que entendi, a nova política só se aplica a novos clientes."
+        ]
+      },
+      "pronunciation": "/frəm wʌt aɪ ˈɡæðɚ/",
+      "part_of_speech": "expression",
+      "meaning": "Used to introduce what you believe to be true based on the information you have.",
+      "source": "Lista fornecida pelo usuário"
+    },
+    {
+      "terms": {
+        "English": "before we go any further",
+        "Portuguese": "antes de continuarmos; antes de prosseguirmos"
+      },
+      "examples": {
+        "English": [
+          "Before we go any further, let’s make sure we agree on the goal.",
+          "Can I ask a quick question before we go any further?",
+          "Before we go any further with the plan, we need to check the budget."
+        ],
+        "Portuguese": [
+          "Antes de prosseguirmos, vamos confirmar que estamos de acordo quanto ao objetivo.",
+          "Posso fazer uma pergunta rápida antes de continuarmos?",
+          "Antes de seguirmos adiante com o plano, precisamos conferir o orçamento."
+        ]
+      },
+      "pronunciation": "/bɪˈfɔr wi ɡoʊ ˈɛni ˈfɝðɚ/",
+      "part_of_speech": "expression",
+      "meaning": "Used to pause a discussion or process to address something before continuing.",
+      "source": "Lista fornecida pelo usuário"
     }
   ]
 }

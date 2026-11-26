@@ -1723,22 +1723,26 @@
     {
       "terms": {
         "English": "hold up",
-        "Portuguese": "atrasar; sustentar"
+        "Portuguese": "resistir; aguentar; se sustentar"
       },
       "examples": {
         "English": [
-          "Traffic held us up for an hour.",
-          "The accident held up the buses.",
-          "We were held up by a long security check."
+          "This software holds up under pressure.",
+          "His argument doesn't hold up.",
+          "This old laptop still holds up.",
+          "Our system held up against heavy traffic.",
+          "The movie holds up even after 20 years."
         ],
         "Portuguese": [
-          "O trânsito nos atrasou por uma hora.",
-          "O acidente atrasou os ônibus.",
-          "Fomos atrasados por uma longa inspeção de segurança."
+          "Este software aguenta bem a pressão.",
+          "O argumento dele não se sustenta.",
+          "Esse notebook antigo ainda dá conta do recado.",
+          "Nosso sistema resistiu a um tráfego intenso.",
+          "O filme continua bom mesmo depois de 20 anos."
         ]
       },
       "part_of_speech": "phrasal verb",
-      "meaning": "Atrasar.",
+      "meaning": "To remain strong, valid, or good under pressure or over time.",
       "source": "A Frequency Dictionary of Contemporary American English (Davies & Gardner, 2010), seção 30",
       "review_streak": 0,
       "review_correct": 0,

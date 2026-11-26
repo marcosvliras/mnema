@@ -5,30 +5,8 @@
     "learning_language": "English"
   },
   "deck": "Adjetivos",
-  "source": "Lista fornecida pelo usuário",
+  "source": "local",
   "cards": [
-    {
-      "terms": {
-        "English": "pleasant",
-        "Portuguese": "agradável"
-      },
-      "examples": {
-        "English": [
-          "We had a pleasant evening with our friends.",
-          "The weather was pleasant, so we walked to the beach.",
-          "She has a very pleasant voice."
-        ],
-        "Portuguese": [
-          "Tivemos uma noite agradável com nossos amigos.",
-          "O tempo estava agradável, então fomos a pé até a praia.",
-          "Ela tem uma voz muito agradável."
-        ]
-      },
-      "pronunciation": "/ˈplɛzənt/",
-      "part_of_speech": "adjective",
-      "meaning": "Enjoyable, nice, or giving a feeling of satisfaction.",
-      "source": "Lista fornecida pelo usuário"
-    },
     {
       "terms": {
         "English": "rusty",
@@ -51,9 +29,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 2,
-      "due_at": "2026-10-23T13:26:30.902626+00:00",
-      "last_reviewed_at": "2026-10-23T13:16:30.902626+00:00",
+      "review_total": 3,
+      "due_at": "2026-11-12T23:57:17.010582+00:00",
+      "last_reviewed_at": "2026-11-12T23:47:17.010582+00:00",
       "pronunciation": "/ˈrʌsti/",
       "image": "data/english/images/general/rusty.svg"
     },
@@ -77,11 +55,11 @@
       "part_of_speech": "adjective",
       "meaning": "Worried or anxious about something or someone.",
       "source": "Preply",
-      "review_streak": 1,
-      "review_correct": 1,
-      "review_total": 3,
-      "due_at": "2026-11-05T22:47:00.941370+00:00",
-      "last_reviewed_at": "2026-11-04T22:47:00.941370+00:00",
+      "review_streak": 3,
+      "review_correct": 3,
+      "review_total": 5,
+      "due_at": "2026-11-19T23:48:37.039978+00:00",
+      "last_reviewed_at": "2026-11-12T23:48:37.039978+00:00",
       "pronunciation": "/kənˈsɝnd/"
     },
     {
@@ -131,11 +109,11 @@
       "part_of_speech": "adjective",
       "meaning": "Able to grow or expand easily as demand increases.",
       "source": "Preply",
-      "review_streak": 1,
-      "review_correct": 1,
-      "review_total": 1,
-      "due_at": "2026-10-24T12:57:56.736284+00:00",
-      "last_reviewed_at": "2026-10-23T12:57:56.736284+00:00",
+      "review_streak": 2,
+      "review_correct": 2,
+      "review_total": 2,
+      "due_at": "2026-11-15T23:45:39.702662+00:00",
+      "last_reviewed_at": "2026-11-12T23:45:39.702662+00:00",
       "pronunciation": "/ˈskeɪləbəl/"
     },
     {
@@ -160,9 +138,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:58:53.789767+00:00",
+      "last_reviewed_at": "2026-11-12T23:48:53.789767+00:00",
       "pronunciation": "/ˈkɔʃəs/"
     },
     {
@@ -187,9 +165,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-02T23:21:26.697477+00:00",
-      "last_reviewed_at": "2026-11-02T23:11:26.697477+00:00",
+      "review_total": 3,
+      "due_at": "2026-11-12T23:51:54.103132+00:00",
+      "last_reviewed_at": "2026-11-12T23:41:54.103132+00:00",
       "pronunciation": "/ˌædvənˈteɪdʒəs/"
     },
     {
@@ -241,9 +219,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-10-28T12:32:02.893859+00:00",
-      "last_reviewed_at": "2026-10-28T12:22:02.893859+00:00",
+      "review_total": 2,
+      "due_at": "2026-11-12T23:51:21.104675+00:00",
+      "last_reviewed_at": "2026-11-12T23:41:21.104675+00:00",
       "pronunciation": "/dɪˈmændɪŋ/"
     },
     {
@@ -268,9 +246,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-13T00:00:53.379216+00:00",
+      "last_reviewed_at": "2026-11-12T23:50:53.379216+00:00",
       "pronunciation": "/ˌoʊvərˈweɪt/"
     },
     {
@@ -295,9 +273,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-13T00:00:12.364436+00:00",
+      "last_reviewed_at": "2026-11-12T23:50:12.364436+00:00",
       "pronunciation": "/kənˈflɪktɪŋ/"
     },
     {
@@ -322,9 +300,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-04T23:17:37.955536+00:00",
-      "last_reviewed_at": "2026-11-04T23:07:37.955536+00:00",
+      "review_total": 2,
+      "due_at": "2026-11-12T23:52:23.427813+00:00",
+      "last_reviewed_at": "2026-11-12T23:42:23.427813+00:00",
       "pronunciation": "/wɪðˈdrɔn/"
     },
     {
@@ -376,9 +354,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 2,
-      "due_at": "2026-11-04T23:19:04.740681+00:00",
-      "last_reviewed_at": "2026-11-04T23:09:04.740681+00:00",
+      "review_total": 3,
+      "due_at": "2026-11-12T23:53:49.937069+00:00",
+      "last_reviewed_at": "2026-11-12T23:43:49.937069+00:00",
       "pronunciation": "/proʊˈtrudɪŋ/"
     },
     {
@@ -403,9 +381,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 3,
-      "due_at": "2026-10-28T12:23:10.240271+00:00",
-      "last_reviewed_at": "2026-10-28T12:13:10.240271+00:00",
+      "review_total": 4,
+      "due_at": "2026-11-12T23:56:52.281706+00:00",
+      "last_reviewed_at": "2026-11-12T23:46:52.281706+00:00",
       "pronunciation": "/ˈkrʊkɪd/"
     },
     {
@@ -457,9 +435,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-13T00:01:01.000814+00:00",
+      "last_reviewed_at": "2026-11-12T23:51:01.000814+00:00",
       "pronunciation": "/ˈmɛsi/"
     },
     {
@@ -482,11 +460,11 @@
       "part_of_speech": "adjective",
       "meaning": "Suitable or right for a particular situation.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-13T23:39:08.782428+00:00",
+      "last_reviewed_at": "2026-11-12T23:39:08.782428+00:00",
       "pronunciation": "/əˈproʊpriət/"
     },
     {
@@ -538,9 +516,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 2,
+      "due_at": "2026-11-12T23:56:09.902586+00:00",
+      "last_reviewed_at": "2026-11-12T23:46:09.902586+00:00",
       "pronunciation": "/taɪt/"
     },
     {
@@ -590,11 +568,11 @@
       "part_of_speech": "adjective",
       "meaning": "Probably going to happen or be true.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-13T23:46:05.896233+00:00",
+      "last_reviewed_at": "2026-11-12T23:46:05.896233+00:00",
       "pronunciation": "/ˈlaɪkli/"
     },
     {
@@ -644,11 +622,11 @@
       "part_of_speech": "adjective",
       "meaning": "Willing and able to talk and share information.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-13T23:51:10.823040+00:00",
+      "last_reviewed_at": "2026-11-12T23:51:10.823040+00:00",
       "pronunciation": "/kəˈmjunəˌkeɪtɪv/"
     },
     {
@@ -779,11 +757,11 @@
       "part_of_speech": "adjective",
       "meaning": "Expensive (informal).",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-13T23:48:27.290754+00:00",
+      "last_reviewed_at": "2026-11-12T23:48:27.290754+00:00",
       "pronunciation": "/ˈpraɪsi/"
     },
     {
@@ -808,9 +786,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-13T00:01:04.968628+00:00",
+      "last_reviewed_at": "2026-11-12T23:51:04.968628+00:00",
       "pronunciation": "/rɪˈlaɪəbəl/"
     },
     {
@@ -862,9 +840,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-10-22T11:45:10.056834+00:00",
-      "last_reviewed_at": "2026-10-22T11:35:10.056834+00:00",
+      "review_total": 2,
+      "due_at": "2026-11-12T23:56:20.220752+00:00",
+      "last_reviewed_at": "2026-11-12T23:46:20.220752+00:00",
       "pronunciation": "/ˈdɛrɪŋ/"
     },
     {
@@ -887,11 +865,11 @@
       "part_of_speech": "adjective",
       "meaning": "Belonging naturally to something; coming from within.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-13T23:44:41.698383+00:00",
+      "last_reviewed_at": "2026-11-12T23:44:41.698383+00:00",
       "pronunciation": "/ɪnˈtrɪnzɪk/"
     },
     {
@@ -943,9 +921,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:59:34.538628+00:00",
+      "last_reviewed_at": "2026-11-12T23:49:34.538628+00:00",
       "pronunciation": "/rɪˈwɔrdɪŋ/"
     },
     {
@@ -968,11 +946,11 @@
       "part_of_speech": "adjective",
       "meaning": "Not treating people equally or fairly.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-13T23:48:32.682747+00:00",
+      "last_reviewed_at": "2026-11-12T23:48:32.682747+00:00",
       "pronunciation": "/ʌnˈfɛr/"
     },
     {
@@ -1051,9 +1029,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:58:12.208902+00:00",
+      "last_reviewed_at": "2026-11-12T23:48:12.208902+00:00",
       "pronunciation": "/əˈstɑnɪʃt/"
     },
     {
@@ -1078,9 +1056,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 2,
+      "due_at": "2026-11-12T23:55:35.678145+00:00",
+      "last_reviewed_at": "2026-11-12T23:45:35.678145+00:00",
       "pronunciation": "/ʌnˈplɛzənt/"
     },
     {
@@ -1132,9 +1110,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 2,
-      "due_at": "2026-10-20T23:41:36.130489+00:00",
-      "last_reviewed_at": "2026-10-20T23:31:36.130489+00:00",
+      "review_total": 3,
+      "due_at": "2026-11-12T23:59:49.043777+00:00",
+      "last_reviewed_at": "2026-11-12T23:49:49.043777+00:00",
       "pronunciation": "/ˌoʊvərˈwɛlmd/"
     },
     {
@@ -1157,11 +1135,11 @@
       "part_of_speech": "adjective",
       "meaning": "Able to learn, understand, and think well.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-13T23:46:24.723273+00:00",
+      "last_reviewed_at": "2026-11-12T23:46:24.723273+00:00",
       "pronunciation": "/ɪnˈtɛlədʒənt/"
     },
     {
@@ -1186,9 +1164,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-13T00:00:29.326591+00:00",
+      "last_reviewed_at": "2026-11-12T23:50:29.326591+00:00",
       "pronunciation": "/kəˈmɪtɪd/"
     },
     {
@@ -1267,9 +1245,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-03T11:32:56.956797+00:00",
-      "last_reviewed_at": "2026-11-03T11:22:56.956797+00:00",
+      "review_total": 2,
+      "due_at": "2026-11-12T23:49:03.183078+00:00",
+      "last_reviewed_at": "2026-11-12T23:39:03.183078+00:00",
       "pronunciation": "/naɪˈiv/"
     },
     {
@@ -1375,9 +1353,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:58:42.853407+00:00",
+      "last_reviewed_at": "2026-11-12T23:48:42.853407+00:00",
       "pronunciation": "/ˈtʃɪli/"
     },
     {
@@ -1402,9 +1380,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:55:56.039388+00:00",
+      "last_reviewed_at": "2026-11-12T23:45:56.039388+00:00",
       "pronunciation": "/ˈbɔɪlɪŋ/",
       "image": "data/english/images/general/boiling.svg"
     },
@@ -1458,9 +1436,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-10-19T00:35:48.656107+00:00",
-      "last_reviewed_at": "2026-10-19T00:25:48.656107+00:00",
+      "review_total": 2,
+      "due_at": "2026-11-12T23:56:40.225804+00:00",
+      "last_reviewed_at": "2026-11-12T23:46:40.225804+00:00",
       "pronunciation": "/ˈiɡər/"
     },
     {
@@ -1483,11 +1461,11 @@
       "part_of_speech": "adjective",
       "meaning": "Not allowed by a country's constitution.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-13T23:39:45.646160+00:00",
+      "last_reviewed_at": "2026-11-12T23:39:45.646160+00:00",
       "pronunciation": "/ˌʌnkɑnstəˈtuʃənəl/"
     },
     {
@@ -1512,9 +1490,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:55:27.204652+00:00",
+      "last_reviewed_at": "2026-11-12T23:45:27.204652+00:00",
       "pronunciation": "/ˌkʌtɪŋ ˈɛdʒ/"
     },
     {
@@ -1591,11 +1569,11 @@
       "part_of_speech": "adjective",
       "meaning": "Annoyed because you cannot do or achieve something.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-13T23:44:48.712750+00:00",
+      "last_reviewed_at": "2026-11-12T23:44:48.712750+00:00",
       "pronunciation": "/ˈfrʌˌstreɪtɪd/"
     },
     {
@@ -1701,9 +1679,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-10-23T13:31:44.045050+00:00",
-      "last_reviewed_at": "2026-10-23T13:21:44.045050+00:00",
+      "review_total": 2,
+      "due_at": "2026-11-12T23:55:17.902047+00:00",
+      "last_reviewed_at": "2026-11-12T23:45:17.902047+00:00",
       "pronunciation": "/ˈtæktfəl/"
     },
     {
@@ -1728,9 +1706,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:54:28.869472+00:00",
+      "last_reviewed_at": "2026-11-12T23:44:28.869472+00:00",
       "pronunciation": "/ˌaʊtˈspoʊkən/"
     },
     {
@@ -1809,9 +1787,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:59:42.091265+00:00",
+      "last_reviewed_at": "2026-11-12T23:49:42.091265+00:00",
       "pronunciation": "/ˌoʊld ˈfæʃənd/"
     },
     {
@@ -1836,9 +1814,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:57:38.541531+00:00",
+      "last_reviewed_at": "2026-11-12T23:47:38.541531+00:00",
       "pronunciation": "/ˌbɑləˈniz/"
     },
     {
@@ -1863,9 +1841,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-10-19T23:39:07.209357+00:00",
-      "last_reviewed_at": "2026-10-19T23:29:07.209357+00:00",
+      "review_total": 2,
+      "due_at": "2026-11-12T23:53:03.844125+00:00",
+      "last_reviewed_at": "2026-11-12T23:43:03.844125+00:00",
       "pronunciation": "/ˈɪntrɪkət/"
     },
     {
@@ -1917,9 +1895,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:59:07.060186+00:00",
+      "last_reviewed_at": "2026-11-12T23:49:07.060186+00:00",
       "pronunciation": "/dɪm/"
     },
     {
@@ -2052,9 +2030,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 2,
-      "due_at": "2026-11-03T11:27:26.405270+00:00",
-      "last_reviewed_at": "2026-11-03T11:17:26.405270+00:00",
+      "review_total": 3,
+      "due_at": "2026-11-12T23:56:46.782592+00:00",
+      "last_reviewed_at": "2026-11-12T23:46:46.782592+00:00",
       "pronunciation": "/ˈmɪstʃɪvəs/"
     },
     {
@@ -2106,9 +2084,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:58:59.953653+00:00",
+      "last_reviewed_at": "2026-11-12T23:48:59.953653+00:00",
       "pronunciation": "/ˈleɪzi/"
     },
     {
@@ -2133,9 +2111,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:59:58.216361+00:00",
+      "last_reviewed_at": "2026-11-12T23:49:58.216361+00:00",
       "pronunciation": "/ˌswit ən ˈsaʊər/"
     },
     {
@@ -2187,9 +2165,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:55:07.780704+00:00",
+      "last_reviewed_at": "2026-11-12T23:45:07.780704+00:00",
       "pronunciation": "/ˈpɔɪntləs/"
     },
     {
@@ -2295,9 +2273,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-10-19T00:35:47.533675+00:00",
-      "last_reviewed_at": "2026-10-19T00:25:47.533675+00:00",
+      "review_total": 2,
+      "due_at": "2026-11-12T23:57:24.435064+00:00",
+      "last_reviewed_at": "2026-11-12T23:47:24.435064+00:00",
       "pronunciation": "/ˈɛldərli/"
     },
     {
@@ -2376,9 +2354,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:57:56.838842+00:00",
+      "last_reviewed_at": "2026-11-12T23:47:56.838842+00:00",
       "pronunciation": "/smuð/"
     },
     {
@@ -2401,11 +2379,11 @@
       "part_of_speech": "adjective",
       "meaning": "Giving attention to avoid harm or mistakes.",
       "source": "Preply",
-      "review_streak": 1,
+      "review_streak": 0,
       "review_correct": 2,
-      "review_total": 4,
-      "due_at": "2026-10-21T23:15:43.403270+00:00",
-      "last_reviewed_at": "2026-10-20T23:15:43.403270+00:00",
+      "review_total": 5,
+      "due_at": "2026-11-12T23:59:10.226056+00:00",
+      "last_reviewed_at": "2026-11-12T23:49:10.226056+00:00",
       "pronunciation": "/ˈkɛrfəl/"
     },
     {
@@ -2430,9 +2408,9 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-20T11:19:17.053961+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:58:22.547830+00:00",
+      "last_reviewed_at": "2026-11-12T23:48:22.547830+00:00",
       "pronunciation": "/ˌdɪsprəˈpɔːrʃənət/"
     },
     {
@@ -2484,9 +2462,9 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-20T11:19:17.054053+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:48:21.095529+00:00",
+      "last_reviewed_at": "2026-11-12T23:38:21.095529+00:00",
       "pronunciation": "/dɪˈskrɛdɪtɪd/"
     },
     {
@@ -2565,9 +2543,9 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-02T23:26:54.485939+00:00",
-      "last_reviewed_at": "2026-11-02T23:16:54.485939+00:00",
+      "review_total": 2,
+      "due_at": "2026-11-12T23:57:02.597593+00:00",
+      "last_reviewed_at": "2026-11-12T23:47:02.597593+00:00",
       "pronunciation": "/ˈfɔːrmɪdəbəl/"
     },
     {
@@ -2590,11 +2568,11 @@
       "part_of_speech": "adjective / verb",
       "meaning": "Showing courage in a difficult or dangerous situation.",
       "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-20T11:19:17.054318+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-13T23:45:45.335018+00:00",
+      "last_reviewed_at": "2026-11-12T23:45:45.335018+00:00",
       "pronunciation": "/breɪv/"
     },
     {
@@ -2671,11 +2649,11 @@
       "part_of_speech": "adjective",
       "meaning": "Easy to notice or understand.",
       "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-20T11:19:17.054404+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-13T23:50:35.649182+00:00",
+      "last_reviewed_at": "2026-11-12T23:50:35.649182+00:00",
       "pronunciation": "/ˈɑːbviəs/"
     },
     {
@@ -2754,9 +2732,9 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-23T12:41:02.495781+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:57:33.516631+00:00",
+      "last_reviewed_at": "2026-11-12T23:47:33.516631+00:00",
       "pronunciation": "/boʊld/"
     },
     {
@@ -2889,9 +2867,9 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-04T22:49:56.290567+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-12T23:52:40.441038+00:00",
+      "last_reviewed_at": "2026-11-12T23:42:40.441038+00:00",
       "pronunciation": "/ˈfraɪtənd/"
     },
     {
@@ -2911,10 +2889,15 @@
           "O desempenho do time tem sido irregular nesta temporada."
         ]
       },
-      "pronunciation": "/ʌnˈivən/",
       "part_of_speech": "adjective",
       "meaning": "Not level, smooth, or consistent in surface, quality, or distribution.",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-11-11T08:45:45.211669+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ʌnˈivən/"
     },
     {
       "terms": {
@@ -2933,10 +2916,15 @@
           "Foi uma luta desigual desde o começo."
         ]
       },
-      "pronunciation": "/ʌnˈikwəl/",
       "part_of_speech": "adjective",
       "meaning": "Not the same in size, amount, or value; not fair or balanced between people or groups.",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-11-11T08:45:45.211683+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ʌnˈikwəl/"
     },
     {
       "terms": {
@@ -2955,10 +2943,15 @@
           "Não se deixe enganar pelo sorriso simpático dele."
         ]
       },
-      "pronunciation": "/dɪˈsivd/",
       "part_of_speech": "adjective; verb (past participle)",
       "meaning": "Tricked into believing something that is not true.",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-11-11T08:45:45.211697+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/dɪˈsivd/"
     },
     {
       "terms": {
@@ -2977,10 +2970,42 @@
           "Comida salgada sempre me dá sede."
         ]
       },
-      "pronunciation": "/ˈθɝsti/",
       "part_of_speech": "adjective",
       "meaning": "Feeling a need or desire to drink something.",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 2,
+      "due_at": "2026-11-13T00:00:39.850412+00:00",
+      "last_reviewed_at": "2026-11-12T23:50:39.850412+00:00",
+      "pronunciation": "/ˈθɝsti/"
+    },
+    {
+      "terms": {
+        "English": "pleasant",
+        "Portuguese": "agradável"
+      },
+      "examples": {
+        "English": [
+          "We had a pleasant evening with our friends.",
+          "The weather was pleasant, so we walked to the beach.",
+          "She has a very pleasant voice."
+        ],
+        "Portuguese": [
+          "Tivemos uma noite agradável com nossos amigos.",
+          "O tempo estava agradável, então fomos a pé até a praia.",
+          "Ela tem uma voz muito agradável."
+        ]
+      },
+      "part_of_speech": "adjective",
+      "meaning": "Enjoyable, nice, or giving a feeling of satisfaction.",
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-11-11T10:12:57.908481+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈplɛzənt/"
     },
     {
       "terms": {
@@ -2999,10 +3024,15 @@
           "Ficamos aliviados ao encontrar nosso cachorro perdido são e salvo na casa do vizinho."
         ]
       },
-      "pronunciation": "/rɪˈlivd/",
       "part_of_speech": "adjective",
       "meaning": "Feeling happy because something unpleasant has stopped or did not happen.",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-11-11T10:21:14.893542+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/rɪˈlivd/"
     }
   ]
 }
