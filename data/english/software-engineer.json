@@ -116,6 +116,50 @@
       "part_of_speech": "expression",
       "meaning": "To move a deadline to a later date.",
       "source": "Lista fornecida pelo usuário"
+    },
+    {
+      "terms": {
+        "English": "spin up",
+        "Portuguese": "subir; colocar em funcionamento"
+      },
+      "examples": {
+        "English": [
+          "I’ll spin up a test server so we can try the new API.",
+          "The pipeline spins up a fresh database for each test run.",
+          "We spun up a staging environment to test the migration."
+        ],
+        "Portuguese": [
+          "Vou subir um servidor de testes para a gente experimentar a nova API.",
+          "O pipeline sobe uma nova instância do banco de dados a cada execução dos testes.",
+          "Subimos um ambiente de homologação para testar a migração."
+        ]
+      },
+      "pronunciation": "/ˌspɪn ˈʌp/",
+      "part_of_speech": "phrasal verb",
+      "meaning": "To provision or start a server, service, or environment so it is ready to use.",
+      "source": "Lista fornecida pelo usuário"
+    },
+    {
+      "terms": {
+        "English": "watch",
+        "Portuguese": "monitorar; acompanhar de perto"
+      },
+      "examples": {
+        "English": [
+          "Let’s watch the error rate after we deploy the fix.",
+          "The product team is watching the signup conversion rate after the redesign.",
+          "Can you watch the logs while I restart the service?"
+        ],
+        "Portuguese": [
+          "Vamos monitorar a taxa de erros depois de colocar a correção no ar.",
+          "A equipe de produto está acompanhando a taxa de conversão de cadastros após a reformulação da interface.",
+          "Você pode acompanhar os logs enquanto eu reinicio o serviço?"
+        ]
+      },
+      "pronunciation": "/wɑtʃ/",
+      "part_of_speech": "verb",
+      "meaning": "To pay close attention to a product or system signal over time to notice changes.",
+      "source": "Lista fornecida pelo usuário"
     }
   ]
 }

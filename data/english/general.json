@@ -9271,6 +9271,138 @@
       "part_of_speech": "verb",
       "meaning": "To have to deal with a difficult or unpleasant situation or problem (usually 'contend with').",
       "source": "Lista fornecida pelo usuário"
+    },
+    {
+      "terms": {
+        "English": "fence",
+        "Portuguese": "cerca; grade; muro (de divisa)"
+      },
+      "examples": {
+        "English": [
+          "We put up a wooden fence around the garden.",
+          "The dog jumped over the fence and ran into the street.",
+          "There's a tall metal fence between our yard and the neighbor's."
+        ],
+        "Portuguese": [
+          "Colocamos uma cerca de madeira em volta do jardim.",
+          "O cachorro pulou a cerca e correu para a rua.",
+          "Há uma grade de metal alta entre o nosso quintal e o do vizinho."
+        ]
+      },
+      "pronunciation": "/fɛns/",
+      "part_of_speech": "noun",
+      "meaning": "A barrier, usually of wood or wire, that surrounds or divides an area of land.",
+      "source": "Lista fornecida pelo usuário"
+    },
+    {
+      "terms": {
+        "English": "regard",
+        "Portuguese": "considerar; ver (como)"
+      },
+      "examples": {
+        "English": [
+          "Many people regard him as the best player in the team.",
+          "I regard honesty as the most important quality in a friend.",
+          "The project was regarded as a great success."
+        ],
+        "Portuguese": [
+          "Muitas pessoas o consideram o melhor jogador do time.",
+          "Eu considero a honestidade a qualidade mais importante num amigo.",
+          "O projeto foi visto como um grande sucesso."
+        ]
+      },
+      "pronunciation": "/rɪˈɡɑrd/",
+      "part_of_speech": "verb",
+      "meaning": "To think of someone or something in a particular way (usually 'regard ... as').",
+      "source": "Lista fornecida pelo usuário"
+    },
+    {
+      "terms": {
+        "English": "regardless",
+        "Portuguese": "independentemente; mesmo assim; apesar disso"
+      },
+      "examples": {
+        "English": [
+          "The event will happen regardless of the weather.",
+          "Everyone is welcome, regardless of age or experience.",
+          "It was raining, but we went for a walk regardless."
+        ],
+        "Portuguese": [
+          "O evento vai acontecer independentemente do tempo.",
+          "Todos são bem-vindos, independentemente da idade ou da experiência.",
+          "Estava chovendo, mas fomos caminhar mesmo assim."
+        ]
+      },
+      "pronunciation": "/rɪˈɡɑrdləs/",
+      "part_of_speech": "adverb",
+      "meaning": "Without being affected by something; despite the circumstances (often 'regardless of').",
+      "source": "Lista fornecida pelo usuário"
+    },
+    {
+      "terms": {
+        "English": "leverage",
+        "Portuguese": "tirar proveito de; aproveitar"
+      },
+      "examples": {
+        "English": [
+          "She leveraged her teaching experience to build a successful tutoring business.",
+          "We can leverage our existing network to find volunteers.",
+          "The library leveraged its partnership with local schools to reach more families."
+        ],
+        "Portuguese": [
+          "Ela aproveitou sua experiência como professora para montar um negócio bem-sucedido de aulas particulares.",
+          "Podemos aproveitar nossa rede de contatos para encontrar voluntários.",
+          "A biblioteca aproveitou a parceria com as escolas da região para chegar a mais famílias."
+        ]
+      },
+      "pronunciation": "/ˈlɛvɚɪdʒ/",
+      "part_of_speech": "verb",
+      "meaning": "To use an existing resource or advantage to achieve a goal.",
+      "source": "Lista fornecida pelo usuário"
+    },
+    {
+      "terms": {
+        "English": "trample",
+        "Portuguese": "pisotear"
+      },
+      "examples": {
+        "English": [
+          "The cows got loose and trampled the vegetables in our garden.",
+          "Stay on the path so you don’t trample the wildflowers.",
+          "Fans rushed onto the field and trampled the grass."
+        ],
+        "Portuguese": [
+          "As vacas escaparam e pisotearam as hortaliças da nossa horta.",
+          "Fique na trilha para não pisotear as flores silvestres.",
+          "Os torcedores invadiram o campo e pisotearam o gramado."
+        ]
+      },
+      "pronunciation": "/ˈtræmpəl/",
+      "part_of_speech": "verb",
+      "meaning": "To step heavily on something and crush or damage it.",
+      "source": "Lista fornecida pelo usuário"
+    },
+    {
+      "terms": {
+        "English": "stricter",
+        "Portuguese": "mais rigoroso; mais rígido"
+      },
+      "examples": {
+        "English": [
+          "The school introduced stricter rules about using phones in class.",
+          "The factory now follows stricter safety standards.",
+          "My new coach is stricter about arriving on time."
+        ],
+        "Portuguese": [
+          "A escola adotou regras mais rígidas para o uso de celulares em sala de aula.",
+          "A fábrica agora segue normas de segurança mais rigorosas.",
+          "Meu novo treinador é mais rigoroso com a pontualidade."
+        ]
+      },
+      "pronunciation": "/ˈstrɪktɚ/",
+      "part_of_speech": "adjective",
+      "meaning": "Comparative of strict. More demanding about following rules or meeting standards.",
+      "source": "Lista fornecida pelo usuário"
     }
   ]
 }

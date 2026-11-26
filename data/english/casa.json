@@ -5,7 +5,7 @@
     "learning_language": "English"
   },
   "deck": "Casa",
-  "source": "Lista fornecida pelo usuário",
+  "source": "local",
   "cards": [
     {
       "terms": {
@@ -87,34 +87,8 @@
       "review_total": 0,
       "due_at": "2026-11-11T08:50:12.054434+00:00",
       "last_reviewed_at": "",
-      "pronunciation": "/ˈfɝnɪʃɪŋz/"
-    },
-    {
-      "terms": {
-        "English": "skylight",
-        "Portuguese": "claraboia"
-      },
-      "examples": {
-        "English": [
-          "The skylight fills the kitchen with natural light.",
-          "We could see the stars through the skylight at night.",
-          "Rain was leaking through the old skylight."
-        ],
-        "Portuguese": [
-          "A claraboia enche a cozinha de luz natural.",
-          "Dava para ver as estrelas pela claraboia à noite.",
-          "A chuva estava entrando pela claraboia velha."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A window built into a roof or ceiling to let in light.",
-      "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-11T11:47:13.289226+00:00",
-      "last_reviewed_at": "2026-11-11T11:37:13.289226+00:00",
-      "pronunciation": "/ˈskaɪˌlaɪt/"
+      "pronunciation": "/ˈfɝnɪʃɪŋz/",
+      "image": "data/english/images/casa/furnishings.svg"
     },
     {
       "terms": {
@@ -141,7 +115,8 @@
       "review_total": 0,
       "due_at": "2026-11-11T08:50:12.054920+00:00",
       "last_reviewed_at": "",
-      "pronunciation": "/ˈstɛrˌkeɪs/"
+      "pronunciation": "/ˈstɛrˌkeɪs/",
+      "image": "data/english/images/casa/staircase.svg"
     },
     {
       "terms": {
@@ -222,7 +197,8 @@
       "review_total": 0,
       "due_at": "2026-11-11T08:50:12.055411+00:00",
       "last_reviewed_at": "",
-      "pronunciation": "/ˈpɑtəri/"
+      "pronunciation": "/ˈpɑtəri/",
+      "image": "data/english/images/casa/pottery.svg"
     },
     {
       "terms": {
@@ -253,33 +229,6 @@
     },
     {
       "terms": {
-        "English": "plain interior",
-        "Portuguese": "interior simples; decoração sem enfeites"
-      },
-      "examples": {
-        "English": [
-          "The house has a plain interior with white walls.",
-          "I prefer a plain interior to a lot of decoration.",
-          "Behind the colorful front door was a surprisingly plain interior."
-        ],
-        "Portuguese": [
-          "A casa tem um interior simples com paredes brancas.",
-          "Prefiro um interior simples a muita decoração.",
-          "Atrás da porta colorida havia um interior surpreendentemente simples."
-        ]
-      },
-      "part_of_speech": "noun phrase",
-      "meaning": "The inside of a building or room decorated simply, without much ornament.",
-      "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055566+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/pleɪn ɪnˈtɪriər/"
-    },
-    {
-      "terms": {
         "English": "gut",
         "Portuguese": "esvaziar por completo (para reformar); demolir o interior"
       },
@@ -307,33 +256,6 @@
     },
     {
       "terms": {
-        "English": "attic",
-        "Portuguese": "sótão"
-      },
-      "examples": {
-        "English": [
-          "We keep the Christmas decorations in the attic.",
-          "They turned the attic into an extra bedroom.",
-          "I found some old photos in a box in the attic."
-        ],
-        "Portuguese": [
-          "Guardamos os enfeites de Natal no sótão.",
-          "Eles transformaram o sótão em um quarto extra.",
-          "Encontrei umas fotos antigas numa caixa no sótão."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "The space or room just below the roof of a house.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055668+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈætɪk/"
-    },
-    {
-      "terms": {
         "English": "basement",
         "Portuguese": "porão; subsolo"
       },
@@ -357,7 +279,8 @@
       "review_total": 0,
       "due_at": "2026-11-11T08:50:12.055686+00:00",
       "last_reviewed_at": "",
-      "pronunciation": "/ˈbeɪsmənt/"
+      "pronunciation": "/ˈbeɪsmənt/",
+      "image": "data/english/images/casa/basement.svg"
     },
     {
       "terms": {
@@ -384,34 +307,8 @@
       "review_total": 0,
       "due_at": "2026-11-11T08:50:12.055727+00:00",
       "last_reviewed_at": "",
-      "pronunciation": "/pɔrtʃ/"
-    },
-    {
-      "terms": {
-        "English": "driveway",
-        "Portuguese": "entrada para carros; garagem descoberta"
-      },
-      "examples": {
-        "English": [
-          "There's a car parked in our driveway.",
-          "He spent the morning shoveling snow off the driveway.",
-          "The kids were drawing with chalk on the driveway."
-        ],
-        "Portuguese": [
-          "Tem um carro estacionado na nossa entrada.",
-          "Ele passou a manhã tirando neve da entrada da garagem.",
-          "As crianças estavam desenhando com giz na entrada da casa."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A short private road leading from the street to a house or garage.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055749+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈdraɪvˌweɪ/"
+      "pronunciation": "/pɔrtʃ/",
+      "image": "data/english/images/casa/porch.svg"
     },
     {
       "terms": {
@@ -438,115 +335,8 @@
       "review_total": 1,
       "due_at": "2026-11-11T11:49:32.675846+00:00",
       "last_reviewed_at": "2026-11-11T11:39:32.675846+00:00",
-      "pronunciation": "/ˈhɔlˌweɪ/"
-    },
-    {
-      "terms": {
-        "English": "banister",
-        "Portuguese": "corrimão"
-      },
-      "examples": {
-        "English": [
-          "Hold on to the banister when you go down.",
-          "The kids loved sliding down the banister.",
-          "We painted the banister white."
-        ],
-        "Portuguese": [
-          "Segure no corrimão quando descer.",
-          "As crianças adoravam escorregar pelo corrimão.",
-          "Pintamos o corrimão de branco."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "The rail along the side of a staircase that you hold onto.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055782+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈbænɪstər/"
-    },
-    {
-      "terms": {
-        "English": "windowsill",
-        "Portuguese": "parapeito da janela"
-      },
-      "examples": {
-        "English": [
-          "She grows herbs on the kitchen windowsill.",
-          "The cat likes to sleep on the windowsill.",
-          "There was dust all over the windowsill."
-        ],
-        "Portuguese": [
-          "Ela cultiva ervas no parapeito da janela da cozinha.",
-          "O gato gosta de dormir no parapeito da janela.",
-          "Havia poeira por todo o parapeito da janela."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "The flat shelf at the bottom of a window.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055799+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈwɪndoʊˌsɪl/"
-    },
-    {
-      "terms": {
-        "English": "doormat",
-        "Portuguese": "capacho"
-      },
-      "examples": {
-        "English": [
-          "Please wipe your feet on the doormat.",
-          "I left the spare key under the doormat.",
-          "The doormat says 'Welcome Home'."
-        ],
-        "Portuguese": [
-          "Por favor, limpe os pés no capacho.",
-          "Deixei a chave reserva embaixo do capacho.",
-          "O capacho diz 'Bem-vindo ao lar'."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A mat placed at a door for people to wipe their shoes on.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-11T11:47:45.228273+00:00",
-      "last_reviewed_at": "2026-11-11T11:37:45.228273+00:00",
-      "pronunciation": "/ˈdɔrˌmæt/"
-    },
-    {
-      "terms": {
-        "English": "blinds",
-        "Portuguese": "persianas"
-      },
-      "examples": {
-        "English": [
-          "Can you close the blinds? The sun is in my eyes.",
-          "We installed new blinds in the bedroom.",
-          "Light came through the gaps in the blinds."
-        ],
-        "Portuguese": [
-          "Você pode fechar as persianas? O sol está no meu rosto.",
-          "Instalamos persianas novas no quarto.",
-          "A luz entrava pelas frestas das persianas."
-        ]
-      },
-      "part_of_speech": "noun (plural)",
-      "meaning": "Window coverings made of strips or a sheet that can be raised, lowered, or angled.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055832+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/blaɪndz/"
+      "pronunciation": "/ˈhɔlˌweɪ/",
+      "image": "data/english/images/casa/hallway.svg"
     },
     {
       "terms": {
@@ -573,7 +363,8 @@
       "review_total": 1,
       "due_at": "2026-11-11T11:49:46.138545+00:00",
       "last_reviewed_at": "2026-11-11T11:39:46.138545+00:00",
-      "pronunciation": "/rʌɡ/"
+      "pronunciation": "/rʌɡ/",
+      "image": "data/english/images/casa/rug.svg"
     },
     {
       "terms": {
@@ -600,7 +391,8 @@
       "review_total": 1,
       "due_at": "2026-11-11T11:49:57.885050+00:00",
       "last_reviewed_at": "2026-11-11T11:39:57.885050+00:00",
-      "pronunciation": "/duˈveɪ/"
+      "pronunciation": "/duˈveɪ/",
+      "image": "data/english/images/casa/duvet.svg"
     },
     {
       "terms": {
@@ -627,34 +419,8 @@
       "review_total": 1,
       "due_at": "2026-11-12T11:39:03.572011+00:00",
       "last_reviewed_at": "2026-11-11T11:39:03.572011+00:00",
-      "pronunciation": "/ˈwɔrˌdroʊb/"
-    },
-    {
-      "terms": {
-        "English": "nightstand",
-        "Portuguese": "criado-mudo; mesa de cabeceira"
-      },
-      "examples": {
-        "English": [
-          "I keep a glass of water on my nightstand.",
-          "My phone is charging on the nightstand.",
-          "There's a lamp and a book on the nightstand."
-        ],
-        "Portuguese": [
-          "Deixo um copo de água no meu criado-mudo.",
-          "Meu celular está carregando na mesa de cabeceira.",
-          "Tem um abajur e um livro no criado-mudo."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A small table beside a bed.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055906+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈnaɪtˌstænd/"
+      "pronunciation": "/ˈwɔrˌdroʊb/",
+      "image": "data/english/images/casa/wardrobe.svg"
     },
     {
       "terms": {
@@ -681,34 +447,8 @@
       "review_total": 0,
       "due_at": "2026-11-11T08:50:12.055922+00:00",
       "last_reviewed_at": "",
-      "pronunciation": "/ˈfɔsɪt/"
-    },
-    {
-      "terms": {
-        "English": "countertop",
-        "Portuguese": "bancada (de cozinha)"
-      },
-      "examples": {
-        "English": [
-          "The kitchen has granite countertops.",
-          "Don't leave dirty dishes on the countertop.",
-          "She rolled out the dough on the countertop."
-        ],
-        "Portuguese": [
-          "A cozinha tem bancadas de granito.",
-          "Não deixe louça suja na bancada.",
-          "Ela abriu a massa na bancada."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "The flat work surface in a kitchen.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055939+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈkaʊntərˌtɑp/"
+      "pronunciation": "/ˈfɔsɪt/",
+      "image": "data/english/images/casa/faucet.svg"
     },
     {
       "terms": {
@@ -735,34 +475,8 @@
       "review_total": 0,
       "due_at": "2026-11-11T08:50:12.055956+00:00",
       "last_reviewed_at": "",
-      "pronunciation": "/ˈkʌbərd/"
-    },
-    {
-      "terms": {
-        "English": "pantry",
-        "Portuguese": "despensa"
-      },
-      "examples": {
-        "English": [
-          "There's rice and pasta in the pantry.",
-          "We keep the pantry well stocked.",
-          "She organized the pantry with labeled jars."
-        ],
-        "Portuguese": [
-          "Tem arroz e macarrão na despensa.",
-          "Mantemos a despensa bem abastecida.",
-          "Ela organizou a despensa com potes etiquetados."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A small room or cupboard where food is stored.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.055972+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈpæntri/"
+      "pronunciation": "/ˈkʌbərd/",
+      "image": "data/english/images/casa/cupboard.svg"
     },
     {
       "terms": {
@@ -789,7 +503,8 @@
       "review_total": 1,
       "due_at": "2026-11-11T11:49:14.350921+00:00",
       "last_reviewed_at": "2026-11-11T11:39:14.350921+00:00",
-      "pronunciation": "/ˈaʊtˌlɛt/"
+      "pronunciation": "/ˈaʊtˌlɛt/",
+      "image": "data/english/images/casa/outlet.svg"
     },
     {
       "terms": {
@@ -816,169 +531,8 @@
       "review_total": 0,
       "due_at": "2026-11-11T08:50:12.056006+00:00",
       "last_reviewed_at": "",
-      "pronunciation": "/ˈlaɪt ˌswɪtʃ/"
-    },
-    {
-      "terms": {
-        "English": "chimney",
-        "Portuguese": "chaminé"
-      },
-      "examples": {
-        "English": [
-          "Smoke was rising from the chimney.",
-          "We had the chimney cleaned before winter.",
-          "Birds built a nest in our chimney."
-        ],
-        "Portuguese": [
-          "A fumaça subia da chaminé.",
-          "Mandamos limpar a chaminé antes do inverno.",
-          "Uns pássaros fizeram um ninho na nossa chaminé."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A structure that carries smoke from a fire up and out through the roof.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056027+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈtʃɪmni/"
-    },
-    {
-      "terms": {
-        "English": "fireplace",
-        "Portuguese": "lareira"
-      },
-      "examples": {
-        "English": [
-          "We sat by the fireplace and drank hot chocolate.",
-          "The living room has a stone fireplace.",
-          "They hung stockings above the fireplace."
-        ],
-        "Portuguese": [
-          "Sentamos perto da lareira e tomamos chocolate quente.",
-          "A sala tem uma lareira de pedra.",
-          "Eles penduraram meias em cima da lareira."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "An open place in a wall of a room where a fire is lit.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056043+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈfaɪərˌpleɪs/"
-    },
-    {
-      "terms": {
-        "English": "gutter",
-        "Portuguese": "calha"
-      },
-      "examples": {
-        "English": [
-          "The gutters are full of leaves.",
-          "Water is overflowing from the gutter.",
-          "He climbed a ladder to clean the gutters."
-        ],
-        "Portuguese": [
-          "As calhas estão cheias de folhas.",
-          "A água está transbordando da calha.",
-          "Ele subiu numa escada para limpar as calhas."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A channel along the edge of a roof that carries rainwater away.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056058+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈɡʌtər/"
-    },
-    {
-      "terms": {
-        "English": "shed",
-        "Portuguese": "galpão; depósito (no quintal)"
-      },
-      "examples": {
-        "English": [
-          "The lawn mower is in the shed.",
-          "He spends hours in his garden shed.",
-          "We built a small shed in the backyard."
-        ],
-        "Portuguese": [
-          "O cortador de grama está no galpão.",
-          "Ele passa horas no depósito do jardim.",
-          "Construímos um pequeno galpão no quintal."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A small simple building, usually in a garden, used for storing tools.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056075+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ʃɛd/"
-    },
-    {
-      "terms": {
-        "English": "floorboard",
-        "Portuguese": "tábua do assoalho"
-      },
-      "examples": {
-        "English": [
-          "The floorboards creak when you walk on them.",
-          "We sanded and varnished the old floorboards.",
-          "One of the floorboards in the hall is loose."
-        ],
-        "Portuguese": [
-          "As tábuas do assoalho rangem quando você pisa nelas.",
-          "Lixamos e envernizamos as tábuas antigas do assoalho.",
-          "Uma das tábuas do assoalho do corredor está solta."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "One of the long wooden boards that make up a floor.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056092+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈflɔrˌbɔrd/"
-    },
-    {
-      "terms": {
-        "English": "wallpaper",
-        "Portuguese": "papel de parede"
-      },
-      "examples": {
-        "English": [
-          "We're going to take down the old wallpaper.",
-          "The bedroom has flowery wallpaper.",
-          "The wallpaper is peeling off in the corner."
-        ],
-        "Portuguese": [
-          "Vamos tirar o papel de parede velho.",
-          "O quarto tem papel de parede florido.",
-          "O papel de parede está descolando no canto."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "Decorative paper used to cover the walls of a room.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056108+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈwɔlˌpeɪpər/"
+      "pronunciation": "/ˈlaɪt ˌswɪtʃ/",
+      "image": "data/english/images/casa/light-switch.svg"
     },
     {
       "terms": {
@@ -1006,33 +560,6 @@
       "due_at": "2026-11-11T08:50:12.056283+00:00",
       "last_reviewed_at": "",
       "pronunciation": "/ˈmɔrɡɪdʒ/"
-    },
-    {
-      "terms": {
-        "English": "landlord",
-        "Portuguese": "senhorio; proprietário (do imóvel alugado)"
-      },
-      "examples": {
-        "English": [
-          "Our landlord raised the rent again.",
-          "I called the landlord about the broken heater.",
-          "The landlord doesn't allow pets."
-        ],
-        "Portuguese": [
-          "Nosso senhorio aumentou o aluguel de novo.",
-          "Liguei para o proprietário por causa do aquecedor quebrado.",
-          "O proprietário não permite animais de estimação."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A person who owns a house or apartment and rents it to others.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056318+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈlændˌlɔrd/"
     },
     {
       "terms": {
@@ -1140,7 +667,8 @@
       "review_total": 0,
       "due_at": "2026-11-11T08:50:12.056401+00:00",
       "last_reviewed_at": "",
-      "pronunciation": "/ˈklʌtərd/"
+      "pronunciation": "/ˈklʌtərd/",
+      "image": "data/english/images/casa/cluttered.svg"
     },
     {
       "terms": {
@@ -1171,33 +699,6 @@
     },
     {
       "terms": {
-        "English": "drafty",
-        "Portuguese": "com corrente de ar; cheio de frestas"
-      },
-      "examples": {
-        "English": [
-          "The old house is drafty in winter.",
-          "We need to fix those drafty windows.",
-          "It's a lovely room, but a bit drafty."
-        ],
-        "Portuguese": [
-          "A casa velha tem muita corrente de ar no inverno.",
-          "Precisamos consertar aquelas janelas cheias de frestas.",
-          "É um quarto lindo, mas entra um pouco de vento frio."
-        ]
-      },
-      "part_of_speech": "adjective",
-      "meaning": "Letting cold air come in, usually through gaps in windows or doors.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056449+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈdræfti/"
-    },
-    {
-      "terms": {
         "English": "leaky",
         "Portuguese": "com vazamento; que pinga"
       },
@@ -1221,7 +722,8 @@
       "review_total": 0,
       "due_at": "2026-11-11T08:50:12.056467+00:00",
       "last_reviewed_at": "",
-      "pronunciation": "/ˈliki/"
+      "pronunciation": "/ˈliki/",
+      "image": "data/english/images/casa/leaky.svg"
     },
     {
       "terms": {
@@ -1252,33 +754,6 @@
     },
     {
       "terms": {
-        "English": "declutter",
-        "Portuguese": "destralhar; desentulhar; organizar tirando excessos"
-      },
-      "examples": {
-        "English": [
-          "I spent the weekend decluttering my closet.",
-          "Decluttering the house made it feel so much bigger.",
-          "We need to declutter before we move."
-        ],
-        "Portuguese": [
-          "Passei o fim de semana destralhando meu armário.",
-          "Tirar o excesso de coisas da casa fez ela parecer muito maior.",
-          "Precisamos desentulhar antes de nos mudarmos."
-        ]
-      },
-      "part_of_speech": "verb",
-      "meaning": "To remove things you do not need from a place to make it tidier.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056501+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/diˈklʌtər/"
-    },
-    {
-      "terms": {
         "English": "plumbing",
         "Portuguese": "encanamento; parte hidráulica"
       },
@@ -1302,7 +777,8 @@
       "review_total": 0,
       "due_at": "2026-11-11T08:50:12.056520+00:00",
       "last_reviewed_at": "",
-      "pronunciation": "/ˈplʌmɪŋ/"
+      "pronunciation": "/ˈplʌmɪŋ/",
+      "image": "data/english/images/casa/plumbing.svg"
     },
     {
       "terms": {
@@ -1329,61 +805,8 @@
       "review_total": 0,
       "due_at": "2026-11-11T08:50:12.056538+00:00",
       "last_reviewed_at": "",
-      "pronunciation": "/ˈwaɪərɪŋ/"
-    },
-    {
-      "terms": {
-        "English": "insulation",
-        "Portuguese": "isolamento (térmico)"
-      },
-      "examples": {
-        "English": [
-          "Good insulation keeps the house warm in winter.",
-          "We added insulation to the attic.",
-          "Poor insulation means higher heating bills."
-        ],
-        "Portuguese": [
-          "Um bom isolamento mantém a casa quente no inverno.",
-          "Colocamos isolamento térmico no sótão.",
-          "Isolamento ruim significa contas de aquecimento mais altas."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "Material used to stop heat or sound from passing through walls, roofs, or floors.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056558+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˌɪnsəˈleɪʃən/"
-    },
-    {
-      "terms": {
-        "English": "thermostat",
-        "Portuguese": "termostato"
-      },
-      "examples": {
-        "English": [
-          "Can you turn the thermostat down a little?",
-          "We set the thermostat to 20 degrees.",
-          "The new thermostat can be controlled from your phone."
-        ],
-        "Portuguese": [
-          "Você pode baixar um pouco o termostato?",
-          "Ajustamos o termostato para 20 graus.",
-          "O termostato novo pode ser controlado pelo celular."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A device that controls the temperature of a heating or cooling system.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056574+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈθɝməˌstæt/"
+      "pronunciation": "/ˈwaɪərɪŋ/",
+      "image": "data/english/images/casa/wiring.svg"
     },
     {
       "terms": {
@@ -1441,60 +864,6 @@
     },
     {
       "terms": {
-        "English": "en suite",
-        "Portuguese": "suíte; banheiro privativo (no quarto)"
-      },
-      "examples": {
-        "English": [
-          "The master bedroom has an en suite.",
-          "Each room in the hotel has an en suite bathroom.",
-          "We're adding an en suite to the guest room."
-        ],
-        "Portuguese": [
-          "O quarto principal tem banheiro privativo.",
-          "Cada quarto do hotel tem um banheiro privativo.",
-          "Vamos fazer uma suíte no quarto de hóspedes."
-        ]
-      },
-      "part_of_speech": "noun; adjective",
-      "meaning": "A bathroom connected directly to a bedroom.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056635+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˌɑn ˈswit/"
-    },
-    {
-      "terms": {
-        "English": "housewarming",
-        "Portuguese": "festa de casa nova; chá de casa nova"
-      },
-      "examples": {
-        "English": [
-          "We're having a housewarming on Saturday.",
-          "She brought a plant as a housewarming gift.",
-          "Everyone from work came to our housewarming party."
-        ],
-        "Portuguese": [
-          "Vamos dar uma festa de casa nova no sábado.",
-          "Ela trouxe uma planta de presente de casa nova.",
-          "Todo mundo do trabalho veio à nossa festa de casa nova."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A party held to celebrate moving into a new home.",
-      "source": "Sugestões do assistente (vocabulário de casa)",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-11T08:50:12.056683+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈhaʊsˌwɔrmɪŋ/"
-    },
-    {
-      "terms": {
         "English": "household chores",
         "Portuguese": "tarefas domésticas"
       },
@@ -1545,7 +914,8 @@
       "review_total": 0,
       "due_at": "2026-11-11T08:50:12.056717+00:00",
       "last_reviewed_at": "",
-      "pronunciation": "/əˈplaɪəns/"
+      "pronunciation": "/əˈplaɪəns/",
+      "image": "data/english/images/casa/appliance.svg"
     },
     {
       "terms": {
@@ -1572,7 +942,8 @@
       "review_total": 0,
       "due_at": "2026-11-11T08:50:12.056749+00:00",
       "last_reviewed_at": "",
-      "pronunciation": "/ˈdɔrˌbɛl/"
+      "pronunciation": "/ˈdɔrˌbɛl/",
+      "image": "data/english/images/casa/doorbell.svg"
     },
     {
       "terms": {
@@ -1599,7 +970,8 @@
       "review_total": 0,
       "due_at": "2026-11-11T08:50:12.056769+00:00",
       "last_reviewed_at": "",
-      "pronunciation": "/ˌbækˈjɑrd/"
+      "pronunciation": "/ˌbækˈjɑrd/",
+      "image": "data/english/images/casa/backyard.svg"
     }
   ]
 }

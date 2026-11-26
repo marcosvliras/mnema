@@ -5,30 +5,8 @@
     "learning_language": "English"
   },
   "deck": "Adjetivos",
-  "source": "Lista fornecida pelo usuário",
+  "source": "local",
   "cards": [
-    {
-      "terms": {
-        "English": "pleasant",
-        "Portuguese": "agradável"
-      },
-      "examples": {
-        "English": [
-          "We had a pleasant evening with our friends.",
-          "The weather was pleasant, so we walked to the beach.",
-          "She has a very pleasant voice."
-        ],
-        "Portuguese": [
-          "Tivemos uma noite agradável com nossos amigos.",
-          "O tempo estava agradável, então fomos a pé até a praia.",
-          "Ela tem uma voz muito agradável."
-        ]
-      },
-      "pronunciation": "/ˈplɛzənt/",
-      "part_of_speech": "adjective",
-      "meaning": "Enjoyable, nice, or giving a feeling of satisfaction.",
-      "source": "Lista fornecida pelo usuário"
-    },
     {
       "terms": {
         "English": "rusty",
@@ -2911,10 +2889,10 @@
           "O desempenho do time tem sido irregular nesta temporada."
         ]
       },
-      "pronunciation": "/ʌnˈivən/",
       "part_of_speech": "adjective",
       "meaning": "Not level, smooth, or consistent in surface, quality, or distribution.",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "pronunciation": "/ʌnˈivən/"
     },
     {
       "terms": {
@@ -2933,10 +2911,10 @@
           "Foi uma luta desigual desde o começo."
         ]
       },
-      "pronunciation": "/ʌnˈikwəl/",
       "part_of_speech": "adjective",
       "meaning": "Not the same in size, amount, or value; not fair or balanced between people or groups.",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "pronunciation": "/ʌnˈikwəl/"
     },
     {
       "terms": {
@@ -2955,10 +2933,10 @@
           "Não se deixe enganar pelo sorriso simpático dele."
         ]
       },
-      "pronunciation": "/dɪˈsivd/",
       "part_of_speech": "adjective; verb (past participle)",
       "meaning": "Tricked into believing something that is not true.",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "pronunciation": "/dɪˈsivd/"
     },
     {
       "terms": {
@@ -2977,10 +2955,32 @@
           "Comida salgada sempre me dá sede."
         ]
       },
-      "pronunciation": "/ˈθɝsti/",
       "part_of_speech": "adjective",
       "meaning": "Feeling a need or desire to drink something.",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "pronunciation": "/ˈθɝsti/"
+    },
+    {
+      "terms": {
+        "English": "pleasant",
+        "Portuguese": "agradável"
+      },
+      "examples": {
+        "English": [
+          "We had a pleasant evening with our friends.",
+          "The weather was pleasant, so we walked to the beach.",
+          "She has a very pleasant voice."
+        ],
+        "Portuguese": [
+          "Tivemos uma noite agradável com nossos amigos.",
+          "O tempo estava agradável, então fomos a pé até a praia.",
+          "Ela tem uma voz muito agradável."
+        ]
+      },
+      "part_of_speech": "adjective",
+      "meaning": "Enjoyable, nice, or giving a feeling of satisfaction.",
+      "source": "Lista fornecida pelo usuário",
+      "pronunciation": "/ˈplɛzənt/"
     },
     {
       "terms": {
@@ -2999,10 +2999,10 @@
           "Ficamos aliviados ao encontrar nosso cachorro perdido são e salvo na casa do vizinho."
         ]
       },
-      "pronunciation": "/rɪˈlivd/",
       "part_of_speech": "adjective",
       "meaning": "Feeling happy because something unpleasant has stopped or did not happen.",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "pronunciation": "/rɪˈlivd/"
     }
   ]
 }
