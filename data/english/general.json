@@ -54,11 +54,11 @@
       "part_of_speech": "preposition",
       "meaning": "Used to show that something happens even though something might prevent it.",
       "source": "Preply",
-      "review_streak": 1,
-      "review_correct": 1,
-      "review_total": 2,
-      "due_at": "2026-10-19T21:30:32.582916+00:00",
-      "last_reviewed_at": "2026-10-18T21:30:32.582916+00:00",
+      "review_streak": 2,
+      "review_correct": 2,
+      "review_total": 3,
+      "due_at": "2026-11-29T23:35:00.923187+00:00",
+      "last_reviewed_at": "2026-11-26T23:35:00.923187+00:00",
       "pronunciation": "/dɪˈspaɪt/"
     },
     {
@@ -137,9 +137,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-27T00:03:10.657053+00:00",
+      "last_reviewed_at": "2026-11-26T23:53:10.657053+00:00",
       "pronunciation": "/ˈoʊvərˌloʊd/ (noun), /ˌoʊvərˈloʊd/ (verb)"
     },
     {
@@ -542,11 +542,11 @@
       "part_of_speech": "noun",
       "meaning": "A particular order in which things follow each other.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-27T23:51:17.589818+00:00",
+      "last_reviewed_at": "2026-11-26T23:51:17.589818+00:00",
       "pronunciation": "/ˈsikwəns/"
     },
     {
@@ -1086,11 +1086,11 @@
       "part_of_speech": "noun",
       "meaning": "A paved path for pedestrians beside a street.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-27T10:19:16.154820+00:00",
+      "last_reviewed_at": "2026-11-26T10:19:16.154820+00:00",
       "pronunciation": "/ˈsaɪdˌwɔk/",
       "image": "data/english/images/general/sidewalk.svg"
     },
@@ -1142,11 +1142,11 @@
       "part_of_speech": "noun",
       "meaning": "Expert skill or knowledge in a particular field.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-10-19T23:59:31.759547+00:00",
-      "last_reviewed_at": "2026-10-19T23:49:31.759547+00:00",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 2,
+      "due_at": "2026-11-27T23:34:06.351947+00:00",
+      "last_reviewed_at": "2026-11-26T23:34:06.351947+00:00",
       "pronunciation": "/ˌɛkspərˈtiz/"
     },
     {
@@ -1333,9 +1333,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-10-19T00:36:06.076036+00:00",
-      "last_reviewed_at": "2026-10-19T00:26:06.076036+00:00",
+      "review_total": 2,
+      "due_at": "2026-11-26T23:46:35.487498+00:00",
+      "last_reviewed_at": "2026-11-26T23:36:35.487498+00:00",
       "pronunciation": "/kənˈsɪstəntli/"
     },
     {
@@ -1414,9 +1414,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-27T00:07:02.675990+00:00",
+      "last_reviewed_at": "2026-11-26T23:57:02.675990+00:00",
       "pronunciation": "/blɝ/"
     },
     {
@@ -1602,11 +1602,11 @@
       "part_of_speech": "noun (plural)",
       "meaning": "Lines of people waiting for something (British English).",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-27T23:52:56.850911+00:00",
+      "last_reviewed_at": "2026-11-26T23:52:56.850911+00:00",
       "pronunciation": "/kjuz/",
       "image": "data/english/images/general/queues.svg"
     },
@@ -1658,11 +1658,11 @@
       "part_of_speech": "noun",
       "meaning": "A routine task, especially a boring household one.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-27T23:57:34.008205+00:00",
+      "last_reviewed_at": "2026-11-26T23:57:34.008205+00:00",
       "pronunciation": "/tʃɔr/"
     },
     {
@@ -1687,9 +1687,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-27T00:00:47.610445+00:00",
+      "last_reviewed_at": "2026-11-26T23:50:47.610445+00:00",
       "pronunciation": "/əˈʃʊrəns/"
     },
     {
@@ -1851,9 +1851,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-27T00:01:33.986607+00:00",
+      "last_reviewed_at": "2026-11-26T23:51:33.986607+00:00",
       "pronunciation": "/ɝn/"
     },
     {
@@ -2257,11 +2257,11 @@
       "part_of_speech": "verb",
       "meaning": "To feel familiar or meaningful to someone.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 3,
-      "due_at": "2026-10-23T13:22:27.065033+00:00",
-      "last_reviewed_at": "2026-10-23T13:12:27.065033+00:00",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 4,
+      "due_at": "2026-11-27T23:34:29.588306+00:00",
+      "last_reviewed_at": "2026-11-26T23:34:29.588306+00:00",
       "pronunciation": "/ˈrɛzəˌneɪt/"
     },
     {
@@ -2313,9 +2313,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-27T00:04:42.293970+00:00",
+      "last_reviewed_at": "2026-11-26T23:54:42.293970+00:00",
       "pronunciation": "/ˈpeɪvmənt/",
       "image": "data/english/images/general/pavement.svg"
     },
@@ -2640,11 +2640,11 @@
       "part_of_speech": "adverb",
       "meaning": "If not; apart from that.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-27T23:50:59.721886+00:00",
+      "last_reviewed_at": "2026-11-26T23:50:59.721886+00:00",
       "pronunciation": "/ˈʌðərˌwaɪz/"
     },
     {
@@ -2804,9 +2804,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-10-19T00:36:09.124496+00:00",
-      "last_reviewed_at": "2026-10-19T00:26:09.124496+00:00",
+      "review_total": 2,
+      "due_at": "2026-11-27T00:03:20.811776+00:00",
+      "last_reviewed_at": "2026-11-26T23:53:20.811776+00:00",
       "pronunciation": "/ˈfjuəl/"
     },
     {
@@ -2937,11 +2937,11 @@
       "part_of_speech": "noun",
       "meaning": "Responsibility for something bad; also a problem in a machine or system.",
       "source": "Preply",
-      "review_streak": 1,
+      "review_streak": 0,
       "review_correct": 1,
-      "review_total": 2,
-      "due_at": "2026-10-23T11:24:25.426139+00:00",
-      "last_reviewed_at": "2026-10-22T11:24:25.426139+00:00",
+      "review_total": 3,
+      "due_at": "2026-11-26T23:47:20.284260+00:00",
+      "last_reviewed_at": "2026-11-26T23:37:20.284260+00:00",
       "pronunciation": "/fɔlt/"
     },
     {
@@ -3075,9 +3075,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-27T00:07:26.306487+00:00",
+      "last_reviewed_at": "2026-11-26T23:57:26.306487+00:00",
       "pronunciation": "/ˈhɝtɪŋ/"
     },
     {
@@ -3130,9 +3130,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-04T22:59:12.796638+00:00",
-      "last_reviewed_at": "2026-11-04T22:49:12.796638+00:00",
+      "review_total": 2,
+      "due_at": "2026-11-27T00:04:33.789577+00:00",
+      "last_reviewed_at": "2026-11-26T23:54:33.789577+00:00",
       "pronunciation": "/ˈmɪtəˌɡeɪts/"
     },
     {
@@ -3345,10 +3345,10 @@
       "part_of_speech": "noun",
       "meaning": "The set of circumstances at a particular time.",
       "source": "Preply",
-      "review_streak": 0,
+      "review_streak": 3,
       "review_correct": 0,
       "review_total": 1,
-      "due_at": "2026-10-19T00:36:03.604126+00:00",
+      "due_at": "2026-12-03T23:34:52.019631+00:00",
       "last_reviewed_at": "2026-10-19T00:26:03.604126+00:00",
       "pronunciation": "/ˌsɪtʃuˈeɪʃən/"
     },
@@ -3672,9 +3672,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-27T00:01:43.204293+00:00",
+      "last_reviewed_at": "2026-11-26T23:51:43.204293+00:00",
       "pronunciation": "/ˈɡɑlf ˈti ˌʃɝt/",
       "image": "data/english/images/general/golf-t-shirt.svg"
     },
@@ -3834,11 +3834,11 @@
       "part_of_speech": "noun phrase",
       "meaning": "Time when you are not working and can relax.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 2,
-      "due_at": "2026-10-28T12:27:19.168123+00:00",
-      "last_reviewed_at": "2026-10-28T12:17:19.168123+00:00",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 4,
+      "due_at": "2026-11-27T23:53:34.309009+00:00",
+      "last_reviewed_at": "2026-11-26T23:53:34.309009+00:00",
       "pronunciation": "/ˈliʒər ˌtaɪm/"
     },
     {
@@ -3889,11 +3889,11 @@
       "part_of_speech": "noun / verb",
       "meaning": "Movement toward a goal or improvement.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-04T23:23:24.025067+00:00",
-      "last_reviewed_at": "2026-11-04T23:13:24.025067+00:00",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 2,
+      "due_at": "2026-11-27T23:34:01.107294+00:00",
+      "last_reviewed_at": "2026-11-26T23:34:01.107294+00:00",
       "pronunciation": "/ˈprɑɡrɛs/ (noun), /prəˈɡrɛs/ (verb)"
     },
     {
@@ -3918,9 +3918,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-26T23:49:40.627067+00:00",
+      "last_reviewed_at": "2026-11-26T23:39:40.627067+00:00",
       "pronunciation": "/skruz/",
       "image": "data/english/images/general/screws.svg"
     },
@@ -4080,11 +4080,11 @@
       "part_of_speech": "adverb",
       "meaning": "In the exact sense of the words; also used informally for emphasis.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-10-19T00:35:43.927995+00:00",
-      "last_reviewed_at": "2026-10-19T00:25:43.927995+00:00",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 2,
+      "due_at": "2026-11-27T23:53:50.839413+00:00",
+      "last_reviewed_at": "2026-11-26T23:53:50.839413+00:00",
       "pronunciation": "/ˈlɪtərəli/"
     },
     {
@@ -4247,9 +4247,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-26T10:30:06.173589+00:00",
+      "last_reviewed_at": "2026-11-26T10:20:06.173589+00:00",
       "pronunciation": "/kraɪˈtɪriən/"
     },
     {
@@ -4272,11 +4272,11 @@
       "part_of_speech": "verb / noun",
       "meaning": "To mark or emphasize something; the best part of an event.",
       "source": "Preply",
-      "review_streak": 1,
-      "review_correct": 1,
-      "review_total": 2,
-      "due_at": "2026-11-04T11:25:49.553305+00:00",
-      "last_reviewed_at": "2026-11-03T11:25:49.553305+00:00",
+      "review_streak": 2,
+      "review_correct": 2,
+      "review_total": 3,
+      "due_at": "2026-11-29T23:52:47.451224+00:00",
+      "last_reviewed_at": "2026-11-26T23:52:47.451224+00:00",
       "pronunciation": "/ˈhaɪˌlaɪt/"
     },
     {
@@ -4409,11 +4409,11 @@
       "part_of_speech": "noun",
       "meaning": "An area protected from direct sunlight.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-04T23:15:43.309554+00:00",
-      "last_reviewed_at": "2026-11-04T23:05:43.309554+00:00",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 2,
+      "due_at": "2026-11-27T23:53:28.270361+00:00",
+      "last_reviewed_at": "2026-11-26T23:53:28.270361+00:00",
       "pronunciation": "/ʃeɪd/",
       "image": "data/english/images/general/shade.svg"
     },
@@ -4964,9 +4964,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-27T00:04:16.486577+00:00",
+      "last_reviewed_at": "2026-11-26T23:54:16.486577+00:00",
       "pronunciation": "/bɪl/"
     },
     {
@@ -5016,11 +5016,11 @@
       "part_of_speech": "noun / verb",
       "meaning": "Where someone lives; to speak to an audience; to deal with a problem.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-27T23:54:03.417901+00:00",
+      "last_reviewed_at": "2026-11-26T23:54:03.417901+00:00",
       "pronunciation": "/ˈædrɛs/ (noun), /əˈdrɛs/ (verb)"
     },
     {
@@ -5099,11 +5099,11 @@
       "part_of_speech": "verb (present participle)",
       "meaning": "Making something stronger.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 2,
+      "due_at": "2026-11-27T23:50:52.345582+00:00",
+      "last_reviewed_at": "2026-11-26T23:50:52.345582+00:00",
       "pronunciation": "/ˈstrɛŋθənɪŋ/"
     },
     {
@@ -5236,11 +5236,11 @@
       "part_of_speech": "noun",
       "meaning": "The part of a garment that covers the arm.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-02T23:26:38.148318+00:00",
-      "last_reviewed_at": "2026-11-02T23:16:38.148318+00:00",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 2,
+      "due_at": "2026-11-27T10:20:18.713953+00:00",
+      "last_reviewed_at": "2026-11-26T10:20:18.713953+00:00",
       "pronunciation": "/sliv/",
       "image": "data/english/images/general/sleeve.svg"
     },
@@ -5264,11 +5264,11 @@
       "part_of_speech": "verb",
       "meaning": "Changes or is different in different situations.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-10-19T00:35:55.704253+00:00",
-      "last_reviewed_at": "2026-10-19T00:25:55.704253+00:00",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 2,
+      "due_at": "2026-11-27T23:33:56.941036+00:00",
+      "last_reviewed_at": "2026-11-26T23:33:56.941036+00:00",
       "pronunciation": "/ˈvɛriz/"
     },
     {
@@ -5293,9 +5293,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-27T00:02:37.165317+00:00",
+      "last_reviewed_at": "2026-11-26T23:52:37.165317+00:00",
       "pronunciation": "/bʌmpt/"
     },
     {
@@ -5508,11 +5508,11 @@
       "part_of_speech": "noun",
       "meaning": "An arranged time to meet someone, such as a doctor.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 2,
+      "due_at": "2026-11-27T23:32:19.101954+00:00",
+      "last_reviewed_at": "2026-11-26T23:32:19.101954+00:00",
       "pronunciation": "/əˈpɔɪntmənt/"
     },
     {
@@ -5616,11 +5616,11 @@
       "part_of_speech": "noun phrase",
       "meaning": "A market where shares in companies are bought and sold.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-27T23:52:26.358287+00:00",
+      "last_reviewed_at": "2026-11-26T23:52:26.358287+00:00",
       "pronunciation": "/ˈstɑk ɪksˌtʃeɪndʒ/"
     },
     {
@@ -5862,9 +5862,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-27T00:07:16.924196+00:00",
+      "last_reviewed_at": "2026-11-26T23:57:16.924196+00:00",
       "pronunciation": "/ˌoʊvərˈɔl/"
     },
     {
@@ -6050,11 +6050,11 @@
       "part_of_speech": "verb / noun",
       "meaning": "To become less or worse; to politely refuse.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-27T23:53:45.397467+00:00",
+      "last_reviewed_at": "2026-11-26T23:53:45.397467+00:00",
       "pronunciation": "/dɪˈklaɪn/"
     },
     {
@@ -6079,9 +6079,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-26T23:38:37.539354+00:00",
+      "last_reviewed_at": "2026-11-26T23:28:37.539354+00:00",
       "pronunciation": "/flɑp/"
     },
     {
@@ -6214,9 +6214,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-27T00:04:22.821970+00:00",
+      "last_reviewed_at": "2026-11-26T23:54:22.821970+00:00",
       "pronunciation": "/səˈrɛnəti/"
     },
     {
@@ -6347,11 +6347,11 @@
       "part_of_speech": "verb",
       "meaning": "To learn about something so that you know it well.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-27T23:52:12.119689+00:00",
+      "last_reviewed_at": "2026-11-26T23:52:12.119689+00:00",
       "pronunciation": "/fəˈmɪljəˌraɪz/"
     },
     {
@@ -6647,11 +6647,11 @@
       "part_of_speech": "noun",
       "meaning": "Something that disturbs a signal; also getting involved where you are not wanted.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 2,
+      "due_at": "2026-11-27T23:54:10.088726+00:00",
+      "last_reviewed_at": "2026-11-26T23:54:10.088726+00:00",
       "pronunciation": "/ˌɪntərˈfɪrəns/"
     },
     {
@@ -6999,11 +6999,11 @@
       "part_of_speech": "noun (plural)",
       "meaning": "Disadvantages or problems that make something less attractive.",
       "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-02T23:26:18.079000+00:00",
-      "last_reviewed_at": "2026-11-02T23:16:18.079000+00:00",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 2,
+      "due_at": "2026-11-27T23:57:06.672343+00:00",
+      "last_reviewed_at": "2026-11-26T23:57:06.672343+00:00",
       "pronunciation": "/ˈdrɔˌbæks/"
     },
     {
@@ -7218,9 +7218,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-03T11:35:44.716282+00:00",
-      "last_reviewed_at": "2026-11-03T11:25:44.716282+00:00",
+      "review_total": 2,
+      "due_at": "2026-11-26T23:46:45.737498+00:00",
+      "last_reviewed_at": "2026-11-26T23:36:45.737498+00:00",
       "pronunciation": "/dɪˈfitɪd/"
     },
     {
@@ -7326,9 +7326,9 @@
       "source": "Preply",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 3,
-      "due_at": "2026-10-20T23:38:09.356213+00:00",
-      "last_reviewed_at": "2026-10-20T23:28:09.356213+00:00",
+      "review_total": 4,
+      "due_at": "2026-11-26T23:44:47.251584+00:00",
+      "last_reviewed_at": "2026-11-26T23:34:47.251584+00:00",
       "pronunciation": "/kənˈstreɪnts/"
     },
     {
@@ -7623,10 +7623,10 @@
       "part_of_speech": "plural noun",
       "meaning": "Grenades designed to disorient people with a loud bang and bright flash.",
       "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
+      "review_streak": 3,
       "review_correct": 0,
       "review_total": 0,
-      "due_at": "2026-10-20T11:19:17.053915+00:00",
+      "due_at": "2026-12-03T23:32:28.877643+00:00",
       "last_reviewed_at": "",
       "pronunciation": "/ˈstʌn ɡrəˌneɪdz/"
     },
@@ -7704,11 +7704,11 @@
       "part_of_speech": "plural noun",
       "meaning": "Plans or suggestions offered for consideration.",
       "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-20T11:19:17.053974+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-27T23:52:02.136960+00:00",
+      "last_reviewed_at": "2026-11-26T23:52:02.136960+00:00",
       "pronunciation": "/prəˈpoʊzəlz/"
     },
     {
@@ -7731,11 +7731,11 @@
       "part_of_speech": "adverb / adjective / verb",
       "meaning": "To a greater degree or a more advanced point; additional.",
       "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-20T11:19:17.053986+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-27T23:33:15.188001+00:00",
+      "last_reviewed_at": "2026-11-26T23:33:15.188001+00:00",
       "pronunciation": "/ˈfɝːðɚ/"
     },
     {
@@ -7839,11 +7839,11 @@
       "part_of_speech": "adverb",
       "meaning": "Not often.",
       "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-20T11:19:17.054066+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-27T23:36:53.989619+00:00",
+      "last_reviewed_at": "2026-11-26T23:36:53.989619+00:00",
       "pronunciation": "/ˈrɛrli/"
     },
     {
@@ -8136,11 +8136,11 @@
       "part_of_speech": "noun / verb",
       "meaning": "To cause injury, damage, or a negative effect.",
       "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-20T11:19:17.054304+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-27T23:51:48.384166+00:00",
+      "last_reviewed_at": "2026-11-26T23:51:48.384166+00:00",
       "pronunciation": "/hɑːrm/"
     },
     {
@@ -8219,9 +8219,9 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-20T11:19:17.054391+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-26T10:30:54.255207+00:00",
+      "last_reviewed_at": "2026-11-26T10:20:54.255207+00:00",
       "pronunciation": "/pɚˈsiːv/"
     },
     {
@@ -8246,9 +8246,9 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-20T11:19:17.054417+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-26T10:30:30.130481+00:00",
+      "last_reviewed_at": "2026-11-26T10:20:30.130481+00:00",
       "pronunciation": "/dɪˈtɛktɪd/"
     },
     {
@@ -8489,9 +8489,9 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-20T11:19:17.054559+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-27T00:04:56.527244+00:00",
+      "last_reviewed_at": "2026-11-26T23:54:56.527244+00:00",
       "pronunciation": "/ˈbrɔːdli/"
     },
     {
@@ -9081,11 +9081,11 @@
       "part_of_speech": "verb",
       "meaning": "To divide something into two or more parts or shares.",
       "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-23T12:41:02.499104+00:00",
-      "last_reviewed_at": "",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-27T10:18:42.116240+00:00",
+      "last_reviewed_at": "2026-11-26T10:18:42.116240+00:00",
       "pronunciation": "/splɪt/"
     },
     {
@@ -9191,9 +9191,9 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-04T22:49:56.290658+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-26T23:42:13.895915+00:00",
+      "last_reviewed_at": "2026-11-26T23:32:13.895915+00:00",
       "pronunciation": "/əˈkɑmplɪʃ/"
     },
     {
@@ -9245,9 +9245,9 @@
       "source": "Lista fornecida pelo usuário",
       "review_streak": 0,
       "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-04T23:04:55.928839+00:00",
-      "last_reviewed_at": "",
+      "review_total": 1,
+      "due_at": "2026-11-26T23:46:14.036582+00:00",
+      "last_reviewed_at": "2026-11-26T23:36:14.036582+00:00",
       "pronunciation": "/ɪˈskeɪp/"
     },
     {
@@ -9267,10 +9267,15 @@
           "Além do trânsito pesado, também tivemos que lidar com a chuva."
         ]
       },
-      "pronunciation": "/kənˈtɛnd/",
       "part_of_speech": "verb",
       "meaning": "To have to deal with a difficult or unpleasant situation or problem (usually 'contend with').",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-11-11T10:37:46.251947+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/kənˈtɛnd/"
     },
     {
       "terms": {
@@ -9289,10 +9294,15 @@
           "Há uma grade de metal alta entre o nosso quintal e o do vizinho."
         ]
       },
-      "pronunciation": "/fɛns/",
       "part_of_speech": "noun",
       "meaning": "A barrier, usually of wood or wire, that surrounds or divides an area of land.",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-11-16T10:29:00.863601+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/fɛns/"
     },
     {
       "terms": {
@@ -9311,10 +9321,15 @@
           "O projeto foi visto como um grande sucesso."
         ]
       },
-      "pronunciation": "/rɪˈɡɑrd/",
       "part_of_speech": "verb",
       "meaning": "To think of someone or something in a particular way (usually 'regard ... as').",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-11-16T10:29:00.863780+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/rɪˈɡɑrd/"
     },
     {
       "terms": {
@@ -9333,10 +9348,15 @@
           "Estava chovendo, mas fomos caminhar mesmo assim."
         ]
       },
-      "pronunciation": "/rɪˈɡɑrdləs/",
       "part_of_speech": "adverb",
       "meaning": "Without being affected by something; despite the circumstances (often 'regardless of').",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-11-16T10:29:00.863796+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/rɪˈɡɑrdləs/"
     },
     {
       "terms": {
@@ -9355,10 +9375,15 @@
           "A biblioteca aproveitou a parceria com as escolas da região para chegar a mais famílias."
         ]
       },
-      "pronunciation": "/ˈlɛvɚɪdʒ/",
       "part_of_speech": "verb",
       "meaning": "To use an existing resource or advantage to achieve a goal.",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-11-26T09:30:11.279780+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈlɛvɚɪdʒ/"
     },
     {
       "terms": {
@@ -9377,10 +9402,15 @@
           "Os torcedores invadiram o campo e pisotearam o gramado."
         ]
       },
-      "pronunciation": "/ˈtræmpəl/",
       "part_of_speech": "verb",
       "meaning": "To step heavily on something and crush or damage it.",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 1,
+      "due_at": "2026-11-27T00:02:43.496919+00:00",
+      "last_reviewed_at": "2026-11-26T23:52:43.496919+00:00",
+      "pronunciation": "/ˈtræmpəl/"
     },
     {
       "terms": {
@@ -9399,10 +9429,15 @@
           "Meu novo treinador é mais rigoroso com a pontualidade."
         ]
       },
-      "pronunciation": "/ˈstrɪktɚ/",
       "part_of_speech": "adjective",
       "meaning": "Comparative of strict. More demanding about following rules or meeting standards.",
-      "source": "Lista fornecida pelo usuário"
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-11-26T09:30:11.279823+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈstrɪktɚ/"
     }
   ]
 }
