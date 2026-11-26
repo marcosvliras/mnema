@@ -793,6 +793,28 @@
       "part_of_speech": "expression",
       "meaning": "Used to pause a discussion or process to address something before continuing.",
       "source": "Lista fornecida pelo usuário"
+    },
+    {
+      "terms": {
+        "English": "just in time",
+        "Portuguese": "bem a tempo"
+      },
+      "examples": {
+        "English": [
+          "We got to the gate just in time to board the plane.",
+          "I brought the laundry inside just in time, right before it started raining.",
+          "She submitted her application just in time, a minute before the deadline."
+        ],
+        "Portuguese": [
+          "Chegamos ao portão bem a tempo de embarcar no avião.",
+          "Recolhi a roupa do varal bem a tempo, logo antes de começar a chover.",
+          "Ela enviou a inscrição bem a tempo, um minuto antes do fim do prazo."
+        ]
+      },
+      "pronunciation": "/dʒʌst ɪn ˈtaɪm/",
+      "part_of_speech": "adverbial phrase",
+      "meaning": "At the last moment when there is still enough time.",
+      "source": "Lista fornecida pelo usuário"
     }
   ]
 }
