@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "context": {
+    "name": "Inglês",
+    "learning_language": "English"
+  },
+  "deck": "Business",
+  "source": "local",
+  "cards": [
+    {
+      "terms": {
+        "English": "haggle",
+        "Portuguese": "pechinchar; regatear"
+      },
+      "examples": {
+        "English": [
+          "They tried to haggle over the price of the rug.",
+          "I do not usually haggle at the market.",
+          "She haggled with the seller until they agreed."
+        ],
+        "Portuguese": [
+          "Eles tentaram pechinchar o preço do tapete.",
+          "Eu não costumo pechinchar na feira.",
+          "Ela pechinchou com o vendedor até chegarem a um acordo."
+        ]
+      },
+      "part_of_speech": "verb",
+      "meaning": "To argue about the price of something to get a better deal.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈhæɡəl/"
+    },
+    {
+      "terms": {
+        "English": "taxation",
+        "Portuguese": "tributação; impostos"
+      },
+      "examples": {
+        "English": [
+          "The report explains how taxation affects small businesses.",
+          "They discussed taxation during the campaign.",
+          "Changes in taxation can influence investment."
+        ],
+        "Portuguese": [
+          "O relatório explica como a tributação afeta pequenas empresas.",
+          "Eles discutiram tributação durante a campanha.",
+          "Mudanças na tributação podem influenciar os investimentos."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "The system of charging taxes.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/tækˈseɪʃən/"
+    },
+    {
+      "terms": {
+        "English": "promoted",
+        "Portuguese": "promovido; promoveu; divulgou"
+      },
+      "examples": {
+        "English": [
+          "The company promoted her after a successful year.",
+          "The event was promoted on local radio.",
+          "He promoted the benefits of cycling to work."
+        ],
+        "Portuguese": [
+          "A empresa a promoveu depois de um ano de sucesso.",
+          "O evento foi divulgado na rádio local.",
+          "Ele promoveu os benefícios de ir de bicicleta para o trabalho."
+        ]
+      },
+      "part_of_speech": "verb (past)",
+      "meaning": "Given a higher position at work; also advertised or encouraged.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/prəˈmoʊtɪd/"
+    },
+    {
+      "terms": {
+        "English": "hire",
+        "Portuguese": "contratar; alugar"
+      },
+      "examples": {
+        "English": [
+          "They plan to hire two new engineers.",
+          "The hotel hired a local guide for the tour.",
+          "We need to hire a car for the weekend."
+        ],
+        "Portuguese": [
+          "Eles planejam contratar dois novos engenheiros.",
+          "O hotel contratou um guia local para o passeio.",
+          "Precisamos alugar um carro para o fim de semana."
+        ]
+      },
+      "part_of_speech": "verb",
+      "meaning": "To employ someone; also to rent something for a short time.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈhaɪər/"
+    },
+    {
+      "terms": {
+        "English": "delegating",
+        "Portuguese": "delegando; delegar"
+      },
+      "examples": {
+        "English": [
+          "Delegating routine tasks gave her more time to plan.",
+          "He is delegating work fairly across the team.",
+          "Delegating responsibility can help employees grow."
+        ],
+        "Portuguese": [
+          "Delegar tarefas rotineiras deu a ela mais tempo para planejar.",
+          "Ele está distribuindo o trabalho de forma justa entre a equipe.",
+          "Delegar responsabilidades pode ajudar os funcionários a crescer."
+        ]
+      },
+      "part_of_speech": "verb (present participle)",
+      "meaning": "Giving tasks or responsibility to other people.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈdɛləˌɡeɪtɪŋ/"
+    },
+    {
+      "terms": {
+        "English": "London division",
+        "Portuguese": "divisão de Londres; unidade de Londres"
+      },
+      "examples": {
+        "English": [
+          "She works in the London division of the company.",
+          "The London division will announce its results tomorrow.",
+          "He transferred from the London division to the Paris office."
+        ],
+        "Portuguese": [
+          "Ela trabalha na divisão de Londres da empresa.",
+          "A unidade de Londres vai divulgar os resultados amanhã.",
+          "Ele foi transferido da divisão de Londres para o escritório de Paris."
+        ]
+      },
+      "part_of_speech": "noun phrase",
+      "meaning": "The part of an organization based in London.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈlʌndən dɪˈvɪʒən/"
+    },
+    {
+      "terms": {
+        "English": "stock exchange",
+        "Portuguese": "bolsa de valores"
+      },
+      "examples": {
+        "English": [
+          "The company listed its shares on the stock exchange.",
+          "The stock exchange was closed for the holiday.",
+          "Investors watched the stock exchange closely."
+        ],
+        "Portuguese": [
+          "A empresa abriu capital na bolsa de valores.",
+          "A bolsa de valores estava fechada por causa do feriado.",
+          "Os investidores acompanharam a bolsa de valores de perto."
+        ]
+      },
+      "part_of_speech": "noun phrase",
+      "meaning": "A market where shares in companies are bought and sold.",
+      "source": "Preply",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-27T23:52:26.358287+00:00",
+      "last_reviewed_at": "2026-11-26T23:52:26.358287+00:00",
+      "pronunciation": "/ˈstɑk ɪksˌtʃeɪndʒ/"
+    },
+    {
+      "terms": {
+        "English": "collateral",
+        "Portuguese": "garantia (de empréstimo); colateral"
+      },
+      "examples": {
+        "English": [
+          "The bank asked for collateral before approving the loan.",
+          "They used the house as collateral for the business loan.",
+          "The lender explained what kinds of collateral were accepted."
+        ],
+        "Portuguese": [
+          "O banco pediu uma garantia antes de aprovar o empréstimo.",
+          "Eles deram a casa como garantia do empréstimo para a empresa.",
+          "O credor explicou que tipos de garantia eram aceitos."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "Property promised to a lender if a loan is not repaid.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/kəˈlætərəl/"
+    },
+    {
+      "terms": {
+        "English": "stakeholders",
+        "Portuguese": "partes interessadas; envolvidos"
+      },
+      "examples": {
+        "English": [
+          "The project team met with all the stakeholders.",
+          "We need feedback from local stakeholders.",
+          "The stakeholders agreed on the next steps."
+        ],
+        "Portuguese": [
+          "A equipe do projeto se reuniu com todas as partes interessadas.",
+          "Precisamos do retorno dos envolvidos da região.",
+          "As partes interessadas concordaram com os próximos passos."
+        ]
+      },
+      "part_of_speech": "noun (plural)",
+      "meaning": "People or groups affected by or involved in a project or business.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈsteɪkˌhoʊldərz/"
+    },
+    {
+      "terms": {
+        "English": "retail",
+        "Portuguese": "varejo"
+      },
+      "examples": {
+        "English": [
+          "She works in retail during the summer.",
+          "The shop sells products at retail prices.",
+          "Online retail has grown rapidly in recent years."
+        ],
+        "Portuguese": [
+          "Ela trabalha no varejo durante o verão.",
+          "A loja vende produtos a preço de varejo.",
+          "O varejo on-line cresceu rapidamente nos últimos anos."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "Selling goods directly to the public.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 1,
+      "due_at": "2026-12-01T11:22:45.394200+00:00",
+      "last_reviewed_at": "2026-12-01T11:12:45.394200+00:00",
+      "pronunciation": "/ˈriˌteɪl/"
+    },
+    {
+      "terms": {
+        "English": "wholesale",
+        "Portuguese": "atacado; no atacado"
+      },
+      "examples": {
+        "English": [
+          "The restaurant buys vegetables wholesale.",
+          "They sell the products at wholesale prices.",
+          "The wholesale market opens early in the morning."
+        ],
+        "Portuguese": [
+          "O restaurante compra legumes no atacado.",
+          "Eles vendem os produtos a preço de atacado.",
+          "O mercado atacadista abre cedo de manhã."
+        ]
+      },
+      "part_of_speech": "noun / adverb",
+      "meaning": "Selling or buying goods in large quantities, usually to businesses.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈhoʊlˌseɪl/"
+    },
+    {
+      "terms": {
+        "English": "investors",
+        "Portuguese": "investidores"
+      },
+      "examples": {
+        "English": [
+          "Investors are watching the company's performance closely.",
+          "The startup presented its plan to potential investors.",
+          "Investors expect clear information about the risks."
+        ],
+        "Portuguese": [
+          "Os investidores estão acompanhando de perto o desempenho da empresa.",
+          "A startup apresentou seu plano a possíveis investidores.",
+          "Os investidores esperam informações claras sobre os riscos."
+        ]
+      },
+      "part_of_speech": "noun (plural)",
+      "meaning": "People or organizations that put money into something to make a profit.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ɪnˈvɛstərz/"
+    },
+    {
+      "terms": {
+        "English": "launch",
+        "Portuguese": "lançar; inaugurar"
+      },
+      "examples": {
+        "English": [
+          "The company will launch its new app next month.",
+          "They plan to launch a new delivery service.",
+          "The publisher will launch the book in November."
+        ],
+        "Portuguese": [
+          "A empresa vai lançar seu novo aplicativo no mês que vem.",
+          "Eles planejam lançar um novo serviço de entregas.",
+          "A editora vai lançar o livro em novembro."
+        ]
+      },
+      "part_of_speech": "verb / noun",
+      "meaning": "To start or introduce something, or send it into motion.",
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-20T11:19:17.054357+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/lɔːntʃ/"
+    },
+    {
+      "terms": {
+        "English": "advertising",
+        "Portuguese": "publicidade; propaganda"
+      },
+      "examples": {
+        "English": [
+          "The company spends a lot on online advertising.",
+          "Good advertising can help a small business grow.",
+          "She works in advertising for a clothing brand."
+        ],
+        "Portuguese": [
+          "A empresa gasta muito com publicidade on-line.",
+          "Uma boa publicidade pode ajudar uma pequena empresa a crescer.",
+          "Ela trabalha com publicidade para uma marca de roupas."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "The activity of promoting products or services.",
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-20T11:19:17.054378+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈædvɚˌtaɪzɪŋ/"
+    },
+    {
+      "terms": {
+        "English": "profit",
+        "Portuguese": "lucro; lucrar"
+      },
+      "examples": {
+        "English": [
+          "The shop made a small profit last year.",
+          "The company earned a profit of ten thousand dollars.",
+          "Higher costs reduced the restaurant's profit."
+        ],
+        "Portuguese": [
+          "A loja teve um pequeno lucro no ano passado.",
+          "A empresa obteve um lucro de dez mil dólares.",
+          "Os custos mais altos reduziram o lucro do restaurante."
+        ]
+      },
+      "part_of_speech": "noun / verb",
+      "meaning": "Money gained after costs are paid; to gain an advantage.",
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 2,
+      "due_at": "2026-10-28T12:31:39.139212+00:00",
+      "last_reviewed_at": "2026-10-28T12:21:39.139212+00:00",
+      "pronunciation": "/ˈprɑːfɪt/"
+    },
+    {
+      "terms": {
+        "English": "leverage",
+        "Portuguese": "tirar proveito de; aproveitar"
+      },
+      "examples": {
+        "English": [
+          "She leveraged her teaching experience to build a successful tutoring business.",
+          "We can leverage our existing network to find volunteers.",
+          "The library leveraged its partnership with local schools to reach more families."
+        ],
+        "Portuguese": [
+          "Ela aproveitou sua experiência como professora para montar um negócio bem-sucedido de aulas particulares.",
+          "Podemos aproveitar nossa rede de contatos para encontrar voluntários.",
+          "A biblioteca aproveitou a parceria com as escolas da região para chegar a mais famílias."
+        ]
+      },
+      "part_of_speech": "verb",
+      "meaning": "To use an existing resource or advantage to achieve a goal.",
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-11-26T09:30:11.279780+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈlɛvɚɪdʒ/"
+    }
+  ]
+}

@@ -160,6 +160,114 @@
       "part_of_speech": "verb",
       "meaning": "To pay close attention to a product or system signal over time to notice changes.",
       "source": "Lista fornecida pelo usuário"
+    },
+    {
+      "terms": {
+        "English": "functionality",
+        "Portuguese": "funcionalidade"
+      },
+      "examples": {
+        "English": [
+          "The update improves the functionality of the search tool.",
+          "We tested the basic functionality before launch.",
+          "The design balances functionality and appearance."
+        ],
+        "Portuguese": [
+          "A atualização melhora a funcionalidade da ferramenta de busca.",
+          "Testamos a funcionalidade básica antes do lançamento.",
+          "O design equilibra funcionalidade e aparência."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "The range of functions something can perform, or how well it works.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˌfʌŋkʃəˈnæləti/"
+    },
+    {
+      "terms": {
+        "English": "automate",
+        "Portuguese": "automatizar"
+      },
+      "examples": {
+        "English": [
+          "We plan to automate the weekly report.",
+          "The new tool can automate several routine tasks.",
+          "They automated the process to reduce errors."
+        ],
+        "Portuguese": [
+          "Planejamos automatizar o relatório semanal.",
+          "A nova ferramenta pode automatizar várias tarefas rotineiras.",
+          "Eles automatizaram o processo para reduzir erros."
+        ]
+      },
+      "part_of_speech": "verb",
+      "meaning": "To make a process work automatically, without manual effort.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈɔtəˌmeɪt/"
+    },
+    {
+      "terms": {
+        "English": "upload",
+        "Portuguese": "enviar; fazer upload; carregar"
+      },
+      "examples": {
+        "English": [
+          "Please upload your document before Friday.",
+          "I uploaded the photos to the shared folder.",
+          "The website lets users upload short videos."
+        ],
+        "Portuguese": [
+          "Por favor, envie seu documento até sexta-feira.",
+          "Subi as fotos para a pasta compartilhada.",
+          "O site permite que os usuários enviem vídeos curtos."
+        ]
+      },
+      "part_of_speech": "verb",
+      "meaning": "To send a file from your device to the internet or another computer.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈʌpˌloʊd/ (noun), /ˌʌpˈloʊd/ (verb)"
+    },
+    {
+      "terms": {
+        "English": "scalable",
+        "Portuguese": "escalável"
+      },
+      "examples": {
+        "English": [
+          "We need a scalable plan for a growing team.",
+          "The system is scalable as demand increases.",
+          "They chose a scalable design for the new service."
+        ],
+        "Portuguese": [
+          "Precisamos de um plano escalável para uma equipe em crescimento.",
+          "O sistema é escalável conforme a demanda aumenta.",
+          "Eles escolheram um design escalável para o novo serviço."
+        ]
+      },
+      "part_of_speech": "adjective",
+      "meaning": "Able to grow or expand easily as demand increases.",
+      "source": "Preply",
+      "review_streak": 2,
+      "review_correct": 2,
+      "review_total": 2,
+      "due_at": "2026-11-15T23:45:39.702662+00:00",
+      "last_reviewed_at": "2026-11-12T23:45:39.702662+00:00",
+      "pronunciation": "/ˈskeɪləbəl/"
     }
   ]
 }

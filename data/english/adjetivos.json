@@ -91,33 +91,6 @@
     },
     {
       "terms": {
-        "English": "scalable",
-        "Portuguese": "escalável"
-      },
-      "examples": {
-        "English": [
-          "We need a scalable plan for a growing team.",
-          "The system is scalable as demand increases.",
-          "They chose a scalable design for the new service."
-        ],
-        "Portuguese": [
-          "Precisamos de um plano escalável para uma equipe em crescimento.",
-          "O sistema é escalável conforme a demanda aumenta.",
-          "Eles escolheram um design escalável para o novo serviço."
-        ]
-      },
-      "part_of_speech": "adjective",
-      "meaning": "Able to grow or expand easily as demand increases.",
-      "source": "Preply",
-      "review_streak": 2,
-      "review_correct": 2,
-      "review_total": 2,
-      "due_at": "2026-11-15T23:45:39.702662+00:00",
-      "last_reviewed_at": "2026-11-12T23:45:39.702662+00:00",
-      "pronunciation": "/ˈskeɪləbəl/"
-    },
-    {
-      "terms": {
         "English": "cautious",
         "Portuguese": "cauteloso; cuidadoso"
       },
@@ -3033,6 +3006,33 @@
       "due_at": "2026-11-11T10:21:14.893542+00:00",
       "last_reviewed_at": "",
       "pronunciation": "/rɪˈlivd/"
+    },
+    {
+      "terms": {
+        "English": "stricter",
+        "Portuguese": "mais rigoroso; mais rígido"
+      },
+      "examples": {
+        "English": [
+          "The school introduced stricter rules about using phones in class.",
+          "The factory now follows stricter safety standards.",
+          "My new coach is stricter about arriving on time."
+        ],
+        "Portuguese": [
+          "A escola adotou regras mais rígidas para o uso de celulares em sala de aula.",
+          "A fábrica agora segue normas de segurança mais rigorosas.",
+          "Meu novo treinador é mais rigoroso com a pontualidade."
+        ]
+      },
+      "part_of_speech": "adjective",
+      "meaning": "Comparative of strict. More demanding about following rules or meeting standards.",
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-11-26T09:30:11.279823+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈstrɪktɚ/"
     }
   ]
 }

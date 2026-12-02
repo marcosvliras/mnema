@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "context": {
+    "name": "Inglês",
+    "learning_language": "English"
+  },
+  "deck": "Travel & Transport",
+  "source": "local",
+  "cards": [
+    {
+      "terms": {
+        "English": "street",
+        "Portuguese": "rua"
+      },
+      "examples": {
+        "English": [
+          "Their hotel is on a quiet street.",
+          "We crossed the street at the traffic lights.",
+          "A street musician played near the station."
+        ],
+        "Portuguese": [
+          "O hotel deles fica numa rua tranquila.",
+          "Atravessamos a rua no semáforo.",
+          "Um músico de rua tocava perto da estação."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A public road in a town or city.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/strit/",
+      "image": "data/english/images/general/street.svg"
+    },
+    {
+      "terms": {
+        "English": "sidewalk",
+        "Portuguese": "calçada"
+      },
+      "examples": {
+        "English": [
+          "The sidewalk was crowded after the concert.",
+          "Please keep your bike off the sidewalk.",
+          "They walked along the sidewalk to the station."
+        ],
+        "Portuguese": [
+          "A calçada estava lotada depois do show.",
+          "Por favor, não ande de bicicleta na calçada.",
+          "Eles caminharam pela calçada até a estação."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A paved path for pedestrians beside a street.",
+      "source": "Preply",
+      "review_streak": 3,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-12-08T11:12:12.501596+00:00",
+      "last_reviewed_at": "2026-11-26T10:19:16.154820+00:00",
+      "pronunciation": "/ˈsaɪdˌwɔk/",
+      "image": "data/english/images/general/sidewalk.svg"
+    },
+    {
+      "terms": {
+        "English": "motorway",
+        "Portuguese": "rodovia; autoestrada"
+      },
+      "examples": {
+        "English": [
+          "We joined the motorway just outside the city.",
+          "Traffic on the motorway slowed near the bridge.",
+          "The motorway connects the airport with downtown."
+        ],
+        "Portuguese": [
+          "Entramos na rodovia logo na saída da cidade.",
+          "O trânsito na rodovia ficou lento perto da ponte.",
+          "A autoestrada liga o aeroporto ao centro."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A wide road for fast traffic between cities (British English).",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈmoʊtərˌweɪ/",
+      "image": "data/english/images/general/motorway.svg"
+    },
+    {
+      "terms": {
+        "English": "jams",
+        "Portuguese": "engarrafamentos; congestionamentos"
+      },
+      "examples": {
+        "English": [
+          "We got stuck in traffic jams on the way home.",
+          "The city is known for its morning traffic jams.",
+          "Roadwork caused jams near the airport."
+        ],
+        "Portuguese": [
+          "Ficamos presos em engarrafamentos no caminho para casa.",
+          "A cidade é conhecida pelos congestionamentos da manhã.",
+          "As obras causaram engarrafamentos perto do aeroporto."
+        ]
+      },
+      "part_of_speech": "noun (plural)",
+      "meaning": "Long lines of vehicles that cannot move or move slowly.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 1,
+      "due_at": "2026-10-20T23:28:38.287602+00:00",
+      "last_reviewed_at": "2026-10-20T23:18:38.287602+00:00",
+      "pronunciation": "/dʒæmz/",
+      "image": "data/english/images/general/jams.svg"
+    },
+    {
+      "terms": {
+        "English": "aisle seat",
+        "Portuguese": "assento do corredor"
+      },
+      "examples": {
+        "English": [
+          "I prefer an aisle seat so I can stretch my legs.",
+          "He booked an aisle seat for the long flight.",
+          "Could I switch to an aisle seat, please?"
+        ],
+        "Portuguese": [
+          "Prefiro assento no corredor para poder esticar as pernas.",
+          "Ele reservou um assento no corredor para o voo longo.",
+          "Posso trocar para um assento no corredor, por favor?"
+        ]
+      },
+      "part_of_speech": "noun phrase",
+      "meaning": "A seat next to the aisle on a plane, train, or bus.",
+      "source": "Preply",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-12-02T09:58:05.423126+00:00",
+      "last_reviewed_at": "2026-12-01T09:58:05.423126+00:00",
+      "pronunciation": "/ˈaɪl ˌsit/",
+      "image": "data/english/images/general/aisle-seat.svg"
+    },
+    {
+      "terms": {
+        "English": "scooter",
+        "Portuguese": "patinete; scooter; lambreta"
+      },
+      "examples": {
+        "English": [
+          "He rides a scooter to work every morning.",
+          "We rented a scooter to explore the island.",
+          "Please park your scooter beside the entrance."
+        ],
+        "Portuguese": [
+          "Ele vai de scooter para o trabalho toda manhã.",
+          "Alugamos uma scooter para explorar a ilha.",
+          "Por favor, estacione seu patinete ao lado da entrada."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A small two-wheeled vehicle, motorized or pushed with the foot.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈskutər/",
+      "image": "data/english/images/general/scooter.svg"
+    },
+    {
+      "terms": {
+        "English": "helicopter",
+        "Portuguese": "helicóptero"
+      },
+      "examples": {
+        "English": [
+          "A helicopter landed near the hospital.",
+          "They took a helicopter tour over the coast.",
+          "The rescue team arrived by helicopter."
+        ],
+        "Portuguese": [
+          "Um helicóptero pousou perto do hospital.",
+          "Eles fizeram um passeio de helicóptero pelo litoral.",
+          "A equipe de resgate chegou de helicóptero."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "An aircraft with rotating blades on top.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈhɛlɪˌkɑptər/",
+      "image": "data/english/images/general/helicopter.svg"
+    },
+    {
+      "terms": {
+        "English": "pavement",
+        "Portuguese": "calçada; pavimento"
+      },
+      "examples": {
+        "English": [
+          "The pavement was slippery after the rain.",
+          "A cyclist rode along the pavement.",
+          "Workers repaired the pavement outside the school."
+        ],
+        "Portuguese": [
+          "A calçada estava escorregadia depois da chuva.",
+          "Um ciclista andava pela calçada.",
+          "Operários consertaram o pavimento em frente à escola."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A path for pedestrians (British English); also a paved road surface.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 1,
+      "due_at": "2026-11-27T00:04:42.293970+00:00",
+      "last_reviewed_at": "2026-11-26T23:54:42.293970+00:00",
+      "pronunciation": "/ˈpeɪvmənt/",
+      "image": "data/english/images/general/pavement.svg"
+    },
+    {
+      "terms": {
+        "English": "roundabout",
+        "Portuguese": "rotatória"
+      },
+      "examples": {
+        "English": [
+          "Take the second exit at the roundabout.",
+          "Traffic moved slowly around the roundabout.",
+          "The new roundabout made the intersection safer."
+        ],
+        "Portuguese": [
+          "Pegue a segunda saída na rotatória.",
+          "O trânsito andava devagar em volta da rotatória.",
+          "A nova rotatória deixou o cruzamento mais seguro."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A circular junction where traffic moves around a central island.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 1,
+      "due_at": "2026-10-22T11:40:42.680410+00:00",
+      "last_reviewed_at": "2026-10-22T11:30:42.680410+00:00",
+      "pronunciation": "/ˈraʊndəˌbaʊt/",
+      "image": "data/english/images/general/roundabout.svg"
+    },
+    {
+      "terms": {
+        "English": "vehicle",
+        "Portuguese": "veículo"
+      },
+      "examples": {
+        "English": [
+          "A delivery vehicle blocked the narrow street.",
+          "The vehicle needs new tires before winter.",
+          "Each vehicle must stop at the checkpoint."
+        ],
+        "Portuguese": [
+          "Um veículo de entregas bloqueou a rua estreita.",
+          "O veículo precisa de pneus novos antes do inverno.",
+          "Todo veículo deve parar no posto de controle."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A machine used to transport people or goods, such as a car or truck.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈviəkəl/"
+    },
+    {
+      "terms": {
+        "English": "traffic lane",
+        "Portuguese": "faixa (de trânsito)"
+      },
+      "examples": {
+        "English": [
+          "The truck moved into the right traffic lane.",
+          "Never stop in a traffic lane unless it is an emergency.",
+          "A broken-down car blocked one traffic lane."
+        ],
+        "Portuguese": [
+          "O caminhão passou para a faixa da direita.",
+          "Nunca pare em uma faixa de trânsito, a não ser em emergências.",
+          "Um carro quebrado bloqueou uma das faixas."
+        ]
+      },
+      "part_of_speech": "noun phrase",
+      "meaning": "One of the marked divisions of a road for a line of vehicles.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈtræfɪk ˌleɪn/",
+      "image": "data/english/images/general/traffic-lane.svg"
+    },
+    {
+      "terms": {
+        "English": "highway",
+        "Portuguese": "rodovia; estrada"
+      },
+      "examples": {
+        "English": [
+          "We took the highway to avoid downtown traffic.",
+          "The highway was closed because of an accident.",
+          "They built a rest area beside the highway."
+        ],
+        "Portuguese": [
+          "Pegamos a rodovia para evitar o trânsito do centro.",
+          "A rodovia foi fechada por causa de um acidente.",
+          "Construíram uma área de descanso ao lado da rodovia."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A main road connecting cities.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 1,
+      "due_at": "2026-10-19T00:36:04.691698+00:00",
+      "last_reviewed_at": "2026-10-19T00:26:04.691698+00:00",
+      "pronunciation": "/ˈhaɪˌweɪ/",
+      "image": "data/english/images/general/highway.svg"
+    },
+    {
+      "terms": {
+        "English": "speed bump",
+        "Portuguese": "lombada; quebra-molas"
+      },
+      "examples": {
+        "English": [
+          "Slow down when you reach the speed bump.",
+          "The driver barely noticed the speed bump.",
+          "A new speed bump made the school crossing safer."
+        ],
+        "Portuguese": [
+          "Diminua a velocidade quando chegar à lombada.",
+          "O motorista mal percebeu o quebra-molas.",
+          "Uma nova lombada deixou a faixa de pedestres da escola mais segura."
+        ]
+      },
+      "part_of_speech": "noun phrase",
+      "meaning": "A raised strip across a road to make vehicles slow down.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈspid ˌbʌmp/",
+      "image": "data/english/images/general/speed-bump.svg"
+    },
+    {
+      "terms": {
+        "English": "wheel",
+        "Portuguese": "roda; volante"
+      },
+      "examples": {
+        "English": [
+          "The front wheel came loose on the bicycle.",
+          "Turn the wheel slowly to the left.",
+          "One wheel was missing from the cart."
+        ],
+        "Portuguese": [
+          "A roda da frente da bicicleta se soltou.",
+          "Gire o volante devagar para a esquerda.",
+          "Faltava uma roda no carrinho."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A round object that turns to move a vehicle; also a steering wheel.",
+      "source": "Preply",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-12-02T11:11:18.618422+00:00",
+      "last_reviewed_at": "2026-12-01T11:11:18.618422+00:00",
+      "pronunciation": "/wil/",
+      "image": "data/english/images/general/wheel.svg"
+    },
+    {
+      "terms": {
+        "English": "windshield",
+        "Portuguese": "para-brisa"
+      },
+      "examples": {
+        "English": [
+          "A small stone cracked the windshield on the highway.",
+          "Please clean the windshield before we leave.",
+          "The frost covered the car's windshield overnight."
+        ],
+        "Portuguese": [
+          "Uma pedrinha trincou o para-brisa na rodovia.",
+          "Por favor, limpe o para-brisa antes de sairmos.",
+          "A geada cobriu o para-brisa do carro durante a noite."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "The front window of a car (American English).",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈwɪndˌʃild/",
+      "image": "data/english/images/general/windshield.svg"
+    },
+    {
+      "terms": {
+        "English": "toll booth",
+        "Portuguese": "praça de pedágio; cabine de pedágio"
+      },
+      "examples": {
+        "English": [
+          "We stopped at the toll booth to pay for the highway.",
+          "The toll booth accepts cards and cash.",
+          "Traffic slowed down near the toll booth."
+        ],
+        "Portuguese": [
+          "Paramos no pedágio para pagar a rodovia.",
+          "A cabine de pedágio aceita cartão e dinheiro.",
+          "O trânsito ficou lento perto da praça de pedágio."
+        ]
+      },
+      "part_of_speech": "noun phrase",
+      "meaning": "A place where drivers pay to use a road.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈtoʊl ˌbuθ/",
+      "image": "data/english/images/general/toll-booth.svg"
+    },
+    {
+      "terms": {
+        "English": "road",
+        "Portuguese": "estrada; rua"
+      },
+      "examples": {
+        "English": [
+          "The road was closed because of construction.",
+          "We took a quiet road through the countryside.",
+          "The road to the village gets narrow near the river."
+        ],
+        "Portuguese": [
+          "A estrada foi fechada por causa de obras.",
+          "Pegamos uma estrada tranquila pelo interior.",
+          "A estrada para o vilarejo fica estreita perto do rio."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A way for vehicles to travel between places.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/roʊd/"
+    },
+    {
+      "terms": {
+        "English": "gravel road",
+        "Portuguese": "estrada de cascalho; estrada de terra"
+      },
+      "examples": {
+        "English": [
+          "Their house is at the end of a gravel road.",
+          "Dust rose behind the car on the gravel road.",
+          "We cycled slowly along the uneven gravel road."
+        ],
+        "Portuguese": [
+          "A casa deles fica no fim de uma estrada de cascalho.",
+          "A poeira subia atrás do carro na estrada de terra.",
+          "Pedalamos devagar pela estrada de cascalho irregular."
+        ]
+      },
+      "part_of_speech": "noun phrase",
+      "meaning": "An unpaved road covered with small stones.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 1,
+      "due_at": "2026-11-03T11:34:47.146999+00:00",
+      "last_reviewed_at": "2026-11-03T11:24:47.146999+00:00",
+      "pronunciation": "/ˈɡrævəl ˌroʊd/",
+      "image": "data/english/images/general/gravel-road.svg"
+    }
+  ]
+}

@@ -225,33 +225,6 @@
     },
     {
       "terms": {
-        "English": "haggle",
-        "Portuguese": "pechinchar; regatear"
-      },
-      "examples": {
-        "English": [
-          "They tried to haggle over the price of the rug.",
-          "I do not usually haggle at the market.",
-          "She haggled with the seller until they agreed."
-        ],
-        "Portuguese": [
-          "Eles tentaram pechinchar o preço do tapete.",
-          "Eu não costumo pechinchar na feira.",
-          "Ela pechinchou com o vendedor até chegarem a um acordo."
-        ]
-      },
-      "part_of_speech": "verb",
-      "meaning": "To argue about the price of something to get a better deal.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈhæɡəl/"
-    },
-    {
-      "terms": {
         "English": "huddling",
         "Portuguese": "amontoando-se; reunindo-se em grupo"
       },
@@ -389,33 +362,6 @@
     },
     {
       "terms": {
-        "English": "sore throat",
-        "Portuguese": "dor de garganta"
-      },
-      "examples": {
-        "English": [
-          "I stayed home because I had a sore throat.",
-          "Warm tea helped soothe my sore throat.",
-          "He woke up with a sore throat and a cough."
-        ],
-        "Portuguese": [
-          "Fiquei em casa porque estava com dor de garganta.",
-          "Um chá quente ajudou a aliviar minha dor de garganta.",
-          "Ele acordou com dor de garganta e tosse."
-        ]
-      },
-      "part_of_speech": "noun phrase",
-      "meaning": "Pain or irritation in the throat.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˌsɔr ˈθroʊt/"
-    },
-    {
-      "terms": {
         "English": "customs",
         "Portuguese": "alfândega; costumes"
       },
@@ -440,60 +386,6 @@
       "due_at": "2026-11-04T23:21:51.319008+00:00",
       "last_reviewed_at": "2026-11-04T23:11:51.319008+00:00",
       "pronunciation": "/ˈkʌstəmz/"
-    },
-    {
-      "terms": {
-        "English": "taxation",
-        "Portuguese": "tributação; impostos"
-      },
-      "examples": {
-        "English": [
-          "The report explains how taxation affects small businesses.",
-          "They discussed taxation during the campaign.",
-          "Changes in taxation can influence investment."
-        ],
-        "Portuguese": [
-          "O relatório explica como a tributação afeta pequenas empresas.",
-          "Eles discutiram tributação durante a campanha.",
-          "Mudanças na tributação podem influenciar os investimentos."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "The system of charging taxes.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/tækˈseɪʃən/"
-    },
-    {
-      "terms": {
-        "English": "functionality",
-        "Portuguese": "funcionalidade"
-      },
-      "examples": {
-        "English": [
-          "The update improves the functionality of the search tool.",
-          "We tested the basic functionality before launch.",
-          "The design balances functionality and appearance."
-        ],
-        "Portuguese": [
-          "A atualização melhora a funcionalidade da ferramenta de busca.",
-          "Testamos a funcionalidade básica antes do lançamento.",
-          "O design equilibra funcionalidade e aparência."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "The range of functions something can perform, or how well it works.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˌfʌŋkʃəˈnæləti/"
     },
     {
       "terms": {
@@ -575,33 +467,6 @@
       "due_at": "2026-10-18T21:43:57.174271+00:00",
       "last_reviewed_at": "",
       "pronunciation": "/ɪnˈtɛɡrəti/"
-    },
-    {
-      "terms": {
-        "English": "automate",
-        "Portuguese": "automatizar"
-      },
-      "examples": {
-        "English": [
-          "We plan to automate the weekly report.",
-          "The new tool can automate several routine tasks.",
-          "They automated the process to reduce errors."
-        ],
-        "Portuguese": [
-          "Planejamos automatizar o relatório semanal.",
-          "A nova ferramenta pode automatizar várias tarefas rotineiras.",
-          "Eles automatizaram o processo para reduzir erros."
-        ]
-      },
-      "part_of_speech": "verb",
-      "meaning": "To make a process work automatically, without manual effort.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈɔtəˌmeɪt/"
     },
     {
       "terms": {
@@ -713,89 +578,6 @@
     },
     {
       "terms": {
-        "English": "gated community",
-        "Portuguese": "condomínio fechado"
-      },
-      "examples": {
-        "English": [
-          "They moved to a gated community near the coast.",
-          "The gated community has a pool and a security office.",
-          "Visitors must check in at the entrance to the gated community."
-        ],
-        "Portuguese": [
-          "Eles se mudaram para um condomínio fechado perto do litoral.",
-          "O condomínio fechado tem piscina e portaria.",
-          "Os visitantes precisam se identificar na entrada do condomínio fechado."
-        ]
-      },
-      "part_of_speech": "noun phrase",
-      "meaning": "A residential area with controlled entrances and security.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˌɡeɪtɪd kəˈmjunəti/",
-      "image": "data/english/images/general/gated-community.svg"
-    },
-    {
-      "terms": {
-        "English": "apartment blocks",
-        "Portuguese": "prédios residenciais; blocos de apartamentos"
-      },
-      "examples": {
-        "English": [
-          "Several apartment blocks are being built downtown.",
-          "The view was filled with tall apartment blocks.",
-          "New apartment blocks changed the shape of the neighborhood."
-        ],
-        "Portuguese": [
-          "Vários prédios residenciais estão sendo construídos no centro.",
-          "A vista era tomada por prédios altos de apartamentos.",
-          "Os novos prédios residenciais mudaram a cara do bairro."
-        ]
-      },
-      "part_of_speech": "noun phrase",
-      "meaning": "Large buildings divided into many apartments.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/əˈpɑrtmənt ˌblɑks/",
-      "image": "data/english/images/general/apartment-blocks.svg"
-    },
-    {
-      "terms": {
-        "English": "physique",
-        "Portuguese": "físico; porte físico"
-      },
-      "examples": {
-        "English": [
-          "Swimming helped him build a stronger physique.",
-          "The coach considered her physique and endurance.",
-          "His tall, lean physique made him easy to spot."
-        ],
-        "Portuguese": [
-          "A natação o ajudou a ganhar um físico mais forte.",
-          "O treinador levou em conta o físico e a resistência dela.",
-          "O porte alto e magro dele o tornava fácil de encontrar."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "The form, size, and shape of a person's body.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/fɪˈzik/"
-    },
-    {
-      "terms": {
         "English": "intensity",
         "Portuguese": "intensidade"
       },
@@ -820,33 +602,6 @@
       "due_at": "2026-10-18T21:43:57.174271+00:00",
       "last_reviewed_at": "",
       "pronunciation": "/ɪnˈtɛnsəti/"
-    },
-    {
-      "terms": {
-        "English": "housing market",
-        "Portuguese": "mercado imobiliário"
-      },
-      "examples": {
-        "English": [
-          "The housing market has become more competitive.",
-          "They waited for the housing market to cool down.",
-          "High interest rates affected the local housing market."
-        ],
-        "Portuguese": [
-          "O mercado imobiliário ficou mais competitivo.",
-          "Eles esperaram o mercado imobiliário esfriar.",
-          "Os juros altos afetaram o mercado imobiliário local."
-        ]
-      },
-      "part_of_speech": "noun phrase",
-      "meaning": "The buying and selling of homes and property.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-12-01T10:10:41.393377+00:00",
-      "last_reviewed_at": "2026-12-01T10:00:41.393377+00:00",
-      "pronunciation": "/ˈhaʊzɪŋ ˌmɑrkɪt/"
     },
     {
       "terms": {
@@ -928,33 +683,6 @@
       "due_at": "2026-10-18T21:43:57.174271+00:00",
       "last_reviewed_at": "",
       "pronunciation": "/ˈbæləns/"
-    },
-    {
-      "terms": {
-        "English": "promoted",
-        "Portuguese": "promovido; promoveu; divulgou"
-      },
-      "examples": {
-        "English": [
-          "The company promoted her after a successful year.",
-          "The event was promoted on local radio.",
-          "He promoted the benefits of cycling to work."
-        ],
-        "Portuguese": [
-          "A empresa a promoveu depois de um ano de sucesso.",
-          "O evento foi divulgado na rádio local.",
-          "Ele promoveu os benefícios de ir de bicicleta para o trabalho."
-        ]
-      },
-      "part_of_speech": "verb (past)",
-      "meaning": "Given a higher position at work; also advertised or encouraged.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/prəˈmoʊtɪd/"
     },
     {
       "terms": {
@@ -1040,90 +768,6 @@
     },
     {
       "terms": {
-        "English": "street",
-        "Portuguese": "rua"
-      },
-      "examples": {
-        "English": [
-          "Their hotel is on a quiet street.",
-          "We crossed the street at the traffic lights.",
-          "A street musician played near the station."
-        ],
-        "Portuguese": [
-          "O hotel deles fica numa rua tranquila.",
-          "Atravessamos a rua no semáforo.",
-          "Um músico de rua tocava perto da estação."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A public road in a town or city.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/strit/",
-      "image": "data/english/images/general/street.svg"
-    },
-    {
-      "terms": {
-        "English": "sidewalk",
-        "Portuguese": "calçada"
-      },
-      "examples": {
-        "English": [
-          "The sidewalk was crowded after the concert.",
-          "Please keep your bike off the sidewalk.",
-          "They walked along the sidewalk to the station."
-        ],
-        "Portuguese": [
-          "A calçada estava lotada depois do show.",
-          "Por favor, não ande de bicicleta na calçada.",
-          "Eles caminharam pela calçada até a estação."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A paved path for pedestrians beside a street.",
-      "source": "Preply",
-      "review_streak": 3,
-      "review_correct": 1,
-      "review_total": 1,
-      "due_at": "2026-12-08T11:12:12.501596+00:00",
-      "last_reviewed_at": "2026-11-26T10:19:16.154820+00:00",
-      "pronunciation": "/ˈsaɪdˌwɔk/",
-      "image": "data/english/images/general/sidewalk.svg"
-    },
-    {
-      "terms": {
-        "English": "motorway",
-        "Portuguese": "rodovia; autoestrada"
-      },
-      "examples": {
-        "English": [
-          "We joined the motorway just outside the city.",
-          "Traffic on the motorway slowed near the bridge.",
-          "The motorway connects the airport with downtown."
-        ],
-        "Portuguese": [
-          "Entramos na rodovia logo na saída da cidade.",
-          "O trânsito na rodovia ficou lento perto da ponte.",
-          "A autoestrada liga o aeroporto ao centro."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A wide road for fast traffic between cities (British English).",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈmoʊtərˌweɪ/",
-      "image": "data/english/images/general/motorway.svg"
-    },
-    {
-      "terms": {
         "English": "expertise",
         "Portuguese": "especialização; conhecimento técnico"
       },
@@ -1175,33 +819,6 @@
       "due_at": "2026-10-18T21:43:57.174271+00:00",
       "last_reviewed_at": "",
       "pronunciation": "/ˈdɪfɪˌkʌlti/"
-    },
-    {
-      "terms": {
-        "English": "hire",
-        "Portuguese": "contratar; alugar"
-      },
-      "examples": {
-        "English": [
-          "They plan to hire two new engineers.",
-          "The hotel hired a local guide for the tour.",
-          "We need to hire a car for the weekend."
-        ],
-        "Portuguese": [
-          "Eles planejam contratar dois novos engenheiros.",
-          "O hotel contratou um guia local para o passeio.",
-          "Precisamos alugar um carro para o fim de semana."
-        ]
-      },
-      "part_of_speech": "verb",
-      "meaning": "To employ someone; also to rent something for a short time.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈhaɪər/"
     },
     {
       "terms": {
@@ -1529,34 +1146,6 @@
     },
     {
       "terms": {
-        "English": "sweat",
-        "Portuguese": "suar; suor"
-      },
-      "examples": {
-        "English": [
-          "I started to sweat in the crowded room.",
-          "He wiped the sweat from his forehead.",
-          "The workout made her sweat more than usual."
-        ],
-        "Portuguese": [
-          "Comecei a suar na sala lotada.",
-          "Ele enxugou o suor da testa.",
-          "O treino a fez suar mais do que o normal."
-        ]
-      },
-      "part_of_speech": "verb / noun",
-      "meaning": "To release liquid through the skin; the liquid itself.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/swɛt/",
-      "image": "data/english/images/general/sweat.svg"
-    },
-    {
-      "terms": {
         "English": "entrance",
         "Portuguese": "entrada"
       },
@@ -1609,61 +1198,6 @@
       "last_reviewed_at": "2026-11-26T23:52:56.850911+00:00",
       "pronunciation": "/kjuz/",
       "image": "data/english/images/general/queues.svg"
-    },
-    {
-      "terms": {
-        "English": "jams",
-        "Portuguese": "engarrafamentos; congestionamentos"
-      },
-      "examples": {
-        "English": [
-          "We got stuck in traffic jams on the way home.",
-          "The city is known for its morning traffic jams.",
-          "Roadwork caused jams near the airport."
-        ],
-        "Portuguese": [
-          "Ficamos presos em engarrafamentos no caminho para casa.",
-          "A cidade é conhecida pelos congestionamentos da manhã.",
-          "As obras causaram engarrafamentos perto do aeroporto."
-        ]
-      },
-      "part_of_speech": "noun (plural)",
-      "meaning": "Long lines of vehicles that cannot move or move slowly.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-10-20T23:28:38.287602+00:00",
-      "last_reviewed_at": "2026-10-20T23:18:38.287602+00:00",
-      "pronunciation": "/dʒæmz/",
-      "image": "data/english/images/general/jams.svg"
-    },
-    {
-      "terms": {
-        "English": "chore",
-        "Portuguese": "tarefa doméstica; obrigação"
-      },
-      "examples": {
-        "English": [
-          "Washing dishes is my least favorite chore.",
-          "The children shared the chore of feeding the dog.",
-          "She finished every chore before relaxing."
-        ],
-        "Portuguese": [
-          "Lavar louça é a tarefa doméstica de que menos gosto.",
-          "As crianças dividiam a tarefa de alimentar o cachorro.",
-          "Ela terminou todas as tarefas antes de relaxar."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A routine task, especially a boring household one.",
-      "source": "Preply",
-      "review_streak": 1,
-      "review_correct": 1,
-      "review_total": 1,
-      "due_at": "2026-11-27T23:57:34.008205+00:00",
-      "last_reviewed_at": "2026-11-26T23:57:34.008205+00:00",
-      "pronunciation": "/tʃɔr/"
     },
     {
       "terms": {
@@ -1746,34 +1280,6 @@
       "due_at": "2026-10-18T21:43:57.174271+00:00",
       "last_reviewed_at": "",
       "pronunciation": "/ˈrʌfli/"
-    },
-    {
-      "terms": {
-        "English": "aisle seat",
-        "Portuguese": "assento do corredor"
-      },
-      "examples": {
-        "English": [
-          "I prefer an aisle seat so I can stretch my legs.",
-          "He booked an aisle seat for the long flight.",
-          "Could I switch to an aisle seat, please?"
-        ],
-        "Portuguese": [
-          "Prefiro assento no corredor para poder esticar as pernas.",
-          "Ele reservou um assento no corredor para o voo longo.",
-          "Posso trocar para um assento no corredor, por favor?"
-        ]
-      },
-      "part_of_speech": "noun phrase",
-      "meaning": "A seat next to the aisle on a plane, train, or bus.",
-      "source": "Preply",
-      "review_streak": 1,
-      "review_correct": 1,
-      "review_total": 1,
-      "due_at": "2026-12-02T09:58:05.423126+00:00",
-      "last_reviewed_at": "2026-12-01T09:58:05.423126+00:00",
-      "pronunciation": "/ˈaɪl ˌsit/",
-      "image": "data/english/images/general/aisle-seat.svg"
     },
     {
       "terms": {
@@ -1991,62 +1497,6 @@
       "due_at": "2026-10-18T21:43:57.174271+00:00",
       "last_reviewed_at": "",
       "pronunciation": "/ˈtæpɪŋ/"
-    },
-    {
-      "terms": {
-        "English": "scooter",
-        "Portuguese": "patinete; scooter; lambreta"
-      },
-      "examples": {
-        "English": [
-          "He rides a scooter to work every morning.",
-          "We rented a scooter to explore the island.",
-          "Please park your scooter beside the entrance."
-        ],
-        "Portuguese": [
-          "Ele vai de scooter para o trabalho toda manhã.",
-          "Alugamos uma scooter para explorar a ilha.",
-          "Por favor, estacione seu patinete ao lado da entrada."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A small two-wheeled vehicle, motorized or pushed with the foot.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈskutər/",
-      "image": "data/english/images/general/scooter.svg"
-    },
-    {
-      "terms": {
-        "English": "helicopter",
-        "Portuguese": "helicóptero"
-      },
-      "examples": {
-        "English": [
-          "A helicopter landed near the hospital.",
-          "They took a helicopter tour over the coast.",
-          "The rescue team arrived by helicopter."
-        ],
-        "Portuguese": [
-          "Um helicóptero pousou perto do hospital.",
-          "Eles fizeram um passeio de helicóptero pelo litoral.",
-          "A equipe de resgate chegou de helicóptero."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "An aircraft with rotating blades on top.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈhɛlɪˌkɑptər/",
-      "image": "data/english/images/general/helicopter.svg"
     },
     {
       "terms": {
@@ -2293,34 +1743,6 @@
     },
     {
       "terms": {
-        "English": "pavement",
-        "Portuguese": "calçada; pavimento"
-      },
-      "examples": {
-        "English": [
-          "The pavement was slippery after the rain.",
-          "A cyclist rode along the pavement.",
-          "Workers repaired the pavement outside the school."
-        ],
-        "Portuguese": [
-          "A calçada estava escorregadia depois da chuva.",
-          "Um ciclista andava pela calçada.",
-          "Operários consertaram o pavimento em frente à escola."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A path for pedestrians (British English); also a paved road surface.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-27T00:04:42.293970+00:00",
-      "last_reviewed_at": "2026-11-26T23:54:42.293970+00:00",
-      "pronunciation": "/ˈpeɪvmənt/",
-      "image": "data/english/images/general/pavement.svg"
-    },
-    {
-      "terms": {
         "English": "crossroad",
         "Portuguese": "cruzamento; encruzilhada"
       },
@@ -2346,117 +1768,6 @@
       "last_reviewed_at": "",
       "pronunciation": "/ˈkrɔsˌroʊd/",
       "image": "data/english/images/general/crossroad.svg"
-    },
-    {
-      "terms": {
-        "English": "roundabout",
-        "Portuguese": "rotatória"
-      },
-      "examples": {
-        "English": [
-          "Take the second exit at the roundabout.",
-          "Traffic moved slowly around the roundabout.",
-          "The new roundabout made the intersection safer."
-        ],
-        "Portuguese": [
-          "Pegue a segunda saída na rotatória.",
-          "O trânsito andava devagar em volta da rotatória.",
-          "A nova rotatória deixou o cruzamento mais seguro."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A circular junction where traffic moves around a central island.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-10-22T11:40:42.680410+00:00",
-      "last_reviewed_at": "2026-10-22T11:30:42.680410+00:00",
-      "pronunciation": "/ˈraʊndəˌbaʊt/",
-      "image": "data/english/images/general/roundabout.svg"
-    },
-    {
-      "terms": {
-        "English": "vehicle",
-        "Portuguese": "veículo"
-      },
-      "examples": {
-        "English": [
-          "A delivery vehicle blocked the narrow street.",
-          "The vehicle needs new tires before winter.",
-          "Each vehicle must stop at the checkpoint."
-        ],
-        "Portuguese": [
-          "Um veículo de entregas bloqueou a rua estreita.",
-          "O veículo precisa de pneus novos antes do inverno.",
-          "Todo veículo deve parar no posto de controle."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A machine used to transport people or goods, such as a car or truck.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈviəkəl/"
-    },
-    {
-      "terms": {
-        "English": "traffic lane",
-        "Portuguese": "faixa (de trânsito)"
-      },
-      "examples": {
-        "English": [
-          "The truck moved into the right traffic lane.",
-          "Never stop in a traffic lane unless it is an emergency.",
-          "A broken-down car blocked one traffic lane."
-        ],
-        "Portuguese": [
-          "O caminhão passou para a faixa da direita.",
-          "Nunca pare em uma faixa de trânsito, a não ser em emergências.",
-          "Um carro quebrado bloqueou uma das faixas."
-        ]
-      },
-      "part_of_speech": "noun phrase",
-      "meaning": "One of the marked divisions of a road for a line of vehicles.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈtræfɪk ˌleɪn/",
-      "image": "data/english/images/general/traffic-lane.svg"
-    },
-    {
-      "terms": {
-        "English": "highway",
-        "Portuguese": "rodovia; estrada"
-      },
-      "examples": {
-        "English": [
-          "We took the highway to avoid downtown traffic.",
-          "The highway was closed because of an accident.",
-          "They built a rest area beside the highway."
-        ],
-        "Portuguese": [
-          "Pegamos a rodovia para evitar o trânsito do centro.",
-          "A rodovia foi fechada por causa de um acidente.",
-          "Construíram uma área de descanso ao lado da rodovia."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A main road connecting cities.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-10-19T00:36:04.691698+00:00",
-      "last_reviewed_at": "2026-10-19T00:26:04.691698+00:00",
-      "pronunciation": "/ˈhaɪˌweɪ/",
-      "image": "data/english/images/general/highway.svg"
     },
     {
       "terms": {
@@ -2865,33 +2176,6 @@
     },
     {
       "terms": {
-        "English": "hormones",
-        "Portuguese": "hormônios"
-      },
-      "examples": {
-        "English": [
-          "Hormones can affect sleep and energy levels.",
-          "The doctor explained how hormones change during adolescence.",
-          "Stress hormones rose during the difficult week."
-        ],
-        "Portuguese": [
-          "Os hormônios podem afetar o sono e os níveis de energia.",
-          "O médico explicou como os hormônios mudam na adolescência.",
-          "Os hormônios do estresse aumentaram durante a semana difícil."
-        ]
-      },
-      "part_of_speech": "noun (plural)",
-      "meaning": "Chemical substances in the body that control processes such as growth and mood.",
-      "source": "Preply",
-      "review_streak": 1,
-      "review_correct": 1,
-      "review_total": 2,
-      "due_at": "2026-10-29T12:21:52.796180+00:00",
-      "last_reviewed_at": "2026-10-28T12:21:52.796180+00:00",
-      "pronunciation": "/ˈhɔrˌmoʊnz/"
-    },
-    {
-      "terms": {
         "English": "foul",
         "Portuguese": "falta; fétido; nojento"
       },
@@ -2971,33 +2255,6 @@
       "last_reviewed_at": "",
       "pronunciation": "/ˈstraɪkər/",
       "image": "data/english/images/general/striker.svg"
-    },
-    {
-      "terms": {
-        "English": "renovating",
-        "Portuguese": "reformando"
-      },
-      "examples": {
-        "English": [
-          "They are renovating the kitchen this month.",
-          "We stayed with friends while renovating our apartment.",
-          "The city is renovating the old library."
-        ],
-        "Portuguese": [
-          "Eles estão reformando a cozinha este mês.",
-          "Ficamos na casa de amigos enquanto reformávamos o apartamento.",
-          "A prefeitura está reformando a antiga biblioteca."
-        ]
-      },
-      "part_of_speech": "verb (present participle)",
-      "meaning": "Repairing and improving a building or room.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-12-01T10:08:34.110057+00:00",
-      "last_reviewed_at": "2026-12-01T09:58:34.110057+00:00",
-      "pronunciation": "/ˈrɛnəˌveɪtɪŋ/"
     },
     {
       "terms": {
@@ -3082,34 +2339,6 @@
     },
     {
       "terms": {
-        "English": "elbow",
-        "Portuguese": "cotovelo"
-      },
-      "examples": {
-        "English": [
-          "She bumped her elbow against the door.",
-          "He rested his elbow on the table.",
-          "The player injured his elbow during practice."
-        ],
-        "Portuguese": [
-          "Ela bateu o cotovelo na porta.",
-          "Ele apoiou o cotovelo na mesa.",
-          "O jogador machucou o cotovelo durante o treino."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "The joint in the middle of the arm.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈɛlboʊ/",
-      "image": "data/english/images/general/elbow.svg"
-    },
-    {
-      "terms": {
         "English": "mitigates",
         "Portuguese": "atenua; reduz; mitiga"
       },
@@ -3191,60 +2420,6 @@
     },
     {
       "terms": {
-        "English": "nutrients",
-        "Portuguese": "nutrientes"
-      },
-      "examples": {
-        "English": [
-          "Leafy vegetables contain important nutrients.",
-          "The soil lacks nutrients for healthy growth.",
-          "A balanced meal provides the nutrients your body needs."
-        ],
-        "Portuguese": [
-          "Verduras de folha contêm nutrientes importantes.",
-          "O solo não tem nutrientes suficientes para um crescimento saudável.",
-          "Uma refeição equilibrada fornece os nutrientes de que o corpo precisa."
-        ]
-      },
-      "part_of_speech": "noun (plural)",
-      "meaning": "Substances in food that living things need to grow and stay healthy.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈnutriənts/"
-    },
-    {
-      "terms": {
-        "English": "protein",
-        "Portuguese": "proteína"
-      },
-      "examples": {
-        "English": [
-          "Eggs are a good source of protein.",
-          "He added protein powder to his smoothie.",
-          "The meal contains enough protein for recovery."
-        ],
-        "Portuguese": [
-          "Ovos são uma boa fonte de proteína.",
-          "Ele colocou proteína em pó na vitamina.",
-          "A refeição tem proteína suficiente para a recuperação."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A nutrient found in foods like meat, eggs, and beans that helps build the body.",
-      "source": "Preply",
-      "review_streak": 1,
-      "review_correct": 1,
-      "review_total": 2,
-      "due_at": "2026-11-05T22:50:35.246507+00:00",
-      "last_reviewed_at": "2026-11-04T22:50:35.246507+00:00",
-      "pronunciation": "/ˈproʊˌtin/"
-    },
-    {
-      "terms": {
         "English": "chemistry",
         "Portuguese": "química; sintonia"
       },
@@ -3269,33 +2444,6 @@
       "due_at": "2026-11-05T23:02:58.176628+00:00",
       "last_reviewed_at": "2026-11-04T23:02:58.176628+00:00",
       "pronunciation": "/ˈkɛmɪstri/"
-    },
-    {
-      "terms": {
-        "English": "hallucinating",
-        "Portuguese": "alucinando; tendo alucinações"
-      },
-      "examples": {
-        "English": [
-          "After staying awake all night, he thought he was hallucinating.",
-          "The patient was hallucinating because of the fever.",
-          "She asked whether the strange shapes meant she was hallucinating."
-        ],
-        "Portuguese": [
-          "Depois de passar a noite acordado, ele achou que estava alucinando.",
-          "O paciente estava tendo alucinações por causa da febre.",
-          "Ela perguntou se aquelas formas estranhas significavam que estava alucinando."
-        ]
-      },
-      "part_of_speech": "verb (present participle)",
-      "meaning": "Seeing or hearing things that are not really there.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/həˈlusəˌneɪtɪŋ/"
     },
     {
       "terms": {
@@ -3354,33 +2502,6 @@
     },
     {
       "terms": {
-        "English": "melatonin",
-        "Portuguese": "melatonina"
-      },
-      "examples": {
-        "English": [
-          "Melatonin can help regulate the sleep-wake cycle.",
-          "He asked his doctor whether melatonin was suitable for him.",
-          "The body produces melatonin in response to darkness."
-        ],
-        "Portuguese": [
-          "A melatonina pode ajudar a regular o ciclo de sono e vigília.",
-          "Ele perguntou ao médico se a melatonina era indicada para ele.",
-          "O corpo produz melatonina em resposta ao escuro."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A hormone that helps control sleep.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˌmɛləˈtoʊnɪn/"
-    },
-    {
-      "terms": {
         "English": "digest",
         "Portuguese": "digerir; assimilar"
       },
@@ -3405,88 +2526,6 @@
       "due_at": "2026-10-18T21:43:57.174271+00:00",
       "last_reviewed_at": "",
       "pronunciation": "/daɪˈdʒɛst/"
-    },
-    {
-      "terms": {
-        "English": "carbohydrate",
-        "Portuguese": "carboidrato"
-      },
-      "examples": {
-        "English": [
-          "Rice is a carbohydrate commonly eaten around the world.",
-          "The nutrition label lists the amount of carbohydrate per serving.",
-          "She chose a meal with a healthy carbohydrate source."
-        ],
-        "Portuguese": [
-          "O arroz é um carboidrato consumido no mundo todo.",
-          "O rótulo nutricional mostra a quantidade de carboidrato por porção.",
-          "Ela escolheu uma refeição com uma fonte saudável de carboidrato."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A nutrient found in foods like bread, rice, and pasta that gives energy.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˌkɑrboʊˈhaɪdreɪt/"
-    },
-    {
-      "terms": {
-        "English": "surgery",
-        "Portuguese": "cirurgia"
-      },
-      "examples": {
-        "English": [
-          "He had surgery on his knee last month.",
-          "The surgery lasted three hours.",
-          "She is recovering at home after surgery."
-        ],
-        "Portuguese": [
-          "Ele fez uma cirurgia no joelho mês passado.",
-          "A cirurgia durou três horas.",
-          "Ela está se recuperando em casa depois da cirurgia."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "Medical treatment in which a doctor cuts into the body.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈsɝdʒəri/",
-      "image": "data/english/images/general/surgery.svg"
-    },
-    {
-      "terms": {
-        "English": "delegating",
-        "Portuguese": "delegando; delegar"
-      },
-      "examples": {
-        "English": [
-          "Delegating routine tasks gave her more time to plan.",
-          "He is delegating work fairly across the team.",
-          "Delegating responsibility can help employees grow."
-        ],
-        "Portuguese": [
-          "Delegar tarefas rotineiras deu a ela mais tempo para planejar.",
-          "Ele está distribuindo o trabalho de forma justa entre a equipe.",
-          "Delegar responsabilidades pode ajudar os funcionários a crescer."
-        ]
-      },
-      "part_of_speech": "verb (present participle)",
-      "meaning": "Giving tasks or responsibility to other people.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈdɛləˌɡeɪtɪŋ/"
     },
     {
       "terms": {
@@ -3734,33 +2773,6 @@
     },
     {
       "terms": {
-        "English": "hangover",
-        "Portuguese": "ressaca"
-      },
-      "examples": {
-        "English": [
-          "He had a headache from a hangover the next morning.",
-          "She drank water and rested to ease her hangover.",
-          "The party was fun, but the hangover was not."
-        ],
-        "Portuguese": [
-          "Ele estava com dor de cabeça por causa da ressaca na manhã seguinte.",
-          "Ela bebeu água e descansou para aliviar a ressaca.",
-          "A festa foi divertida, mas a ressaca não."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "Feeling ill after drinking too much alcohol.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-12-01T10:09:16.537609+00:00",
-      "last_reviewed_at": "2026-12-01T09:59:16.537609+00:00",
-      "pronunciation": "/ˈhæŋˌoʊvər/"
-    },
-    {
-      "terms": {
         "English": "reflection",
         "Portuguese": "reflexo; reflexão"
       },
@@ -3898,89 +2910,6 @@
     },
     {
       "terms": {
-        "English": "screws",
-        "Portuguese": "parafusos"
-      },
-      "examples": {
-        "English": [
-          "The carpenter tightened the screws on the chair.",
-          "We need four screws to attach the shelf.",
-          "Loose screws caused the handle to wobble."
-        ],
-        "Portuguese": [
-          "O marceneiro apertou os parafusos da cadeira.",
-          "Precisamos de quatro parafusos para fixar a prateleira.",
-          "Parafusos soltos fizeram a maçaneta balançar."
-        ]
-      },
-      "part_of_speech": "noun (plural)",
-      "meaning": "Small metal pieces with a spiral thread, used to fix things together.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-26T23:49:40.627067+00:00",
-      "last_reviewed_at": "2026-11-26T23:39:40.627067+00:00",
-      "pronunciation": "/skruz/",
-      "image": "data/english/images/general/screws.svg"
-    },
-    {
-      "terms": {
-        "English": "London division",
-        "Portuguese": "divisão de Londres; unidade de Londres"
-      },
-      "examples": {
-        "English": [
-          "She works in the London division of the company.",
-          "The London division will announce its results tomorrow.",
-          "He transferred from the London division to the Paris office."
-        ],
-        "Portuguese": [
-          "Ela trabalha na divisão de Londres da empresa.",
-          "A unidade de Londres vai divulgar os resultados amanhã.",
-          "Ele foi transferido da divisão de Londres para o escritório de Paris."
-        ]
-      },
-      "part_of_speech": "noun phrase",
-      "meaning": "The part of an organization based in London.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈlʌndən dɪˈvɪʒən/"
-    },
-    {
-      "terms": {
-        "English": "speed bump",
-        "Portuguese": "lombada; quebra-molas"
-      },
-      "examples": {
-        "English": [
-          "Slow down when you reach the speed bump.",
-          "The driver barely noticed the speed bump.",
-          "A new speed bump made the school crossing safer."
-        ],
-        "Portuguese": [
-          "Diminua a velocidade quando chegar à lombada.",
-          "O motorista mal percebeu o quebra-molas.",
-          "Uma nova lombada deixou a faixa de pedestres da escola mais segura."
-        ]
-      },
-      "part_of_speech": "noun phrase",
-      "meaning": "A raised strip across a road to make vehicles slow down.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈspid ˌbʌmp/",
-      "image": "data/english/images/general/speed-bump.svg"
-    },
-    {
-      "terms": {
         "English": "Corpus Christi",
         "Portuguese": "Corpus Christi"
       },
@@ -4089,34 +3018,6 @@
     },
     {
       "terms": {
-        "English": "wheel",
-        "Portuguese": "roda; volante"
-      },
-      "examples": {
-        "English": [
-          "The front wheel came loose on the bicycle.",
-          "Turn the wheel slowly to the left.",
-          "One wheel was missing from the cart."
-        ],
-        "Portuguese": [
-          "A roda da frente da bicicleta se soltou.",
-          "Gire o volante devagar para a esquerda.",
-          "Faltava uma roda no carrinho."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A round object that turns to move a vehicle; also a steering wheel.",
-      "source": "Preply",
-      "review_streak": 1,
-      "review_correct": 1,
-      "review_total": 1,
-      "due_at": "2026-12-02T11:11:18.618422+00:00",
-      "last_reviewed_at": "2026-12-01T11:11:18.618422+00:00",
-      "pronunciation": "/wil/",
-      "image": "data/english/images/general/wheel.svg"
-    },
-    {
-      "terms": {
         "English": "limitation",
         "Portuguese": "limitação"
       },
@@ -4168,34 +3069,6 @@
       "due_at": "2026-10-18T21:43:57.174271+00:00",
       "last_reviewed_at": "",
       "pronunciation": "/ˈhæmpər/"
-    },
-    {
-      "terms": {
-        "English": "chest of drawers",
-        "Portuguese": "cômoda"
-      },
-      "examples": {
-        "English": [
-          "She put her sweaters in the chest of drawers.",
-          "The chest of drawers stood beside the bedroom window.",
-          "We bought a small chest of drawers for the guest room."
-        ],
-        "Portuguese": [
-          "Ela guardou os suéteres na cômoda.",
-          "A cômoda ficava ao lado da janela do quarto.",
-          "Compramos uma cômoda pequena para o quarto de hóspedes."
-        ]
-      },
-      "part_of_speech": "noun phrase",
-      "meaning": "A piece of furniture with drawers for storing clothes.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˌtʃɛst əv ˈdrɔrz/",
-      "image": "data/english/images/general/chest-of-drawers.svg"
     },
     {
       "terms": {
@@ -4723,34 +3596,6 @@
     },
     {
       "terms": {
-        "English": "furniture",
-        "Portuguese": "móveis; mobília"
-      },
-      "examples": {
-        "English": [
-          "They bought new furniture for the living room.",
-          "This furniture is made from recycled wood.",
-          "We moved the furniture to make more space."
-        ],
-        "Portuguese": [
-          "Eles compraram móveis novos para a sala.",
-          "Estes móveis são feitos de madeira reciclada.",
-          "Mudamos os móveis de lugar para ganhar espaço."
-        ]
-      },
-      "part_of_speech": "noun (uncountable)",
-      "meaning": "Things such as chairs, tables, and beds used in a room.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈfɝnɪtʃər/",
-      "image": "data/english/images/general/furniture.svg"
-    },
-    {
-      "terms": {
         "English": "wishes",
         "Portuguese": "votos; desejos; deseja"
       },
@@ -4803,34 +3648,6 @@
       "last_reviewed_at": "",
       "pronunciation": "/soʊp/",
       "image": "data/english/images/general/soap.svg"
-    },
-    {
-      "terms": {
-        "English": "injection",
-        "Portuguese": "injeção"
-      },
-      "examples": {
-        "English": [
-          "The doctor gave him an injection in his arm.",
-          "This injection should help reduce the pain.",
-          "She felt nervous before the injection."
-        ],
-        "Portuguese": [
-          "O médico deu uma injeção no braço dele.",
-          "Esta injeção deve ajudar a diminuir a dor.",
-          "Ela ficou nervosa antes da injeção."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "Putting medicine into the body with a needle.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ɪnˈdʒɛkʃən/",
-      "image": "data/english/images/general/injection.svg"
     },
     {
       "terms": {
@@ -4889,34 +3706,6 @@
     },
     {
       "terms": {
-        "English": "syringe",
-        "Portuguese": "seringa"
-      },
-      "examples": {
-        "English": [
-          "The nurse filled the syringe with medicine.",
-          "Use a clean syringe for the injection.",
-          "The doctor disposed of the syringe safely."
-        ],
-        "Portuguese": [
-          "A enfermeira encheu a seringa com o remédio.",
-          "Use uma seringa limpa para a injeção.",
-          "O médico descartou a seringa com segurança."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A tube with a needle used to inject liquid or take blood.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/səˈrɪndʒ/",
-      "image": "data/english/images/general/syringe.svg"
-    },
-    {
-      "terms": {
         "English": "campaign",
         "Portuguese": "campanha"
       },
@@ -4968,33 +3757,6 @@
       "due_at": "2026-12-01T11:19:33.201019+00:00",
       "last_reviewed_at": "2026-12-01T11:09:33.201019+00:00",
       "pronunciation": "/bɪl/"
-    },
-    {
-      "terms": {
-        "English": "wishful thinking",
-        "Portuguese": "ilusão; pensamento positivo demais"
-      },
-      "examples": {
-        "English": [
-          "Believing the problem will disappear is wishful thinking.",
-          "Without more evidence, that prediction is wishful thinking.",
-          "It was wishful thinking to expect the rain to stop immediately."
-        ],
-        "Portuguese": [
-          "Achar que o problema vai sumir sozinho é ilusão.",
-          "Sem mais provas, essa previsão é só torcida.",
-          "Era ilusão esperar que a chuva parasse na hora."
-        ]
-      },
-      "part_of_speech": "noun phrase",
-      "meaning": "Believing something will happen because you want it to, not because it is likely.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˌwɪʃfəl ˈθɪŋkɪŋ/"
     },
     {
       "terms": {
@@ -5162,62 +3924,6 @@
     },
     {
       "terms": {
-        "English": "windshield",
-        "Portuguese": "para-brisa"
-      },
-      "examples": {
-        "English": [
-          "A small stone cracked the windshield on the highway.",
-          "Please clean the windshield before we leave.",
-          "The frost covered the car's windshield overnight."
-        ],
-        "Portuguese": [
-          "Uma pedrinha trincou o para-brisa na rodovia.",
-          "Por favor, limpe o para-brisa antes de sairmos.",
-          "A geada cobriu o para-brisa do carro durante a noite."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "The front window of a car (American English).",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈwɪndˌʃild/",
-      "image": "data/english/images/general/windshield.svg"
-    },
-    {
-      "terms": {
-        "English": "drawers",
-        "Portuguese": "gavetas"
-      },
-      "examples": {
-        "English": [
-          "I keep my socks in the top drawer.",
-          "The desk has three drawers for documents.",
-          "She opened the kitchen drawers to find a spoon."
-        ],
-        "Portuguese": [
-          "Guardo minhas meias na gaveta de cima.",
-          "A escrivaninha tem três gavetas para documentos.",
-          "Ela abriu as gavetas da cozinha para achar uma colher."
-        ]
-      },
-      "part_of_speech": "noun (plural)",
-      "meaning": "Boxes that slide in and out of furniture, used for storage.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-12-01T10:13:07.204995+00:00",
-      "last_reviewed_at": "2026-12-01T10:03:07.204995+00:00",
-      "pronunciation": "/drɔrz/",
-      "image": "data/english/images/general/drawers.svg"
-    },
-    {
-      "terms": {
         "English": "sleeve",
         "Portuguese": "manga (de roupa)"
       },
@@ -5297,34 +4003,6 @@
       "due_at": "2026-11-27T00:02:37.165317+00:00",
       "last_reviewed_at": "2026-11-26T23:52:37.165317+00:00",
       "pronunciation": "/bʌmpt/"
-    },
-    {
-      "terms": {
-        "English": "toll booth",
-        "Portuguese": "praça de pedágio; cabine de pedágio"
-      },
-      "examples": {
-        "English": [
-          "We stopped at the toll booth to pay for the highway.",
-          "The toll booth accepts cards and cash.",
-          "Traffic slowed down near the toll booth."
-        ],
-        "Portuguese": [
-          "Paramos no pedágio para pagar a rodovia.",
-          "A cabine de pedágio aceita cartão e dinheiro.",
-          "O trânsito ficou lento perto da praça de pedágio."
-        ]
-      },
-      "part_of_speech": "noun phrase",
-      "meaning": "A place where drivers pay to use a road.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈtoʊl ˌbuθ/",
-      "image": "data/english/images/general/toll-booth.svg"
     },
     {
       "terms": {
@@ -5571,60 +4249,6 @@
     },
     {
       "terms": {
-        "English": "serotonin",
-        "Portuguese": "serotonina"
-      },
-      "examples": {
-        "English": [
-          "Serotonin helps regulate mood and sleep.",
-          "The doctor explained how serotonin affects the brain.",
-          "Researchers are studying serotonin and its role in wellbeing."
-        ],
-        "Portuguese": [
-          "A serotonina ajuda a regular o humor e o sono.",
-          "O médico explicou como a serotonina afeta o cérebro.",
-          "Pesquisadores estudam a serotonina e o papel dela no bem-estar."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A chemical in the brain that helps control mood and sleep.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˌsɛrəˈtoʊnɪn/"
-    },
-    {
-      "terms": {
-        "English": "stock exchange",
-        "Portuguese": "bolsa de valores"
-      },
-      "examples": {
-        "English": [
-          "The company listed its shares on the stock exchange.",
-          "The stock exchange was closed for the holiday.",
-          "Investors watched the stock exchange closely."
-        ],
-        "Portuguese": [
-          "A empresa abriu capital na bolsa de valores.",
-          "A bolsa de valores estava fechada por causa do feriado.",
-          "Os investidores acompanharam a bolsa de valores de perto."
-        ]
-      },
-      "part_of_speech": "noun phrase",
-      "meaning": "A market where shares in companies are bought and sold.",
-      "source": "Preply",
-      "review_streak": 1,
-      "review_correct": 1,
-      "review_total": 1,
-      "due_at": "2026-11-27T23:52:26.358287+00:00",
-      "last_reviewed_at": "2026-11-26T23:52:26.358287+00:00",
-      "pronunciation": "/ˈstɑk ɪksˌtʃeɪndʒ/"
-    },
-    {
-      "terms": {
         "English": "assure",
         "Portuguese": "garantir; assegurar"
       },
@@ -5812,33 +4436,6 @@
       "due_at": "2026-10-18T21:43:57.174271+00:00",
       "last_reviewed_at": "",
       "pronunciation": "/ˈkɑmpləmənt/"
-    },
-    {
-      "terms": {
-        "English": "collateral",
-        "Portuguese": "garantia (de empréstimo); colateral"
-      },
-      "examples": {
-        "English": [
-          "The bank asked for collateral before approving the loan.",
-          "They used the house as collateral for the business loan.",
-          "The lender explained what kinds of collateral were accepted."
-        ],
-        "Portuguese": [
-          "O banco pediu uma garantia antes de aprovar o empréstimo.",
-          "Eles deram a casa como garantia do empréstimo para a empresa.",
-          "O credor explicou que tipos de garantia eram aceitos."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "Property promised to a lender if a loan is not repaid.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/kəˈlætərəl/"
     },
     {
       "terms": {
@@ -6383,60 +4980,6 @@
     },
     {
       "terms": {
-        "English": "stakeholders",
-        "Portuguese": "partes interessadas; envolvidos"
-      },
-      "examples": {
-        "English": [
-          "The project team met with all the stakeholders.",
-          "We need feedback from local stakeholders.",
-          "The stakeholders agreed on the next steps."
-        ],
-        "Portuguese": [
-          "A equipe do projeto se reuniu com todas as partes interessadas.",
-          "Precisamos do retorno dos envolvidos da região.",
-          "As partes interessadas concordaram com os próximos passos."
-        ]
-      },
-      "part_of_speech": "noun (plural)",
-      "meaning": "People or groups affected by or involved in a project or business.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈsteɪkˌhoʊldərz/"
-    },
-    {
-      "terms": {
-        "English": "road",
-        "Portuguese": "estrada; rua"
-      },
-      "examples": {
-        "English": [
-          "The road was closed because of construction.",
-          "We took a quiet road through the countryside.",
-          "The road to the village gets narrow near the river."
-        ],
-        "Portuguese": [
-          "A estrada foi fechada por causa de obras.",
-          "Pegamos uma estrada tranquila pelo interior.",
-          "A estrada para o vilarejo fica estreita perto do rio."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A way for vehicles to travel between places.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/roʊd/"
-    },
-    {
-      "terms": {
         "English": "sandals",
         "Portuguese": "sandálias"
       },
@@ -6570,34 +5113,6 @@
       "due_at": "2026-10-18T21:43:57.174271+00:00",
       "last_reviewed_at": "",
       "pronunciation": "/pəˈtɛnʃəli/"
-    },
-    {
-      "terms": {
-        "English": "gravel road",
-        "Portuguese": "estrada de cascalho; estrada de terra"
-      },
-      "examples": {
-        "English": [
-          "Their house is at the end of a gravel road.",
-          "Dust rose behind the car on the gravel road.",
-          "We cycled slowly along the uneven gravel road."
-        ],
-        "Portuguese": [
-          "A casa deles fica no fim de uma estrada de cascalho.",
-          "A poeira subia atrás do carro na estrada de terra.",
-          "Pedalamos devagar pela estrada de cascalho irregular."
-        ]
-      },
-      "part_of_speech": "noun phrase",
-      "meaning": "An unpaved road covered with small stones.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-11-03T11:34:47.146999+00:00",
-      "last_reviewed_at": "2026-11-03T11:24:47.146999+00:00",
-      "pronunciation": "/ˈɡrævəl ˌroʊd/",
-      "image": "data/english/images/general/gravel-road.svg"
     },
     {
       "terms": {
@@ -6954,33 +5469,6 @@
     },
     {
       "terms": {
-        "English": "dopamine",
-        "Portuguese": "dopamina"
-      },
-      "examples": {
-        "English": [
-          "Dopamine plays a role in the brain's reward system.",
-          "The article explains how dopamine affects motivation.",
-          "Researchers are studying dopamine and learning."
-        ],
-        "Portuguese": [
-          "A dopamina tem um papel no sistema de recompensa do cérebro.",
-          "O artigo explica como a dopamina afeta a motivação.",
-          "Pesquisadores estudam a dopamina e a aprendizagem."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A brain chemical linked to pleasure, reward, and motivation.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈdoʊpəˌmin/"
-    },
-    {
-      "terms": {
         "English": "drawbacks",
         "Portuguese": "desvantagens; pontos negativos"
       },
@@ -7005,87 +5493,6 @@
       "due_at": "2026-11-27T23:57:06.672343+00:00",
       "last_reviewed_at": "2026-11-26T23:57:06.672343+00:00",
       "pronunciation": "/ˈdrɔˌbæks/"
-    },
-    {
-      "terms": {
-        "English": "retail",
-        "Portuguese": "varejo"
-      },
-      "examples": {
-        "English": [
-          "She works in retail during the summer.",
-          "The shop sells products at retail prices.",
-          "Online retail has grown rapidly in recent years."
-        ],
-        "Portuguese": [
-          "Ela trabalha no varejo durante o verão.",
-          "A loja vende produtos a preço de varejo.",
-          "O varejo on-line cresceu rapidamente nos últimos anos."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "Selling goods directly to the public.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 1,
-      "due_at": "2026-12-01T11:22:45.394200+00:00",
-      "last_reviewed_at": "2026-12-01T11:12:45.394200+00:00",
-      "pronunciation": "/ˈriˌteɪl/"
-    },
-    {
-      "terms": {
-        "English": "wholesale",
-        "Portuguese": "atacado; no atacado"
-      },
-      "examples": {
-        "English": [
-          "The restaurant buys vegetables wholesale.",
-          "They sell the products at wholesale prices.",
-          "The wholesale market opens early in the morning."
-        ],
-        "Portuguese": [
-          "O restaurante compra legumes no atacado.",
-          "Eles vendem os produtos a preço de atacado.",
-          "O mercado atacadista abre cedo de manhã."
-        ]
-      },
-      "part_of_speech": "noun / adverb",
-      "meaning": "Selling or buying goods in large quantities, usually to businesses.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈhoʊlˌseɪl/"
-    },
-    {
-      "terms": {
-        "English": "upload",
-        "Portuguese": "enviar; fazer upload; carregar"
-      },
-      "examples": {
-        "English": [
-          "Please upload your document before Friday.",
-          "I uploaded the photos to the shared folder.",
-          "The website lets users upload short videos."
-        ],
-        "Portuguese": [
-          "Por favor, envie seu documento até sexta-feira.",
-          "Subi as fotos para a pasta compartilhada.",
-          "O site permite que os usuários enviem vídeos curtos."
-        ]
-      },
-      "part_of_speech": "verb",
-      "meaning": "To send a file from your device to the internet or another computer.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈʌpˌloʊd/ (noun), /ˌʌpˈloʊd/ (verb)"
     },
     {
       "terms": {
@@ -7333,34 +5740,6 @@
     },
     {
       "terms": {
-        "English": "plumber",
-        "Portuguese": "encanador"
-      },
-      "examples": {
-        "English": [
-          "We called a plumber to fix the leaking pipe.",
-          "The plumber arrived early this morning.",
-          "A qualified plumber checked the water heater."
-        ],
-        "Portuguese": [
-          "Chamamos um encanador para consertar o cano vazando.",
-          "O encanador chegou cedo hoje de manhã.",
-          "Um encanador qualificado verificou o aquecedor de água."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A person whose job is to fit and repair water pipes.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈplʌmər/",
-      "image": "data/english/images/general/plumber.svg"
-    },
-    {
-      "terms": {
         "English": "strengthen",
         "Portuguese": "fortalecer; reforçar"
       },
@@ -7439,61 +5818,6 @@
       "due_at": "2026-10-19T00:35:49.788811+00:00",
       "last_reviewed_at": "2026-10-19T00:25:49.788811+00:00",
       "pronunciation": "/ˈhɛdˌlaɪn/"
-    },
-    {
-      "terms": {
-        "English": "investors",
-        "Portuguese": "investidores"
-      },
-      "examples": {
-        "English": [
-          "Investors are watching the company's performance closely.",
-          "The startup presented its plan to potential investors.",
-          "Investors expect clear information about the risks."
-        ],
-        "Portuguese": [
-          "Os investidores estão acompanhando de perto o desempenho da empresa.",
-          "A startup apresentou seu plano a possíveis investidores.",
-          "Os investidores esperam informações claras sobre os riscos."
-        ]
-      },
-      "part_of_speech": "noun (plural)",
-      "meaning": "People or organizations that put money into something to make a profit.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ɪnˈvɛstərz/"
-    },
-    {
-      "terms": {
-        "English": "air conditioning",
-        "Portuguese": "ar-condicionado"
-      },
-      "examples": {
-        "English": [
-          "The air conditioning is broken, so the room is warm.",
-          "We turned on the air conditioning during the heatwave.",
-          "The hotel room has air conditioning and a small balcony."
-        ],
-        "Portuguese": [
-          "O ar-condicionado está quebrado, então a sala está quente.",
-          "Ligamos o ar-condicionado durante a onda de calor.",
-          "O quarto do hotel tem ar-condicionado e uma pequena varanda."
-        ]
-      },
-      "part_of_speech": "noun phrase",
-      "meaning": "A system that cools the air in a room or vehicle.",
-      "source": "Preply",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-18T21:43:57.174271+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈɛr kənˌdɪʃənɪŋ/",
-      "image": "data/english/images/general/air-conditioning.svg"
     },
     {
       "terms": {
@@ -8145,60 +6469,6 @@
     },
     {
       "terms": {
-        "English": "launch",
-        "Portuguese": "lançar; inaugurar"
-      },
-      "examples": {
-        "English": [
-          "The company will launch its new app next month.",
-          "They plan to launch a new delivery service.",
-          "The publisher will launch the book in November."
-        ],
-        "Portuguese": [
-          "A empresa vai lançar seu novo aplicativo no mês que vem.",
-          "Eles planejam lançar um novo serviço de entregas.",
-          "A editora vai lançar o livro em novembro."
-        ]
-      },
-      "part_of_speech": "verb / noun",
-      "meaning": "To start or introduce something, or send it into motion.",
-      "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-20T11:19:17.054357+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/lɔːntʃ/"
-    },
-    {
-      "terms": {
-        "English": "advertising",
-        "Portuguese": "publicidade; propaganda"
-      },
-      "examples": {
-        "English": [
-          "The company spends a lot on online advertising.",
-          "Good advertising can help a small business grow.",
-          "She works in advertising for a clothing brand."
-        ],
-        "Portuguese": [
-          "A empresa gasta muito com publicidade on-line.",
-          "Uma boa publicidade pode ajudar uma pequena empresa a crescer.",
-          "Ela trabalha com publicidade para uma marca de roupas."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "The activity of promoting products or services.",
-      "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-20T11:19:17.054378+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈædvɚˌtaɪzɪŋ/"
-    },
-    {
-      "terms": {
         "English": "perceive",
         "Portuguese": "perceber; compreender"
       },
@@ -8496,60 +6766,6 @@
     },
     {
       "terms": {
-        "English": "garage",
-        "Portuguese": "garagem; oficina"
-      },
-      "examples": {
-        "English": [
-          "The car is parked in the garage.",
-          "She keeps her bicycle in the garage.",
-          "We cleared space in the garage for the car."
-        ],
-        "Portuguese": [
-          "O carro está estacionado na garagem.",
-          "Ela guarda a bicicleta na garagem.",
-          "Liberamos espaço na garagem para o carro."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A building or part of a building used to store or repair vehicles.",
-      "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-20T11:19:17.054584+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ɡəˈrɑːʒ/"
-    },
-    {
-      "terms": {
-        "English": "profit",
-        "Portuguese": "lucro; lucrar"
-      },
-      "examples": {
-        "English": [
-          "The shop made a small profit last year.",
-          "The company earned a profit of ten thousand dollars.",
-          "Higher costs reduced the restaurant's profit."
-        ],
-        "Portuguese": [
-          "A loja teve um pequeno lucro no ano passado.",
-          "A empresa obteve um lucro de dez mil dólares.",
-          "Os custos mais altos reduziram o lucro do restaurante."
-        ]
-      },
-      "part_of_speech": "noun / verb",
-      "meaning": "Money gained after costs are paid; to gain an advantage.",
-      "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 2,
-      "due_at": "2026-10-28T12:31:39.139212+00:00",
-      "last_reviewed_at": "2026-10-28T12:21:39.139212+00:00",
-      "pronunciation": "/ˈprɑːfɪt/"
-    },
-    {
-      "terms": {
         "English": "stride",
         "Portuguese": "passada larga; avançar a passos largos"
       },
@@ -8844,33 +7060,6 @@
       "due_at": "2026-10-23T12:41:02.496964+00:00",
       "last_reviewed_at": "",
       "pronunciation": "/tʃu/"
-    },
-    {
-      "terms": {
-        "English": "rib",
-        "Portuguese": "costela"
-      },
-      "examples": {
-        "English": [
-          "He broke a rib when he fell off his bike.",
-          "The doctor checked whether her rib was injured.",
-          "An X-ray showed a small fracture in his rib."
-        ],
-        "Portuguese": [
-          "Ele quebrou uma costela quando caiu da bicicleta.",
-          "O médico verificou se a costela dela estava machucada.",
-          "Uma radiografia mostrou uma pequena fratura na costela dele."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "One of the curved bones surrounding the chest.",
-      "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-10-23T12:41:02.496988+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/rɪb/"
     },
     {
       "terms": {
@@ -9279,33 +7468,6 @@
     },
     {
       "terms": {
-        "English": "fence",
-        "Portuguese": "cerca; grade; muro (de divisa)"
-      },
-      "examples": {
-        "English": [
-          "We put up a wooden fence around the garden.",
-          "The dog jumped over the fence and ran into the street.",
-          "There's a tall metal fence between our yard and the neighbor's."
-        ],
-        "Portuguese": [
-          "Colocamos uma cerca de madeira em volta do jardim.",
-          "O cachorro pulou a cerca e correu para a rua.",
-          "Há uma grade de metal alta entre o nosso quintal e o do vizinho."
-        ]
-      },
-      "part_of_speech": "noun",
-      "meaning": "A barrier, usually of wood or wire, that surrounds or divides an area of land.",
-      "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-16T10:29:00.863601+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/fɛns/"
-    },
-    {
-      "terms": {
         "English": "regard",
         "Portuguese": "considerar; ver (como)"
       },
@@ -9360,33 +7522,6 @@
     },
     {
       "terms": {
-        "English": "leverage",
-        "Portuguese": "tirar proveito de; aproveitar"
-      },
-      "examples": {
-        "English": [
-          "She leveraged her teaching experience to build a successful tutoring business.",
-          "We can leverage our existing network to find volunteers.",
-          "The library leveraged its partnership with local schools to reach more families."
-        ],
-        "Portuguese": [
-          "Ela aproveitou sua experiência como professora para montar um negócio bem-sucedido de aulas particulares.",
-          "Podemos aproveitar nossa rede de contatos para encontrar voluntários.",
-          "A biblioteca aproveitou a parceria com as escolas da região para chegar a mais famílias."
-        ]
-      },
-      "part_of_speech": "verb",
-      "meaning": "To use an existing resource or advantage to achieve a goal.",
-      "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-26T09:30:11.279780+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈlɛvɚɪdʒ/"
-    },
-    {
-      "terms": {
         "English": "trample",
         "Portuguese": "pisotear"
       },
@@ -9411,33 +7546,6 @@
       "due_at": "2026-11-27T00:02:43.496919+00:00",
       "last_reviewed_at": "2026-11-26T23:52:43.496919+00:00",
       "pronunciation": "/ˈtræmpəl/"
-    },
-    {
-      "terms": {
-        "English": "stricter",
-        "Portuguese": "mais rigoroso; mais rígido"
-      },
-      "examples": {
-        "English": [
-          "The school introduced stricter rules about using phones in class.",
-          "The factory now follows stricter safety standards.",
-          "My new coach is stricter about arriving on time."
-        ],
-        "Portuguese": [
-          "A escola adotou regras mais rígidas para o uso de celulares em sala de aula.",
-          "A fábrica agora segue normas de segurança mais rigorosas.",
-          "Meu novo treinador é mais rigoroso com a pontualidade."
-        ]
-      },
-      "part_of_speech": "adjective",
-      "meaning": "Comparative of strict. More demanding about following rules or meeting standards.",
-      "source": "Lista fornecida pelo usuário",
-      "review_streak": 0,
-      "review_correct": 0,
-      "review_total": 0,
-      "due_at": "2026-11-26T09:30:11.279823+00:00",
-      "last_reviewed_at": "",
-      "pronunciation": "/ˈstrɪktɚ/"
     }
   ]
 }

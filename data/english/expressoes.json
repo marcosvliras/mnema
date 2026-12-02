@@ -815,6 +815,33 @@
       "part_of_speech": "adverbial phrase",
       "meaning": "At the last moment when there is still enough time.",
       "source": "Lista fornecida pelo usuário"
+    },
+    {
+      "terms": {
+        "English": "wishful thinking",
+        "Portuguese": "ilusão; pensamento positivo demais"
+      },
+      "examples": {
+        "English": [
+          "Believing the problem will disappear is wishful thinking.",
+          "Without more evidence, that prediction is wishful thinking.",
+          "It was wishful thinking to expect the rain to stop immediately."
+        ],
+        "Portuguese": [
+          "Achar que o problema vai sumir sozinho é ilusão.",
+          "Sem mais provas, essa previsão é só torcida.",
+          "Era ilusão esperar que a chuva parasse na hora."
+        ]
+      },
+      "part_of_speech": "noun phrase",
+      "meaning": "Believing something will happen because you want it to, not because it is likely.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˌwɪʃfəl ˈθɪŋkɪŋ/"
     }
   ]
 }

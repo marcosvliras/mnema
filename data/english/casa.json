@@ -972,6 +972,365 @@
       "last_reviewed_at": "2026-11-12T00:31:28.718150+00:00",
       "pronunciation": "/ˌbækˈjɑrd/",
       "image": "data/english/images/casa/backyard.svg"
+    },
+    {
+      "terms": {
+        "English": "gated community",
+        "Portuguese": "condomínio fechado"
+      },
+      "examples": {
+        "English": [
+          "They moved to a gated community near the coast.",
+          "The gated community has a pool and a security office.",
+          "Visitors must check in at the entrance to the gated community."
+        ],
+        "Portuguese": [
+          "Eles se mudaram para um condomínio fechado perto do litoral.",
+          "O condomínio fechado tem piscina e portaria.",
+          "Os visitantes precisam se identificar na entrada do condomínio fechado."
+        ]
+      },
+      "part_of_speech": "noun phrase",
+      "meaning": "A residential area with controlled entrances and security.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˌɡeɪtɪd kəˈmjunəti/",
+      "image": "data/english/images/general/gated-community.svg"
+    },
+    {
+      "terms": {
+        "English": "apartment blocks",
+        "Portuguese": "prédios residenciais; blocos de apartamentos"
+      },
+      "examples": {
+        "English": [
+          "Several apartment blocks are being built downtown.",
+          "The view was filled with tall apartment blocks.",
+          "New apartment blocks changed the shape of the neighborhood."
+        ],
+        "Portuguese": [
+          "Vários prédios residenciais estão sendo construídos no centro.",
+          "A vista era tomada por prédios altos de apartamentos.",
+          "Os novos prédios residenciais mudaram a cara do bairro."
+        ]
+      },
+      "part_of_speech": "noun phrase",
+      "meaning": "Large buildings divided into many apartments.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/əˈpɑrtmənt ˌblɑks/",
+      "image": "data/english/images/general/apartment-blocks.svg"
+    },
+    {
+      "terms": {
+        "English": "housing market",
+        "Portuguese": "mercado imobiliário"
+      },
+      "examples": {
+        "English": [
+          "The housing market has become more competitive.",
+          "They waited for the housing market to cool down.",
+          "High interest rates affected the local housing market."
+        ],
+        "Portuguese": [
+          "O mercado imobiliário ficou mais competitivo.",
+          "Eles esperaram o mercado imobiliário esfriar.",
+          "Os juros altos afetaram o mercado imobiliário local."
+        ]
+      },
+      "part_of_speech": "noun phrase",
+      "meaning": "The buying and selling of homes and property.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 1,
+      "due_at": "2026-12-01T10:10:41.393377+00:00",
+      "last_reviewed_at": "2026-12-01T10:00:41.393377+00:00",
+      "pronunciation": "/ˈhaʊzɪŋ ˌmɑrkɪt/"
+    },
+    {
+      "terms": {
+        "English": "renovating",
+        "Portuguese": "reformando"
+      },
+      "examples": {
+        "English": [
+          "They are renovating the kitchen this month.",
+          "We stayed with friends while renovating our apartment.",
+          "The city is renovating the old library."
+        ],
+        "Portuguese": [
+          "Eles estão reformando a cozinha este mês.",
+          "Ficamos na casa de amigos enquanto reformávamos o apartamento.",
+          "A prefeitura está reformando a antiga biblioteca."
+        ]
+      },
+      "part_of_speech": "verb (present participle)",
+      "meaning": "Repairing and improving a building or room.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 1,
+      "due_at": "2026-12-01T10:08:34.110057+00:00",
+      "last_reviewed_at": "2026-12-01T09:58:34.110057+00:00",
+      "pronunciation": "/ˈrɛnəˌveɪtɪŋ/"
+    },
+    {
+      "terms": {
+        "English": "chore",
+        "Portuguese": "tarefa doméstica; obrigação"
+      },
+      "examples": {
+        "English": [
+          "Washing dishes is my least favorite chore.",
+          "The children shared the chore of feeding the dog.",
+          "She finished every chore before relaxing."
+        ],
+        "Portuguese": [
+          "Lavar louça é a tarefa doméstica de que menos gosto.",
+          "As crianças dividiam a tarefa de alimentar o cachorro.",
+          "Ela terminou todas as tarefas antes de relaxar."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A routine task, especially a boring household one.",
+      "source": "Preply",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 1,
+      "due_at": "2026-11-27T23:57:34.008205+00:00",
+      "last_reviewed_at": "2026-11-26T23:57:34.008205+00:00",
+      "pronunciation": "/tʃɔr/"
+    },
+    {
+      "terms": {
+        "English": "screws",
+        "Portuguese": "parafusos"
+      },
+      "examples": {
+        "English": [
+          "The carpenter tightened the screws on the chair.",
+          "We need four screws to attach the shelf.",
+          "Loose screws caused the handle to wobble."
+        ],
+        "Portuguese": [
+          "O marceneiro apertou os parafusos da cadeira.",
+          "Precisamos de quatro parafusos para fixar a prateleira.",
+          "Parafusos soltos fizeram a maçaneta balançar."
+        ]
+      },
+      "part_of_speech": "noun (plural)",
+      "meaning": "Small metal pieces with a spiral thread, used to fix things together.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 1,
+      "due_at": "2026-11-26T23:49:40.627067+00:00",
+      "last_reviewed_at": "2026-11-26T23:39:40.627067+00:00",
+      "pronunciation": "/skruz/",
+      "image": "data/english/images/general/screws.svg"
+    },
+    {
+      "terms": {
+        "English": "chest of drawers",
+        "Portuguese": "cômoda"
+      },
+      "examples": {
+        "English": [
+          "She put her sweaters in the chest of drawers.",
+          "The chest of drawers stood beside the bedroom window.",
+          "We bought a small chest of drawers for the guest room."
+        ],
+        "Portuguese": [
+          "Ela guardou os suéteres na cômoda.",
+          "A cômoda ficava ao lado da janela do quarto.",
+          "Compramos uma cômoda pequena para o quarto de hóspedes."
+        ]
+      },
+      "part_of_speech": "noun phrase",
+      "meaning": "A piece of furniture with drawers for storing clothes.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˌtʃɛst əv ˈdrɔrz/",
+      "image": "data/english/images/general/chest-of-drawers.svg"
+    },
+    {
+      "terms": {
+        "English": "furniture",
+        "Portuguese": "móveis; mobília"
+      },
+      "examples": {
+        "English": [
+          "They bought new furniture for the living room.",
+          "This furniture is made from recycled wood.",
+          "We moved the furniture to make more space."
+        ],
+        "Portuguese": [
+          "Eles compraram móveis novos para a sala.",
+          "Estes móveis são feitos de madeira reciclada.",
+          "Mudamos os móveis de lugar para ganhar espaço."
+        ]
+      },
+      "part_of_speech": "noun (uncountable)",
+      "meaning": "Things such as chairs, tables, and beds used in a room.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈfɝnɪtʃər/",
+      "image": "data/english/images/general/furniture.svg"
+    },
+    {
+      "terms": {
+        "English": "drawers",
+        "Portuguese": "gavetas"
+      },
+      "examples": {
+        "English": [
+          "I keep my socks in the top drawer.",
+          "The desk has three drawers for documents.",
+          "She opened the kitchen drawers to find a spoon."
+        ],
+        "Portuguese": [
+          "Guardo minhas meias na gaveta de cima.",
+          "A escrivaninha tem três gavetas para documentos.",
+          "Ela abriu as gavetas da cozinha para achar uma colher."
+        ]
+      },
+      "part_of_speech": "noun (plural)",
+      "meaning": "Boxes that slide in and out of furniture, used for storage.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 1,
+      "due_at": "2026-12-01T10:13:07.204995+00:00",
+      "last_reviewed_at": "2026-12-01T10:03:07.204995+00:00",
+      "pronunciation": "/drɔrz/",
+      "image": "data/english/images/general/drawers.svg"
+    },
+    {
+      "terms": {
+        "English": "plumber",
+        "Portuguese": "encanador"
+      },
+      "examples": {
+        "English": [
+          "We called a plumber to fix the leaking pipe.",
+          "The plumber arrived early this morning.",
+          "A qualified plumber checked the water heater."
+        ],
+        "Portuguese": [
+          "Chamamos um encanador para consertar o cano vazando.",
+          "O encanador chegou cedo hoje de manhã.",
+          "Um encanador qualificado verificou o aquecedor de água."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A person whose job is to fit and repair water pipes.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈplʌmər/",
+      "image": "data/english/images/general/plumber.svg"
+    },
+    {
+      "terms": {
+        "English": "air conditioning",
+        "Portuguese": "ar-condicionado"
+      },
+      "examples": {
+        "English": [
+          "The air conditioning is broken, so the room is warm.",
+          "We turned on the air conditioning during the heatwave.",
+          "The hotel room has air conditioning and a small balcony."
+        ],
+        "Portuguese": [
+          "O ar-condicionado está quebrado, então a sala está quente.",
+          "Ligamos o ar-condicionado durante a onda de calor.",
+          "O quarto do hotel tem ar-condicionado e uma pequena varanda."
+        ]
+      },
+      "part_of_speech": "noun phrase",
+      "meaning": "A system that cools the air in a room or vehicle.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈɛr kənˌdɪʃənɪŋ/",
+      "image": "data/english/images/general/air-conditioning.svg"
+    },
+    {
+      "terms": {
+        "English": "garage",
+        "Portuguese": "garagem; oficina"
+      },
+      "examples": {
+        "English": [
+          "The car is parked in the garage.",
+          "She keeps her bicycle in the garage.",
+          "We cleared space in the garage for the car."
+        ],
+        "Portuguese": [
+          "O carro está estacionado na garagem.",
+          "Ela guarda a bicicleta na garagem.",
+          "Liberamos espaço na garagem para o carro."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A building or part of a building used to store or repair vehicles.",
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-20T11:19:17.054584+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ɡəˈrɑːʒ/"
+    },
+    {
+      "terms": {
+        "English": "fence",
+        "Portuguese": "cerca; grade; muro (de divisa)"
+      },
+      "examples": {
+        "English": [
+          "We put up a wooden fence around the garden.",
+          "The dog jumped over the fence and ran into the street.",
+          "There's a tall metal fence between our yard and the neighbor's."
+        ],
+        "Portuguese": [
+          "Colocamos uma cerca de madeira em volta do jardim.",
+          "O cachorro pulou a cerca e correu para a rua.",
+          "Há uma grade de metal alta entre o nosso quintal e o do vizinho."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A barrier, usually of wood or wire, that surrounds or divides an area of land.",
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-11-16T10:29:00.863601+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/fɛns/"
     }
   ]
 }

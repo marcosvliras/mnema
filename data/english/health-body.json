@@ -1,0 +1,475 @@
+{
+  "schema_version": 1,
+  "context": {
+    "name": "Inglês",
+    "learning_language": "English"
+  },
+  "deck": "Health & Body",
+  "source": "local",
+  "cards": [
+    {
+      "terms": {
+        "English": "sore throat",
+        "Portuguese": "dor de garganta"
+      },
+      "examples": {
+        "English": [
+          "I stayed home because I had a sore throat.",
+          "Warm tea helped soothe my sore throat.",
+          "He woke up with a sore throat and a cough."
+        ],
+        "Portuguese": [
+          "Fiquei em casa porque estava com dor de garganta.",
+          "Um chá quente ajudou a aliviar minha dor de garganta.",
+          "Ele acordou com dor de garganta e tosse."
+        ]
+      },
+      "part_of_speech": "noun phrase",
+      "meaning": "Pain or irritation in the throat.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˌsɔr ˈθroʊt/"
+    },
+    {
+      "terms": {
+        "English": "physique",
+        "Portuguese": "físico; porte físico"
+      },
+      "examples": {
+        "English": [
+          "Swimming helped him build a stronger physique.",
+          "The coach considered her physique and endurance.",
+          "His tall, lean physique made him easy to spot."
+        ],
+        "Portuguese": [
+          "A natação o ajudou a ganhar um físico mais forte.",
+          "O treinador levou em conta o físico e a resistência dela.",
+          "O porte alto e magro dele o tornava fácil de encontrar."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "The form, size, and shape of a person's body.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/fɪˈzik/"
+    },
+    {
+      "terms": {
+        "English": "sweat",
+        "Portuguese": "suar; suor"
+      },
+      "examples": {
+        "English": [
+          "I started to sweat in the crowded room.",
+          "He wiped the sweat from his forehead.",
+          "The workout made her sweat more than usual."
+        ],
+        "Portuguese": [
+          "Comecei a suar na sala lotada.",
+          "Ele enxugou o suor da testa.",
+          "O treino a fez suar mais do que o normal."
+        ]
+      },
+      "part_of_speech": "verb / noun",
+      "meaning": "To release liquid through the skin; the liquid itself.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/swɛt/",
+      "image": "data/english/images/general/sweat.svg"
+    },
+    {
+      "terms": {
+        "English": "hormones",
+        "Portuguese": "hormônios"
+      },
+      "examples": {
+        "English": [
+          "Hormones can affect sleep and energy levels.",
+          "The doctor explained how hormones change during adolescence.",
+          "Stress hormones rose during the difficult week."
+        ],
+        "Portuguese": [
+          "Os hormônios podem afetar o sono e os níveis de energia.",
+          "O médico explicou como os hormônios mudam na adolescência.",
+          "Os hormônios do estresse aumentaram durante a semana difícil."
+        ]
+      },
+      "part_of_speech": "noun (plural)",
+      "meaning": "Chemical substances in the body that control processes such as growth and mood.",
+      "source": "Preply",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 2,
+      "due_at": "2026-10-29T12:21:52.796180+00:00",
+      "last_reviewed_at": "2026-10-28T12:21:52.796180+00:00",
+      "pronunciation": "/ˈhɔrˌmoʊnz/"
+    },
+    {
+      "terms": {
+        "English": "elbow",
+        "Portuguese": "cotovelo"
+      },
+      "examples": {
+        "English": [
+          "She bumped her elbow against the door.",
+          "He rested his elbow on the table.",
+          "The player injured his elbow during practice."
+        ],
+        "Portuguese": [
+          "Ela bateu o cotovelo na porta.",
+          "Ele apoiou o cotovelo na mesa.",
+          "O jogador machucou o cotovelo durante o treino."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "The joint in the middle of the arm.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈɛlboʊ/",
+      "image": "data/english/images/general/elbow.svg"
+    },
+    {
+      "terms": {
+        "English": "nutrients",
+        "Portuguese": "nutrientes"
+      },
+      "examples": {
+        "English": [
+          "Leafy vegetables contain important nutrients.",
+          "The soil lacks nutrients for healthy growth.",
+          "A balanced meal provides the nutrients your body needs."
+        ],
+        "Portuguese": [
+          "Verduras de folha contêm nutrientes importantes.",
+          "O solo não tem nutrientes suficientes para um crescimento saudável.",
+          "Uma refeição equilibrada fornece os nutrientes de que o corpo precisa."
+        ]
+      },
+      "part_of_speech": "noun (plural)",
+      "meaning": "Substances in food that living things need to grow and stay healthy.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈnutriənts/"
+    },
+    {
+      "terms": {
+        "English": "protein",
+        "Portuguese": "proteína"
+      },
+      "examples": {
+        "English": [
+          "Eggs are a good source of protein.",
+          "He added protein powder to his smoothie.",
+          "The meal contains enough protein for recovery."
+        ],
+        "Portuguese": [
+          "Ovos são uma boa fonte de proteína.",
+          "Ele colocou proteína em pó na vitamina.",
+          "A refeição tem proteína suficiente para a recuperação."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A nutrient found in foods like meat, eggs, and beans that helps build the body.",
+      "source": "Preply",
+      "review_streak": 1,
+      "review_correct": 1,
+      "review_total": 2,
+      "due_at": "2026-11-05T22:50:35.246507+00:00",
+      "last_reviewed_at": "2026-11-04T22:50:35.246507+00:00",
+      "pronunciation": "/ˈproʊˌtin/"
+    },
+    {
+      "terms": {
+        "English": "hallucinating",
+        "Portuguese": "alucinando; tendo alucinações"
+      },
+      "examples": {
+        "English": [
+          "After staying awake all night, he thought he was hallucinating.",
+          "The patient was hallucinating because of the fever.",
+          "She asked whether the strange shapes meant she was hallucinating."
+        ],
+        "Portuguese": [
+          "Depois de passar a noite acordado, ele achou que estava alucinando.",
+          "O paciente estava tendo alucinações por causa da febre.",
+          "Ela perguntou se aquelas formas estranhas significavam que estava alucinando."
+        ]
+      },
+      "part_of_speech": "verb (present participle)",
+      "meaning": "Seeing or hearing things that are not really there.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/həˈlusəˌneɪtɪŋ/"
+    },
+    {
+      "terms": {
+        "English": "melatonin",
+        "Portuguese": "melatonina"
+      },
+      "examples": {
+        "English": [
+          "Melatonin can help regulate the sleep-wake cycle.",
+          "He asked his doctor whether melatonin was suitable for him.",
+          "The body produces melatonin in response to darkness."
+        ],
+        "Portuguese": [
+          "A melatonina pode ajudar a regular o ciclo de sono e vigília.",
+          "Ele perguntou ao médico se a melatonina era indicada para ele.",
+          "O corpo produz melatonina em resposta ao escuro."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A hormone that helps control sleep.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˌmɛləˈtoʊnɪn/"
+    },
+    {
+      "terms": {
+        "English": "carbohydrate",
+        "Portuguese": "carboidrato"
+      },
+      "examples": {
+        "English": [
+          "Rice is a carbohydrate commonly eaten around the world.",
+          "The nutrition label lists the amount of carbohydrate per serving.",
+          "She chose a meal with a healthy carbohydrate source."
+        ],
+        "Portuguese": [
+          "O arroz é um carboidrato consumido no mundo todo.",
+          "O rótulo nutricional mostra a quantidade de carboidrato por porção.",
+          "Ela escolheu uma refeição com uma fonte saudável de carboidrato."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A nutrient found in foods like bread, rice, and pasta that gives energy.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˌkɑrboʊˈhaɪdreɪt/"
+    },
+    {
+      "terms": {
+        "English": "surgery",
+        "Portuguese": "cirurgia"
+      },
+      "examples": {
+        "English": [
+          "He had surgery on his knee last month.",
+          "The surgery lasted three hours.",
+          "She is recovering at home after surgery."
+        ],
+        "Portuguese": [
+          "Ele fez uma cirurgia no joelho mês passado.",
+          "A cirurgia durou três horas.",
+          "Ela está se recuperando em casa depois da cirurgia."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "Medical treatment in which a doctor cuts into the body.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈsɝdʒəri/",
+      "image": "data/english/images/general/surgery.svg"
+    },
+    {
+      "terms": {
+        "English": "hangover",
+        "Portuguese": "ressaca"
+      },
+      "examples": {
+        "English": [
+          "He had a headache from a hangover the next morning.",
+          "She drank water and rested to ease her hangover.",
+          "The party was fun, but the hangover was not."
+        ],
+        "Portuguese": [
+          "Ele estava com dor de cabeça por causa da ressaca na manhã seguinte.",
+          "Ela bebeu água e descansou para aliviar a ressaca.",
+          "A festa foi divertida, mas a ressaca não."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "Feeling ill after drinking too much alcohol.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 1,
+      "due_at": "2026-12-01T10:09:16.537609+00:00",
+      "last_reviewed_at": "2026-12-01T09:59:16.537609+00:00",
+      "pronunciation": "/ˈhæŋˌoʊvər/"
+    },
+    {
+      "terms": {
+        "English": "injection",
+        "Portuguese": "injeção"
+      },
+      "examples": {
+        "English": [
+          "The doctor gave him an injection in his arm.",
+          "This injection should help reduce the pain.",
+          "She felt nervous before the injection."
+        ],
+        "Portuguese": [
+          "O médico deu uma injeção no braço dele.",
+          "Esta injeção deve ajudar a diminuir a dor.",
+          "Ela ficou nervosa antes da injeção."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "Putting medicine into the body with a needle.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ɪnˈdʒɛkʃən/",
+      "image": "data/english/images/general/injection.svg"
+    },
+    {
+      "terms": {
+        "English": "syringe",
+        "Portuguese": "seringa"
+      },
+      "examples": {
+        "English": [
+          "The nurse filled the syringe with medicine.",
+          "Use a clean syringe for the injection.",
+          "The doctor disposed of the syringe safely."
+        ],
+        "Portuguese": [
+          "A enfermeira encheu a seringa com o remédio.",
+          "Use uma seringa limpa para a injeção.",
+          "O médico descartou a seringa com segurança."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A tube with a needle used to inject liquid or take blood.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/səˈrɪndʒ/",
+      "image": "data/english/images/general/syringe.svg"
+    },
+    {
+      "terms": {
+        "English": "serotonin",
+        "Portuguese": "serotonina"
+      },
+      "examples": {
+        "English": [
+          "Serotonin helps regulate mood and sleep.",
+          "The doctor explained how serotonin affects the brain.",
+          "Researchers are studying serotonin and its role in wellbeing."
+        ],
+        "Portuguese": [
+          "A serotonina ajuda a regular o humor e o sono.",
+          "O médico explicou como a serotonina afeta o cérebro.",
+          "Pesquisadores estudam a serotonina e o papel dela no bem-estar."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A chemical in the brain that helps control mood and sleep.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˌsɛrəˈtoʊnɪn/"
+    },
+    {
+      "terms": {
+        "English": "dopamine",
+        "Portuguese": "dopamina"
+      },
+      "examples": {
+        "English": [
+          "Dopamine plays a role in the brain's reward system.",
+          "The article explains how dopamine affects motivation.",
+          "Researchers are studying dopamine and learning."
+        ],
+        "Portuguese": [
+          "A dopamina tem um papel no sistema de recompensa do cérebro.",
+          "O artigo explica como a dopamina afeta a motivação.",
+          "Pesquisadores estudam a dopamina e a aprendizagem."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "A brain chemical linked to pleasure, reward, and motivation.",
+      "source": "Preply",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-18T21:43:57.174271+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/ˈdoʊpəˌmin/"
+    },
+    {
+      "terms": {
+        "English": "rib",
+        "Portuguese": "costela"
+      },
+      "examples": {
+        "English": [
+          "He broke a rib when he fell off his bike.",
+          "The doctor checked whether her rib was injured.",
+          "An X-ray showed a small fracture in his rib."
+        ],
+        "Portuguese": [
+          "Ele quebrou uma costela quando caiu da bicicleta.",
+          "O médico verificou se a costela dela estava machucada.",
+          "Uma radiografia mostrou uma pequena fratura na costela dele."
+        ]
+      },
+      "part_of_speech": "noun",
+      "meaning": "One of the curved bones surrounding the chest.",
+      "source": "Lista fornecida pelo usuário",
+      "review_streak": 0,
+      "review_correct": 0,
+      "review_total": 0,
+      "due_at": "2026-10-23T12:41:02.496988+00:00",
+      "last_reviewed_at": "",
+      "pronunciation": "/rɪb/"
+    }
+  ]
+}
